@@ -1,6 +1,32 @@
 {
-  "updatedAt": "2026-11-29T13:18:54.487756+00:00",
+  "updatedAt": "2026-11-29T21:27:22.732084+00:00",
   "items": [
+    {
+      "title": "Click Data Coming To Google Search Console Generative Al Report",
+      "link": "https://www.seroundtable.com/google-search-console-to-add-click-data-for-generative-al-features-report-42639.html",
+      "date": "2026-11-29T19:10:00+00:00",
+      "description": "In the coming weeks, Google will add click data to reports for its Search Console Generative AI features report, according to an anonymous source. Google will likely roll this out slowly, I'd guess via NDA, to a number of Search Console users and then expand access to this data to all over time.",
+      "image": "https://images.seroundtable.com/google-search-console-ai-click-data-mock-p4JJlLID.png",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "Google Search Ranking Volatility - The Calm Before The Storm",
+      "link": "https://www.seroundtable.com/google-search-ranking-volatility-calm-before-the-storm-42638.html",
+      "date": "2026-11-29T13:59:00+00:00",
+      "description": "Google just completed the rollout of the Google November 2026 core update and then preannounced the December 2026 core update. Additionally, Google released new search ranking documentation, including new information on AI ranking and linking, and more. The big question every SEO is asking is: how big will this Google December 2026 core update be?",
+      "image": "https://images.seroundtable.com/volatility/semrush-2026-11-29-lg.png?v=1795950033",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
     {
       "title": "One Core Update Ends, Another’s Due & A ‘Goodbye SEO’ Post – SEO Pulse via @sejournal, @MattGSouthern",
       "link": "https://www.searchenginejournal.com/seo-pulse-core-updates-ranking-feedback-google-agent-wordpress/599171/",
@@ -203,19 +229,6 @@
       ]
     },
     {
-      "title": "Google’s Smart Bidding shake-up: Did advertisers overreact? - Search Engine Land",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMlI4aDF6YlJFTmpOc2w2SGhDWlB4TEVRQTFDY19VNURwN2MxdUhGclFTMkgyM3ZpelZwZGxfdGE0eG40Y1J6ZW9RenZJVFFrVmF4TlBoc01KbnNzU3pRUkpsck1ZTVVBNXBIVGpRZUJFUTRjM05CSDZEaU5xNXpQMmhkYzFZSE5Ra2g4WGZyVTB3MHVSRVJr?oc=5",
-      "date": "2026-11-27T00:11:01+00:00",
-      "description": "Google’s Smart Bidding shake-up: Did advertisers overreact? &nbsp;&nbsp; Search Engine Land",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "source": "Search Engine Land",
-      "tags": [
-        "SEO",
-        "Google",
-        "AI Search"
-      ]
-    },
-    {
       "title": "ChatGPT Ads adds audience metrics and expands Business Agents - Search Engine Land",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOUNQNm9SSXJqd09NMVdLSUtJSXVSLThWb2Q4TWNEdjVRdmx5TWhLRy1lMWpmaDFwUFJJUEN3aGYydkVycHd5emRhSEx6dS1Ta1l1LXR0dmJFVWV1NGNtdm93a21YOTRaRjVveE8xSFl4dmtPOUtBNHVmMUNmWThaRWdkQ09MNGNtUmVVTUJ2cGFGeExyT2t1YjZ2TENoQQ?oc=5",
       "date": "2026-11-26T20:30:43+00:00",
@@ -340,19 +353,6 @@
       ]
     },
     {
-      "title": "Google Ads encourages dynamic conversion values to improve Smart Bidding - Search Engine Land",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWEJRV2FuN0F3OHktRnhCb1BNdExVNTJ6cGpSLUZ4OEltTHlNU05MemNvQ01sd2RSb2FCcTBkV0Njazh2QmdsNlRCZkxrY2RjUGFNRC1NLUVCYy1iMWRfdHJyMzVRc0d4M2RjQ3hOMjQzODB0MjJYTHE4VGoxNUJwdnR2d0Rwb0F0Ty1wVGM2V3RCeVg1dms5Z09GMHJJSnZ5ZW1panVMR1hjeVpw?oc=5",
-      "date": "2026-11-25T16:07:16+00:00",
-      "description": "Google Ads encourages dynamic conversion values to improve Smart Bidding &nbsp;&nbsp; Search Engine Land",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "source": "Search Engine Land",
-      "tags": [
-        "SEO",
-        "Google",
-        "AI Search"
-      ]
-    },
-    {
       "title": "6 agentic SEO workflows that go beyond prompting - Search Engine Land",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8yYXMzS3ZhYWROdU5YNFE2S3JyTWtLcGpYUzhmak1CMEJOVFZvMm9JeEFfb0RKT2VBZ2JuQ2d0TVFoWC13bjREanhjblRNU0RtbFlPekhadUVyT0luQy1WZURwdjhzVnBYLTVEZHRjMVlxd3k5SFFmU1hzMWtrTXc?oc=5",
       "date": "2026-11-25T16:00:00+00:00",
@@ -416,32 +416,6 @@
       ]
     },
     {
-      "title": "Google Ads Encourages Dynamically Scoring Conversion Values Hack",
-      "link": "https://www.seroundtable.com/google-ads-dynamically-scoring-conversion-values-42609.html",
-      "date": "2026-11-25T12:51:00+00:00",
-      "description": "Ginny Marvin, the Google Ads Liaison, said that the Google Ads platform \"we strongly encourage\" \"dynamically scoring conversion values\" and they do not consider it a \"hack\" of any kind. \"Optimizing for deep conversion actions and feeding high-fidelity, first-party data is the best way to steer the system to what you value most,\" she added.",
-      "image": "https://images.seroundtable.com/google-hack-tgdbBAMH.jpg",
-      "source": "Search Engine Roundtable",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
-      "title": "Bing Image Search Ask Visual Search Button",
-      "link": "https://www.seroundtable.com/bing-search-ask-visual-search-image-button-42590.html",
-      "date": "2026-11-25T12:41:00+00:00",
-      "description": "Microsoft seems to be testing a new button when you overlay your mouse cursor over an image in the Bing Search results. Previously, a visual search button took you to a new screen when clicked; now, an Ask button lets you add context to your query for that image search.",
-      "image": "https://images.seroundtable.com/copilot-visual-search-option-when-hovering-over-images-BzvyOQfr.gif",
-      "source": "Search Engine Roundtable",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
       "title": "Google Explains How To Send Feedback On A Core Update via @sejournal, @MattGSouthern",
       "link": "https://www.searchenginejournal.com/google-documents-advance-notice-for-significant-ranking-updates/598773/",
       "date": "2026-11-24T22:06:57+00:00",
@@ -462,19 +436,6 @@
       "source": "Search Engine Journal",
       "tags": [
         "SEO",
-        "AI Search"
-      ]
-    },
-    {
-      "title": "Microsoft Advertising adds messaging guidelines for AI-generated ad copy to its API - Search Engine Land",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUElHSEI0WUxRMkV6T0RtQnE1V2lfX2lLblVWTzZhd3hXZGtZeTFEUDl0UERyU3VwNFJLUGNJeE5sdDd0aG9JWmNZeGZtZU04ZXpxZ3RET0I1QnI5WUs5dE5TQWxGVFZaSjFTc0hoM19rR0ZoWXJVQllEQ21hUERXbk9jY252bnZsSkVTVVFoNm5hUDViUEZOZkhEQU04RVN5U3NzS0pIM1ktYi1zek1CQ3ZGd2ExVkd2eV84?oc=5",
-      "date": "2026-11-24T18:27:29+00:00",
-      "description": "Microsoft Advertising adds messaging guidelines for AI-generated ad copy to its API &nbsp;&nbsp; Search Engine Land",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "source": "Search Engine Land",
-      "tags": [
-        "SEO",
-        "Google",
         "AI Search"
       ]
     },
@@ -509,7 +470,7 @@
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRmpXRnJQSlRVSUhydHZ1R0tmNlpCRk5VS0lqcURWTXNtR0RseUV5Mm12cWNrQnZJNXQwNjdCbmVFdU82YUtCbjJsamg2SUZsMWdwWTBNMEZoTGFjcTV5dF9rRGdhVE9SS19tWmFwclFVLVI2Z0M0X0QyNUltTVFUR0k4RXB2QQ?oc=5",
       "date": "2026-11-24T16:00:00+00:00",
       "description": "Are Google AI Mode and AI Overviews ad clicks more valuable? &nbsp;&nbsp; Search Engine Land",
-      "image": "",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "source": "Search Engine Land",
       "tags": [
         "SEO",
@@ -522,7 +483,7 @@
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSDhhNGx6OHJwVExGVkdLaXFPN2t3bFNhZnBkclNfMVVCZjB0UUpqaGNkUWFjcFdTRXF2YUY1Z3BiT2RjU3llRWdhbmpVUlZzX1pBYUNRcHdVX0kxM1FsT1V6STJQbmFPZGc2WlAzZjRUWThqdVEzNDhwZzRYSUZKQzFQQURVQmtpeGtmUnlKSkZBNnVmNU9oTEpUeW1uVTN0RWZzNy1iOTNmVlpuTS1ZU0k0REpTLXp0Znc?oc=5",
       "date": "2026-11-24T15:44:34+00:00",
       "description": "Google preannounces December 2026 core update &nbsp;&nbsp; Search Engine Land",
-      "image": "",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "source": "Search Engine Land",
       "tags": [
         "SEO",
@@ -535,7 +496,7 @@
       "link": "https://www.searchenginejournal.com/google-december-2026-core-update/598760/",
       "date": "2026-11-24T15:10:30+00:00",
       "description": "Google announced a December core update focused on ranking relevant content for longer questions and improving results when personalization is on. The post Google Announces December 2026 Core Update Ahead Of Rollout appeared first on Search Engine Journal .",
-      "image": "",
+      "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/11/google-core-update-featured.jpg",
       "source": "Search Engine Journal",
       "tags": [
         "SEO",
@@ -606,23 +567,10 @@
       ]
     },
     {
-      "title": "Google documents a number of previously undocumented Google crawlers and fetchers - Search Engine Land",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdEpOYmhad2lTLUF6TmU1dk5kakVCaDNwRHg5cXlKbWFEdHB0SkxKbUxFVkUwSm1aMms3V3NNQlhrRXBxM1JHLTdlMXlzOWh2Y05WX2FNMXhSMWx3dlRzcjlQRl9pMTYwUHFzWDk3LVVwMkZIQUpTcVEzaWNEclpsLVg5MHg1ck55R3JxT094UmZFdXFUcEJnZTlJUTRJMmpaT2NSZ0lKbEhHdVdGcjZOa3RTcDJrRjBz?oc=5",
-      "date": "2026-11-24T13:16:44+00:00",
-      "description": "Google documents a number of previously undocumented Google crawlers and fetchers &nbsp;&nbsp; Search Engine Land",
-      "image": "",
-      "source": "Search Engine Land",
-      "tags": [
-        "SEO",
-        "Google",
-        "AI Search"
-      ]
-    },
-    {
-      "title": "Are advertisers really cutting Google Ads spend? 29 PPC experts weigh in - Search Engine Land",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMkI3ZS1qZm4yOGQ3Ti0wZk5kTEU1M0p2NG1wOW1GbDMzbmNMd1BPaXRYMG40aU9jeFlFenpqd3BGWjlxYW9fVldWaDItWEtwWlBoYVVpWDJJa1IxOWZxRkt6R2piU0cxalZTVW9PU0gxN2tScWRLdjJpNkxfX09hdWpGWnFKQi1scVdN?oc=5",
-      "date": "2026-11-23T16:45:03+00:00",
-      "description": "Are advertisers really cutting Google Ads spend? 29 PPC experts weigh in &nbsp;&nbsp; Search Engine Land",
+      "title": "Google Analytics for Firebase adds AI agent skills for app tracking - Search Engine Land",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOV19SUjJBaEpvVnlDTHpFWFVKQTA5a3k1Vk9ZYnFNdWJlSXZ2UnhSRnJwdWFKTy1XVFFFWDlqUTRDczcwdWdpNm1yQU1SUGRJWWVRV0VwWTByeUpqSm9vU1M2ZTNXejVEV09wZjd2eUlWTEJrVFd6RjlueTlxTml1SF83cFBzcTVvSjl4S0dEMFhTblRYc1NUQzdidGJ4YkljVDQwRU5n?oc=5",
+      "date": "2026-11-23T18:32:54+00:00",
+      "description": "Google Analytics for Firebase adds AI agent skills for app tracking &nbsp;&nbsp; Search Engine Land",
       "image": "",
       "source": "Search Engine Land",
       "tags": [
@@ -645,10 +593,10 @@
       ]
     },
     {
-      "title": "AI Overviews changed what content needs to do: Here’s how to adapt - Search Engine Land",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5QaEJSRkJSZFRSdnNVQVZEZm10eE92MnhlamU4bFFMNnozU25yQjVMeXBoVnY5eVVOTE8zdW5WR0NCX2J3SC0zZW1rV011TmpIcGhlSGZQcWpKaGp1X3RxdkRad1UwMU1YTWQ3Z3BnZw?oc=5",
-      "date": "2026-11-23T15:00:00+00:00",
-      "description": "AI Overviews changed what content needs to do: Here’s how to adapt &nbsp;&nbsp; Search Engine Land",
+      "title": "Google AI cites social media 52% more, ChatGPT 44% less: Study - Search Engine Land",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPaHlrLUl1b1hxSEFoV0hucGVfd3BMaEN3d19md2xMdllXbmVoR2hNMW9LbjRiQ1RFcjk2b1ltQ1JKRUl2VGtzaXN4VXVLUHNDdXZXWXpzalJYVFRCbHFSNXhVWW1IYnFHZEpzUXd3bnFXd055WGFyUFZMT0RhcExhcTJObG9VWUtLRnJDS3FULTNtZw?oc=5",
+      "date": "2026-11-23T14:51:46+00:00",
+      "description": "Google AI cites social media 52% more, ChatGPT 44% less: Study &nbsp;&nbsp; Search Engine Land",
       "image": "",
       "source": "Search Engine Land",
       "tags": [
@@ -671,10 +619,36 @@
       ]
     },
     {
-      "title": "Poisoned Google SERPs: What’s happening and what to do now - Search Engine Land",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB5Nk5fOC04N1hSQXJBazBfNWRuVTVuOU9Xd0lDbG5jR3o0ZHNsVDVkZXRfNlo4QmZQM2dhRFBVdzdQX0lPYWI3Z1RwWXFxME1NakNNSy1fRVBMaEstcFpmMHhCVm81Z0cwbGVsT2Y2ZnhtbTg3bkE?oc=5",
+      "title": "How to build reliable client reporting with AI - Search Engine Land",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOanY4dHB6Y2xLMzhqR2VMNE9JYTdmSVJjbUttRmdnMjlzdFFpYlJzR1Z5d1dPU29aN1pabmwwb0N0elFtNU9SVjJvRnY3NDRVNHJrWC1HanNpc29RTmMzX2JkQnRxMDE4NDNLTUNhWVUwX2Q4RkE0N1pQbEFRZlJEZlRyUUlDNEQyZEE?oc=5",
+      "date": "2026-11-23T12:00:00+00:00",
+      "description": "How to build reliable client reporting with AI &nbsp;&nbsp; Search Engine Land",
+      "image": "",
+      "source": "Search Engine Land",
+      "tags": [
+        "SEO",
+        "Google",
+        "AI Search"
+      ]
+    },
+    {
+      "title": "Google’s AI search advice sparks backlash from SEOs - Search Engine Land",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1HTXM0LTdkNnQ4LTM3cWtlbjZJLUYyd0tnOEZjZF80THY4dVh1a3lNczBEdklQRXlUNzNHWEpGTlhHejFBXzMycUpxY3dzam9KUXJjeGxEWTRYVUhvTGswaW9TT2MwaVF3d2NHS2c0VWVURTBmQndsZlBaXzA?oc=5",
+      "date": "2026-11-20T14:39:06+00:00",
+      "description": "Google’s AI search advice sparks backlash from SEOs &nbsp;&nbsp; Search Engine Land",
+      "image": "",
+      "source": "Search Engine Land",
+      "tags": [
+        "SEO",
+        "Google",
+        "AI Search"
+      ]
+    },
+    {
+      "title": "The latest jobs in search marketing - Search Engine Land",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE00WWpwS0I4dzBFQWN1Z3Bxend4bmIzTWxqZEZRVW1qckh5LUNBamliSGc1Sko2ckplUDFOaHdFSEw4ZTdpNjRLSVhQVGZQMmtjMlpUOUFCZW9TamQxWkZBYkw5Rl9ISEFFc0ZYbWw1V3phV21fbUE?oc=5",
       "date": "2026-11-20T08:00:00+00:00",
-      "description": "Poisoned Google SERPs: What’s happening and what to do now &nbsp;&nbsp; Search Engine Land",
+      "description": "The latest jobs in search marketing &nbsp;&nbsp; Search Engine Land",
       "image": "",
       "source": "Search Engine Land",
       "tags": [
@@ -694,19 +668,6 @@
         "Google",
         "SEO",
         "Technical"
-      ]
-    },
-    {
-      "title": "Google Search gets major upgrade with Gemini 4 Hydrogen - Search Engine Land",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYTJlelI2cWwtaFlMci1xSTctbEozeVlCclYtbm5MUG5GZzM2eXlpWGNUaGlOSVBpVW1jUlBSUUF2dmZHVVREV3ZiT0RzSVhVVmotVHpnV1VhcTZRYmhnZXV0NGhCTU1MVWFJMTRlZFdpcXVwUnFaMDBXdnNFOGZpWGx5QkhJdFY1OTltWVpUczlGb0plekE?oc=5",
-      "date": "2026-11-12T08:00:00+00:00",
-      "description": "Google Search gets major upgrade with Gemini 4 Hydrogen &nbsp;&nbsp; Search Engine Land",
-      "image": "",
-      "source": "Search Engine Land",
-      "tags": [
-        "SEO",
-        "Google",
-        "AI Search"
       ]
     },
     {
@@ -746,6 +707,19 @@
         "Google",
         "SEO",
         "Technical"
+      ]
+    },
+    {
+      "title": "Generative Engine Optimization (GEO): What It Is & How to Do It in 2026 - Search Engine Land",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNzVfRGlQSnVUV1N3cVc2Y1ZrOHkyWDhzT3RvdFlMSWxwbGg3S0dBX2ZvamVQb1NQZmFkei0wREJrUFV5OTNLWHhHaW5ZOU9VX1lobHhFbUJjOFRpQ1BvQTlxUUo2bUdGU3VkQlJpVVlWU09fR1RUbkppdkVnZVVUaUpITm0?oc=5",
+      "date": "2026-10-20T07:00:00+00:00",
+      "description": "Generative Engine Optimization (GEO): What It Is & How to Do It in 2026 &nbsp;&nbsp; Search Engine Land",
+      "image": "",
+      "source": "Search Engine Land",
+      "tags": [
+        "SEO",
+        "Google",
+        "AI Search"
       ]
     },
     {
@@ -824,6 +798,32 @@
         "Google",
         "SEO",
         "Technical"
+      ]
+    },
+    {
+      "title": "Google’s August 2026 spam update hit rankings harder than normal - Search Engine Land",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWW1LYUN4WHNldDJISWdvUFZ6bUhlMTZINVJ1dVBqaVZYQ2ZCRmkxU0pnNDgxZENnQTNUTEs1UnhtaURvVWE2SnZHeHlCcVZCMjRiQl9qQTNZSnRzNWl4V25DaW1rTUQxbGlXLUZjakJzR3IyeVppT1U4MEpWT2ZUcmtJXzJRQXpT?oc=5",
+      "date": "2026-08-27T07:00:00+00:00",
+      "description": "Google’s August 2026 spam update hit rankings harder than normal &nbsp;&nbsp; Search Engine Land",
+      "image": "",
+      "source": "Search Engine Land",
+      "tags": [
+        "SEO",
+        "Google",
+        "AI Search"
+      ]
+    },
+    {
+      "title": "Google sets AI Max migration timeline for Search campaigns - Search Engine Land",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOS3FhVnNwbWtmNFpJb2k0WGs5SW9DZk5tNFpZT2NJTGd0aU9pX2NJSm1PRjg1eHlLM3p5NnFpMVdhblhMLUZ3N1BHOVEwX0ZSUHNaQzlUd29LT2Z6Skk0QmVHQ0dOQzRVM1JYZ2ZLM1EyaHh4aGVOdTBZSGNPSDRZbkFqOXFDc1FoTHh1NHdFSTN0UWF6czByR2t3?oc=5",
+      "date": "2026-08-14T07:00:00+00:00",
+      "description": "Google sets AI Max migration timeline for Search campaigns &nbsp;&nbsp; Search Engine Land",
+      "image": "",
+      "source": "Search Engine Land",
+      "tags": [
+        "SEO",
+        "Google",
+        "AI Search"
       ]
     }
   ],
