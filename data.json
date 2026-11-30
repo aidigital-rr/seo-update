@@ -1,6 +1,95 @@
 {
-  "updatedAt": "2026-11-30T02:57:13.654045+00:00",
+  "updatedAt": "2026-11-30T13:29:02.538107+00:00",
   "items": [
+    {
+      "title": "AI Shopping Agents Are Starting To Buy: What Websites Need For 2027",
+      "link": "https://www.searchenginejournal.com/ai-shopping-agents-are-starting-to-buy-what-websites-need/598647/",
+      "date": "2026-11-30T13:00:48+00:00",
+      "description": "AI shopping agents research, compare and shortlist products, and are starting to buy. Seven steps prepare your website for agent traffic and purchases in 2027. The post AI Shopping Agents Are Starting To Buy: What Websites Need For 2027 appeared first on Search Engine Journal .",
+      "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/11/ai-shopping-cart-featured-598647-1600x840-1.webp",
+      "source": "Search Engine Journal",
+      "tags": [
+        "SEO",
+        "AI Search"
+      ]
+    },
+    {
+      "title": "Google AI Mode Questionnaire Style Follow-Up Responses",
+      "link": "https://www.seroundtable.com/google-ai-mode-follow-up-questionnaire-42640.html",
+      "date": "2026-11-30T12:41:00+00:00",
+      "description": "Google has been placing follow-up questions in AI Mode for a long time and has even tested the ability to select responses from predefined answers. Now, Google is testing the ability to select responses to questions, like a multiple-choice questionnaire.",
+      "image": "https://images.seroundtable.com/google-ai-mode-questionnaire-style2-dFBz7SDm.png",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "Google Ads Refreshes Performance Max Asset Group Section",
+      "link": "https://www.seroundtable.com/google-ads-refreshes-performance-max-asset-group-42632.html",
+      "date": "2026-11-30T12:31:00+00:00",
+      "description": "Google Ads has refreshed and redesigned the Performance Max Asset Group section. This is not live for all accounts yet but it seems to be rolling out slowly to advertisers now.",
+      "image": "https://images.seroundtable.com/google-ads-refreshes-performance-max-asset-group-SmyQrqA7.jpg",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "Report: Googlebot Can Render Up To 249 Files Per Page",
+      "link": "https://www.seroundtable.com/googlebot-250-files-per-page-42633.html",
+      "date": "2026-11-30T12:21:00+00:00",
+      "description": "A new report says that Google Search and Googlebot can render up to 249 files per page and not go beyond that. Franz Enzenhofer wrote, \"Google loads at most 249 page resources per render: stylesheets, scripts, images, fonts and API calls,\" but HTML is not counted with this limit.",
+      "image": "https://images.seroundtable.com/249-sweep-share-OCiVaNAX.webp",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "Google Search AI Mode Toggle Seems Yahoo Pivot Like",
+      "link": "https://www.seroundtable.com/google-search-ai-mode-pivot-42631.html",
+      "date": "2026-11-30T12:11:00+00:00",
+      "description": "Last week, Google changed the home page search box AI Mode button behavior to toggle back and forth from Google Search to AI Mode interfaces. It reminds me of the Yahoo Pivot Search concept and interface that Yahoo announced earlier this month.",
+      "image": "https://images.seroundtable.com/google-ai-mode-button-toggle-I7zb99Cx.gif",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "Google Tests New Loading Interfaces For AI Overviews & AI Mode",
+      "link": "https://www.seroundtable.com/google-loading-interfaces-ai-42636.html",
+      "date": "2026-11-30T12:05:00+00:00",
+      "description": "Google is testing a number of new loading interfaces and animations for the AI Overviews and AI Mode responses. This way you can stay entertained while the AI-generated response takes time to show up in the Google Search results.",
+      "image": "https://images.seroundtable.com/google-ai-overview-circle-animation-ThymOPOj.gif",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "Google’s New Documentation Shows How AI Search Ranks Web Pages via @sejournal, @martinibuster",
+      "link": "https://www.searchenginejournal.com/googles-new-documentation-shows-how-ai-search-ranks-web-pages/599343/",
+      "date": "2026-11-30T09:20:31+00:00",
+      "description": "Google's new documentation explains how AI Search ranks web pages and offers insights into SEO best practices for it. The post Google&#8217;s New Documentation Shows How AI Search Ranks Web Pages appeared first on Search Engine Journal .",
+      "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/11/google-ai-attribution-239.jpg",
+      "source": "Search Engine Journal",
+      "tags": [
+        "SEO",
+        "AI Search"
+      ]
+    },
     {
       "title": "Google Search Hanukkah Menorah Is Live For 2026",
       "link": "https://www.seroundtable.com/google-hanukkah-menorah-easter-egg-42641.html",
@@ -204,32 +293,6 @@
       ]
     },
     {
-      "title": "Google Merchant Center Ads Opportunities With New Features?",
-      "link": "https://www.seroundtable.com/google-merchant-center-ads-opportunities-42621.html",
-      "date": "2026-11-27T12:11:00+00:00",
-      "description": "Google Merchant Center may be rolling out the Ads opportunities feature in Google Merchant Center for Agencies, which we covered twice already. Now, some advertisers are seeing the \"new\" label on the \"Ads opportunities\" section in the console.",
-      "image": "https://images.seroundtable.com/google-merchant-center-ads-opportunities-kQM5UtP2.jpg",
-      "source": "Search Engine Roundtable",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
-      "title": "Copilot Has Ads From Microsoft Advertising",
-      "link": "https://www.seroundtable.com/microsoft-advertising-ads-in-copilot-42629.html",
-      "date": "2026-11-27T12:05:00+00:00",
-      "description": "Microsoft is showing ads in Copilot responses to some users powered by Microsoft Advertising. I don't think this is new, I see some examples of this from earlier this year, but this is the first time I am covering it.",
-      "image": "https://images.seroundtable.com/copilot-microsoft-ads-hN8zniLA.png",
-      "source": "Search Engine Roundtable",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
       "title": "9 AI Workflows That Turn Marketing Data Into Content AI Cites via @sejournal, @hethr_campbell",
       "link": "https://www.searchenginejournal.com/9-ai-workflows-that-turn-marketing-data-into-content-ai-cites-recap/598061/",
       "date": "2026-11-27T08:45:12+00:00",
@@ -242,29 +305,16 @@
       ]
     },
     {
-      "title": "ChatGPT Ads adds audience metrics and expands Business Agents - Search Engine Land",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOUNQNm9SSXJqd09NMVdLSUtJSXVSLThWb2Q4TWNEdjVRdmx5TWhLRy1lMWpmaDFwUFJJUEN3aGYydkVycHd5emRhSEx6dS1Ta1l1LXR0dmJFVWV1NGNtdm93a21YOTRaRjVveE8xSFl4dmtPOUtBNHVmMUNmWThaRWdkQ09MNGNtUmVVTUJ2cGFGeExyT2t1YjZ2TENoQQ?oc=5",
-      "date": "2026-11-26T20:30:43+00:00",
-      "description": "ChatGPT Ads adds audience metrics and expands Business Agents &nbsp;&nbsp; Search Engine Land",
+      "title": "Google’s Smart Bidding shake-up: Did advertisers overreact? - Search Engine Land",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMlI4aDF6YlJFTmpOc2w2SGhDWlB4TEVRQTFDY19VNURwN2MxdUhGclFTMkgyM3ZpelZwZGxfdGE0eG40Y1J6ZW9RenZJVFFrVmF4TlBoc01KbnNzU3pRUkpsck1ZTVVBNXBIVGpRZUJFUTRjM05CSDZEaU5xNXpQMmhkYzFZSE5Ra2g4WGZyVTB3MHVSRVJr?oc=5",
+      "date": "2026-11-27T00:11:01+00:00",
+      "description": "Google’s Smart Bidding shake-up: Did advertisers overreact? &nbsp;&nbsp; Search Engine Land",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "source": "Search Engine Land",
       "tags": [
         "SEO",
         "Google",
         "AI Search"
-      ]
-    },
-    {
-      "title": "Ask Jeeves At Macy's Thanksgiving Day Parade (Old Photos)",
-      "link": "https://www.seroundtable.com/ask-jeeves-macys-thanksgiving-day-parade-42628.html",
-      "date": "2026-11-26T19:10:00+00:00",
-      "description": "On Thanksgiving day we normally have the Macy's Thanksgiving Day Parade in New York City but today, for the first time, it was postponed due to weather. And Danny Sullivan reminded me that Ask Jeeves, which was an early search engine and lasted nearly 30 years, that Ask Jeeves was at the parade three times.",
-      "image": "https://images.seroundtable.com/jeeves-float-XjK3ADa8.webp",
-      "source": "Search Engine Roundtable",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
       ]
     },
     {
@@ -292,19 +342,6 @@
       ]
     },
     {
-      "title": "Google Local Pack No Reviews Bug",
-      "link": "https://www.seroundtable.com/google-local-pack-no-reviews-bug-42624.html",
-      "date": "2026-11-26T12:12:00+00:00",
-      "description": "Google is not showing reviews in the local pack for some business listings that do indeed have reviews. Google shows \"No reviews\" with no stars in the local pack for these businesses, but when you click on the listing, Google does show that these businesses have reviews.",
-      "image": "https://images.seroundtable.com/google-local-panel-no-reviews-bug-EYbUGAxd.png",
-      "source": "Search Engine Roundtable",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
       "title": "OpenAI Has No Plans For Prompt-Level ChatGPT Ads Reports via @sejournal, @MattGSouthern",
       "link": "https://www.searchenginejournal.com/openai-isnt-planning-prompt-level-reports-for-chatgpt-ads/599126/",
       "date": "2026-11-26T04:15:54+00:00",
@@ -326,19 +363,6 @@
       "tags": [
         "SEO",
         "AI Search"
-      ]
-    },
-    {
-      "title": "ChatGPT Ads New Call-To-Actions, Business Agents Beyond US, More Audience Metrics & More",
-      "link": "https://www.seroundtable.com/chatgpt-ads-updates-42623.html",
-      "date": "2026-11-25T22:40:00+00:00",
-      "description": "OpenAI just sent out a product update on ChatGPT Ads announcing that Business Agents expand outside the U.S., new learn more call-to-action added to single image ads, more audience metrics in Ads Manager and the Ads API, ability to hide product feed sale prices when a promotion ends and new policy center details in Ads Manager.",
-      "image": "https://images.seroundtable.com/chatgpt-call-to-action-ads-Gm4rlOVc.jpg",
-      "source": "Search Engine Roundtable",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
       ]
     },
     {
@@ -427,11 +451,11 @@
       ]
     },
     {
-      "title": "Google Ads expands guidance on Book Appointment conversion goal - Search Engine Land",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZzhaNUREcGtfSFVNQjZuQnlSMmNPUWdOT3ROUjhXeDhpLW5rMFBUUF9BYkhCYmp3OTVla19PTGNaVlEwQWhHMHdmcXZXamxqX1c2Zjh6MkZjdjdCYTg4dmg5Sy1qeFZFSlFleVUzakxBWkFNNXVGaGE0bDdiMWxRWlUtQnpyclhtNkpZcTY1Nk05RnNsYi0zX0ZXMFRYWW1I?oc=5",
-      "date": "2026-11-24T17:34:51+00:00",
-      "description": "Google Ads expands guidance on Book Appointment conversion goal &nbsp;&nbsp; Search Engine Land",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "title": "Microsoft Advertising adds messaging guidelines for AI-generated ad copy to its API - Search Engine Land",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUElHSEI0WUxRMkV6T0RtQnE1V2lfX2lLblVWTzZhd3hXZGtZeTFEUDl0UERyU3VwNFJLUGNJeE5sdDd0aG9JWmNZeGZtZU04ZXpxZ3RET0I1QnI5WUs5dE5TQWxGVFZaSjFTc0hoM19rR0ZoWXJVQllEQ21hUERXbk9jY252bnZsSkVTVVFoNm5hUDViUEZOZkhEQU04RVN5U3NzS0pIM1ktYi1zek1CQ3ZGd2ExVkd2eV84?oc=5",
+      "date": "2026-11-24T18:27:29+00:00",
+      "description": "Microsoft Advertising adds messaging guidelines for AI-generated ad copy to its API &nbsp;&nbsp; Search Engine Land",
+      "image": "",
       "source": "Search Engine Land",
       "tags": [
         "SEO",
@@ -444,19 +468,6 @@
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNY051dWl0UmJobzNEUlB5X0xfWFo5MW5QTm1zbkwtZFA5QjJHMmpGNjZ4VjBhbTN2Ykl4V3prU2xZclowdDFqMlVDb2R4WGdaS0p1T1Q2S2txTmllbUhaT2VpaU9Ta3dtMGxVazVSUGZZV1ItNGNkalh5SEhvaDc0cU8tUlc1U2ZfTEtQMHgyQVk?oc=5",
       "date": "2026-11-24T16:24:31+00:00",
       "description": "Google releases new search ranking transparency hub &nbsp;&nbsp; Search Engine Land",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "source": "Search Engine Land",
-      "tags": [
-        "SEO",
-        "Google",
-        "AI Search"
-      ]
-    },
-    {
-      "title": "Are Google AI Mode and AI Overviews ad clicks more valuable? - Search Engine Land",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRmpXRnJQSlRVSUhydHZ1R0tmNlpCRk5VS0lqcURWTXNtR0RseUV5Mm12cWNrQnZJNXQwNjdCbmVFdU82YUtCbjJsamg2SUZsMWdwWTBNMEZoTGFjcTV5dF9rRGdhVE9SS19tWmFwclFVLVI2Z0M0X0QyNUltTVFUR0k4RXB2QQ?oc=5",
-      "date": "2026-11-24T16:00:00+00:00",
-      "description": "Are Google AI Mode and AI Overviews ad clicks more valuable? &nbsp;&nbsp; Search Engine Land",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "source": "Search Engine Land",
       "tags": [
@@ -491,18 +502,6 @@
       ]
     },
     {
-      "title": "WordPress Drops To 38.4% Of The Web, Down Nearly 5 Points In A Year via @sejournal, @MattGSouthern",
-      "link": "https://www.searchenginejournal.com/wordpress-drops-to-38-5-of-the-web-down-nearly-5-points-in-a-year/598175/",
-      "date": "2026-11-24T15:00:28+00:00",
-      "description": "WordPress fell to 38.4% of all websites as the share with no detected CMS rose to 33.0%. The post WordPress Drops To 38.4% Of The Web, Down Nearly 5 Points In A Year appeared first on Search Engine Journal .",
-      "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/11/wordpress-usage-decline-featured-598175.jpg",
-      "source": "Search Engine Journal",
-      "tags": [
-        "SEO",
-        "AI Search"
-      ]
-    },
-    {
       "title": "6 questions to ask before renewing your AI visibility tool - Search Engine Land",
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAtdUZDcV8yY2k0UjFTUkZqR21Nd0FraEV1c2xVUXZmRFBaeUozVkt1WXVHblRNTEY1bzdFYU5pMzg4Q0JCV0I3WHEtNndMTXN1TE1WZ2dhUXZQcE42Q3o2ZXRqRFdDdWhqVUI5blc4RkFQMTJrRTkwd1FhYjU?oc=5",
       "date": "2026-11-24T15:00:00+00:00",
@@ -512,18 +511,6 @@
       "tags": [
         "SEO",
         "Google",
-        "AI Search"
-      ]
-    },
-    {
-      "title": "Google Confirms November 2026 Core Update Is Complete via @sejournal, @MattGSouthern",
-      "link": "https://www.searchenginejournal.com/google-november-2026-core-update-complete/598751/",
-      "date": "2026-11-24T14:48:46+00:00",
-      "description": "Google’s November 2026 core update finished Nov. 24, just before a holiday week that could complicate Search Console comparisons for retailers. The post Google Confirms November 2026 Core Update Is Complete appeared first on Search Engine Journal .",
-      "image": "",
-      "source": "Search Engine Journal",
-      "tags": [
-        "SEO",
         "AI Search"
       ]
     },
@@ -632,19 +619,6 @@
       ]
     },
     {
-      "title": "Google Search gets major upgrade with Gemini 4 Hydrogen - Search Engine Land",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYTJlelI2cWwtaFlMci1xSTctbEozeVlCclYtbm5MUG5GZzM2eXlpWGNUaGlOSVBpVW1jUlBSUUF2dmZHVVREV3ZiT0RzSVhVVmotVHpnV1VhcTZRYmhnZXV0NGhCTU1MVWFJMTRlZFdpcXVwUnFaMDBXdnNFOGZpWGx5QkhJdFY1OTltWVpUczlGb0plekE?oc=5",
-      "date": "2026-11-12T08:00:00+00:00",
-      "description": "Google Search gets major upgrade with Gemini 4 Hydrogen &nbsp;&nbsp; Search Engine Land",
-      "image": "",
-      "source": "Search Engine Land",
-      "tags": [
-        "SEO",
-        "Google",
-        "AI Search"
-      ]
-    },
-    {
       "title": "Moving to a CDN without overwhelming your origin (or blocking Googlebot)",
       "link": "https://developers.google.com/search/blog/2026/11/crawling-cdn",
       "date": "2026-11-11T00:00:00+00:00",
@@ -723,32 +697,6 @@
       ]
     },
     {
-      "title": "Google AI Overviews now appear in 39% of U.S. desktop searches - Search Engine Land",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5GY3pIenNxY21IdGhRc1RNdDJydmZ0UXUzWjBJeVB0c2tkYl9FMjFOem5EeGdMZGV3TlVlMzl5Vk4zdUU2TGhUZEEtTHlfa2tOS0V4dXUzZzFCR3F4c25ONFVfUXJRSVR1V2xvRzNfZUdidkJvRUV5SXVqT0Rjdw?oc=5",
-      "date": "2026-09-22T07:00:00+00:00",
-      "description": "Google AI Overviews now appear in 39% of U.S. desktop searches &nbsp;&nbsp; Search Engine Land",
-      "image": "",
-      "source": "Search Engine Land",
-      "tags": [
-        "SEO",
-        "Google",
-        "AI Search"
-      ]
-    },
-    {
-      "title": "OpenAI is turning ChatGPT ads into conversations - Search Engine Land",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVEVQZFp6V0ZFUHk2TmdLc21SWXY5b0U4V3R2WlpxdGQyRURQNWJ0azRsVVE5YWZGaDBHdTdlOW4tbi05SzJzTXZsWkRCbEVnYVRMRFdYWnNZV2pabjd1OGZrWjRyaE9PTTBiTEtTcUcxMlhiQUVlWWp4cWtQRC1zUmR4bGxwd0RUdmt0Mw?oc=5",
-      "date": "2026-09-16T07:00:00+00:00",
-      "description": "OpenAI is turning ChatGPT ads into conversations &nbsp;&nbsp; Search Engine Land",
-      "image": "",
-      "source": "Search Engine Land",
-      "tags": [
-        "SEO",
-        "Google",
-        "AI Search"
-      ]
-    },
-    {
       "title": "Search Central Live Deep Dive Europe 2026: Meet the community speakers",
       "link": "https://developers.google.com/search/blog/2026/09/scl-dd-europe-2026-community-speakers",
       "date": "2026-09-16T00:00:00+00:00",
@@ -775,6 +723,19 @@
       ]
     },
     {
+      "title": "Google Ads data shows query length shift post-AI Mode - Search Engine Land",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOHdYUzlya1U2Q3hCcHI1OUpxQ0Jxd1Ita3ZqOHhicl8wMDltX0Z5UkVkdHNCdEhIWTdxMi1TMV9rV29hRzZlY2RBMmVPTXRpVmNGQ09QMHhQcHlyT1BsaGdHQTRfSzZpQ0FlLWxGVEVneV81QjhGalZJaEJTRWNVRmNZanllQ1lTYjdYcC0xVlBNM1E?oc=5",
+      "date": "2026-09-11T07:00:00+00:00",
+      "description": "Google Ads data shows query length shift post-AI Mode &nbsp;&nbsp; Search Engine Land",
+      "image": "",
+      "source": "Search Engine Land",
+      "tags": [
+        "SEO",
+        "Google",
+        "AI Search"
+      ]
+    },
+    {
       "title": "Search Central Live is coming to Bogota and Ciudad de México",
       "link": "https://developers.google.com/search/blog/2026/09/search-central-live-mexico-and-colombia",
       "date": "2026-09-08T00:00:00+00:00",
@@ -788,32 +749,6 @@
       ]
     },
     {
-      "title": "Semrush is bringing AI visibility under the Spotlight - Search Engine Land",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPaUY2Mzl6VFBZOERQRzZXVUphR1NJbGFfN2VPbng0eFl5TlZUWnFYdFJ0MVRCbGlfRGdtd2FRSU9mRmFjS0NpbGtieG9hcDBScFplVjhjU0hMUlZ1dXJ4RXFod0k4MHo0T3RJVU1RTEpGeFpQWGw0c1lBZG52VWNSd2dUNUlVcEVVVFBnUnk0a1hrWEU?oc=5",
-      "date": "2026-09-04T07:00:00+00:00",
-      "description": "Semrush is bringing AI visibility under the Spotlight &nbsp;&nbsp; Search Engine Land",
-      "image": "",
-      "source": "Search Engine Land",
-      "tags": [
-        "SEO",
-        "Google",
-        "AI Search"
-      ]
-    },
-    {
-      "title": "Google is dynamically expanding AI Overviews for some queries - Search Engine Land",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOVp2R1ZacHdPUnZmVkR1bFl0N0RfdTJoSlRlclJWdFVLWHVpMkRJUUJwVUN6STN4UWd0UzJ2MVZiQnFYeXA3dmROSllkZnQyNExHWXY0MWM2M3JOaW5BelBJM1UtM1lVOTJFWU54Y2VqUFhqRGo3Z0lwVERRQ0w1VjlzWm9pV3RFTHZ3ZUxlZDNNRXd0N055SmpUNjNRUQ?oc=5",
-      "date": "2026-08-28T07:00:00+00:00",
-      "description": "Google is dynamically expanding AI Overviews for some queries &nbsp;&nbsp; Search Engine Land",
-      "image": "",
-      "source": "Search Engine Land",
-      "tags": [
-        "SEO",
-        "Google",
-        "AI Search"
-      ]
-    },
-    {
       "title": "Update to the Site Reputation Policy",
       "link": "https://developers.google.com/search/blog/2026/08/update-site-reputation-policy",
       "date": "2026-08-28T00:00:00+00:00",
@@ -824,6 +759,71 @@
         "Google",
         "SEO",
         "Technical"
+      ]
+    },
+    {
+      "title": "Google’s August 2026 spam update hit rankings harder than normal - Search Engine Land",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWW1LYUN4WHNldDJISWdvUFZ6bUhlMTZINVJ1dVBqaVZYQ2ZCRmkxU0pnNDgxZENnQTNUTEs1UnhtaURvVWE2SnZHeHlCcVZCMjRiQl9qQTNZSnRzNWl4V25DaW1rTUQxbGlXLUZjakJzR3IyeVppT1U4MEpWT2ZUcmtJXzJRQXpT?oc=5",
+      "date": "2026-08-27T07:00:00+00:00",
+      "description": "Google’s August 2026 spam update hit rankings harder than normal &nbsp;&nbsp; Search Engine Land",
+      "image": "",
+      "source": "Search Engine Land",
+      "tags": [
+        "SEO",
+        "Google",
+        "AI Search"
+      ]
+    },
+    {
+      "title": "Community signals are AI’s largest third-party source - Search Engine Land",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOV0JlWTJYUDU2ZU5aTHF0TjhBQU9hdk5WVGo4Sk8xYV93RmZ5WmJTYnFOZUNheHZJYk9EbXlPM1NVdDJkMlRLa3dZdVpxWm45QWo4bHlXU1RiRFhSQVBwR3FYX29KNEFUR0pVclZPVGtGUHd3YnJsbkw2cVd3VzFkRlNEcndHaFc0M1c0?oc=5",
+      "date": "2026-08-12T07:00:00+00:00",
+      "description": "Community signals are AI’s largest third-party source &nbsp;&nbsp; Search Engine Land",
+      "image": "",
+      "source": "Search Engine Land",
+      "tags": [
+        "SEO",
+        "Google",
+        "AI Search"
+      ]
+    },
+    {
+      "title": "Multi-location SEO: How to structure geographic pages at scale - Search Engine Land",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSFhhMVJyUno1am5YdmlPRllMaEVlMnFzUE9KOVZvNHhFU2k2NEtJMzZMR1piMXd6RHV2MEV0dUJNYm9GUWN0NjV0NkR1WGUwME9Xd3luTkNlSjROWFE5aldIcVhkNTBjZlhKUG5mUVVnRUlLaFFtbmduLW1GdllvYXgxSlB6RHF0?oc=5",
+      "date": "2026-07-30T07:00:00+00:00",
+      "description": "Multi-location SEO: How to structure geographic pages at scale &nbsp;&nbsp; Search Engine Land",
+      "image": "",
+      "source": "Search Engine Land",
+      "tags": [
+        "SEO",
+        "Google",
+        "AI Search"
+      ]
+    },
+    {
+      "title": "AI visibility tools: How to track and grow your presence in AI search - Search Engine Land",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBXQXV3blhiYWRoVnV3RUdieFJnc3VpNEN0U1pQRTRJZmtQLTM4MVNsS29KWVZlSklCczFoYkRScjJOaVNxTFNEZWdoNVZ3RlVvOHBxTHRncDVndTFDRW9WYkFYbjl4LXM?oc=5",
+      "date": "2026-07-17T07:00:00+00:00",
+      "description": "AI visibility tools: How to track and grow your presence in AI search &nbsp;&nbsp; Search Engine Land",
+      "image": "",
+      "source": "Search Engine Land",
+      "tags": [
+        "SEO",
+        "Google",
+        "AI Search"
+      ]
+    },
+    {
+      "title": "ChatGPT commands 92% of AI referral traffic. Here’s what 6.77 million sessions reveal. - Search Engine Land",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdnQyNl9wUHdpb2xVdWVLMmxoREcwMkpHY1lqMW5TUkJFd19ObHlTWWFZT3FkVWx4Z25ZUmpGR2J6OEI0MTQzN1BVa18zM3VGWFNza0RoTFZEcldmVFlFVGplZFFTUnFicHhaYVE2eEFWS2dZd2tNSUlwd2tUMkpEa29yMA?oc=5",
+      "date": "2026-07-06T07:00:00+00:00",
+      "description": "ChatGPT commands 92% of AI referral traffic. Here’s what 6.77 million sessions reveal. &nbsp;&nbsp; Search Engine Land",
+      "image": "",
+      "source": "Search Engine Land",
+      "tags": [
+        "SEO",
+        "Google",
+        "AI Search"
       ]
     }
   ],
