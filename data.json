@@ -1,6 +1,298 @@
 {
-  "updatedAt": "2026-12-02T17:50:47.520392+00:00",
+  "updatedAt": "2026-12-03T19:29:45.642565+00:00",
   "items": [
+    {
+      "title": "Google overhauls Shopping ads carousel in Europe - Search Engine Land",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZUp0bmVraHZDdVRsTTlKTXNtUjE2X0xkVHVxTnVIRl9xdHFrMEVwdHU3WHZOaFNVXzFZcVllM1g0WjhRMUctRlZfd2ZxNzBXSHExUVU3ZkdZQXZRNW5LN1UzbUZIRTNwTUVBckt1NDh0ZW50Tjlhb3pNa3V2Rkd4RTJad2ZBM3lubTBDNQ?oc=5",
+      "date": "2026-12-03T19:24:57+00:00",
+      "description": "Google overhauls Shopping ads carousel in Europe &nbsp;&nbsp; Search Engine Land",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "source": "Search Engine Land",
+      "tags": [
+        "SEO",
+        "Google",
+        "AI Search"
+      ]
+    },
+    {
+      "title": "Why Google Keeps Choosing A Different Canonical & When To Let It – Ask An SEO via @sejournal, @HelenPollitt1",
+      "link": "https://www.searchenginejournal.com/why-google-keeps-choosing-a-different-canonical-when-to-let-it-ask-an-seo/599275/",
+      "date": "2026-12-03T18:00:09+00:00",
+      "description": "Learn why Google keeps choosing a different canonical from the one you’ve specified and when you should stop trying to force it The post Why Google Keeps Choosing A Different Canonical &#038; When To Let It – Ask An SEO appeared first on Search Engine Journal .",
+      "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2024/06/ask-an-seo-helen-904.jpg",
+      "source": "Search Engine Journal",
+      "tags": [
+        "SEO",
+        "AI Search"
+      ]
+    },
+    {
+      "title": "Lost Followers With Google Search Profile Favorites Change - It's Migrating",
+      "link": "https://www.seroundtable.com/lost-followers-google-search-profile-favorites-42678.html",
+      "date": "2026-12-03T17:57:00+00:00",
+      "description": "If you lost followers on your publisher or creators Google Search Profile, you are not alone. This is due to the new Favorites feature that is combining the preferred sources and follow feature and the data is still migrating. Rajan Patel from Google said on X, \"We're migrating things over carefully, but I recognize this in between state isn't ideal.\"",
+      "image": "https://images.seroundtable.com/add-to-favorites-OlZzj4rm.jpg",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "Google to temporarily remove Shopping ads in Italy - Search Engine Land",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMTFONFhWV1VhLWYwSXdUUGh3UkJjNlZqa3dmcGpLeUpBdjkzTHpDaGZXX1NBcVZuTWRzVWJCN21kUU12RUxqTlpaRjRxNGpvY0h0UTVZaDh5VFhCT3NheWk0eFg1TUVMNlZwdmRfVVdjb1M3U2dRVDNJM1JKZ0h3bE1TMkMxUWxBQjVVQjIwaw?oc=5",
+      "date": "2026-12-03T16:01:35+00:00",
+      "description": "Google to temporarily remove Shopping ads in Italy &nbsp;&nbsp; Search Engine Land",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "source": "Search Engine Land",
+      "tags": [
+        "SEO",
+        "Google",
+        "AI Search"
+      ]
+    },
+    {
+      "title": "Google’s new AI search metrics: What they can (and can’t) tell you - Search Engine Land",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQU2Vqc0daVmxGMUlwS3lnWkNibUJaWXlVMGNZMUJfYzFYZlNNZXRiaHpWcmVHVmdMQlQwU2FRSEFDMGQySHZxWWpPRlpadVpzdHI1WXBKSGNHd3hBbjZGVmM3Z01RSTI5UlR6eVoxZExRWWFyNGROaUpLWERyYWI2RA?oc=5",
+      "date": "2026-12-03T16:00:00+00:00",
+      "description": "Google’s new AI search metrics: What they can (and can’t) tell you &nbsp;&nbsp; Search Engine Land",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "source": "Search Engine Land",
+      "tags": [
+        "SEO",
+        "Google",
+        "AI Search"
+      ]
+    },
+    {
+      "title": "Google, OpenAI, And Microsoft Now Report AI Visibility, And Each One Counts Something Different via @sejournal, @DuaneForrester",
+      "link": "https://www.searchenginejournal.com/google-openai-and-microsoft-now-report-ai-visibility-and-each-one-counts-something-different/599330/",
+      "date": "2026-12-03T15:00:20+00:00",
+      "description": "Search Console, ChatGPT’s Business Hub, and Bing Webmaster Tools Ai visibility first-party count – why the three will never agree. The post Google, OpenAI, And Microsoft Now Report AI Visibility, And Each One Counts Something Different appeared first on Search Engine Journal .",
+      "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/duane-forrester-analytics-featured-599330-1600x840-1.webp",
+      "source": "Search Engine Journal",
+      "tags": [
+        "SEO",
+        "AI Search"
+      ]
+    },
+    {
+      "title": "Daily Search Forum Recap: December 3, 2026",
+      "link": "https://www.seroundtable.com/recap-12-03-2026-42674.html",
+      "date": "2026-12-03T15:00:00+00:00",
+      "description": "Here is a recap of what happened in the search forums today...",
+      "image": "https://www.seroundtable.com/images/ser-feature-graphic-recap.png",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "What AI Overviews mean for every stage of the paid search funnel - Search Engine Land",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMnpaaTBaMjhqMFZHcTgzY1pWTDl5alRQcGd0TWIybW8zLVB0M1g3cnB3WTNNdmJFZS00eHZfczZ5ejlRaWtYcS1iV3lFTnpyRkk3NlBHanV0ZnN4YllNamNOYklhNzBfU3AzSThoV0t6QXpYX2lpbTh5NnJySkpSb193OFVDTlg3Zk5BRGMwclJUU29DSTU1WXpBRXNCQVhUcWc?oc=5",
+      "date": "2026-12-03T15:00:00+00:00",
+      "description": "What AI Overviews mean for every stage of the paid search funnel &nbsp;&nbsp; Search Engine Land",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "source": "Search Engine Land",
+      "tags": [
+        "SEO",
+        "Google",
+        "AI Search"
+      ]
+    },
+    {
+      "title": "Before you buy ChatGPT ads, fix what AI says about you - Search Engine Land",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUjJFcm4wTEQtNFZ3czd1b3NWVXN6RGNWUm1sMUlmZjc3U1dpSnNoRlhLTjk1QVcySDEtRmxvOVYtdS1zQU5salRha1ZhaC1ZckJWMWp3YXdYM0F3dzZmcEZRVmoyRjVITDF6d0lBZ21aTEVWNDY2R1c1U1lEQnM0VWdhTjRTRTFn?oc=5",
+      "date": "2026-12-03T14:00:00+00:00",
+      "description": "Before you buy ChatGPT ads, fix what AI says about you &nbsp;&nbsp; Search Engine Land",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "source": "Search Engine Land",
+      "tags": [
+        "SEO",
+        "Google",
+        "AI Search"
+      ]
+    },
+    {
+      "title": "The Panda-Style Update Happened – Google Called It The November Core Update via @sejournal, @TaylorDanRW",
+      "link": "https://www.searchenginejournal.com/the-panda-style-update-happened-google-called-it-the-november-core-update/599767/",
+      "date": "2026-12-03T13:00:26+00:00",
+      "description": "Templated sections lost visibility in Google's November core update, giving site owners a place to start their review before December. The post The Panda-Style Update Happened – Google Called It The November Core Update appeared first on Search Engine Journal .",
+      "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-core-update-530.webp",
+      "source": "Search Engine Journal",
+      "tags": [
+        "SEO",
+        "AI Search"
+      ]
+    },
+    {
+      "title": "What does AI tell people about your business? - Search Engine Land",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNDhnb0x0Q1dOMWYyWHZZOS16QmN6UTlDTmhGbHpiTVl5ZFZGSlUya1d1V1pUeGJKQmVRLUlwVmFCdm1CZUs4REtBSXA4WGVzVlR4aVBwVWFTODlaUGFJV0x3VDJaVFZQbUpfczh4RlVBZE44Tjk0YXpva3IxSTRUVTFB?oc=5",
+      "date": "2026-12-03T13:00:00+00:00",
+      "description": "What does AI tell people about your business? &nbsp;&nbsp; Search Engine Land",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "source": "Search Engine Land",
+      "tags": [
+        "SEO",
+        "Google",
+        "AI Search"
+      ]
+    },
+    {
+      "title": "Google Hotel Center Updates Free Booking Link Impressions Reporting",
+      "link": "https://www.seroundtable.com/google-hotel-center-free-booking-link-impressions-change-42671.html",
+      "date": "2026-12-03T12:51:00+00:00",
+      "description": "Google has updated how it counts some free booking link impressions within Hotel Center. Google said it is now better at preventing duplicate counts during real-time price updates. This is a reporting change and not a change to the actual clicks you receive through the free Google booking link.",
+      "image": "https://images.seroundtable.com/google-hotel-booking-AXUFznOE.jpg",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "Google European Ecosystem Carousel Also Shows In AI Mode",
+      "link": "https://www.seroundtable.com/google-european-ecosystem-carousel-ai-mode-42673.html",
+      "date": "2026-12-03T12:41:00+00:00",
+      "description": "Google updated its Ecosystem carousel in Google Search help document to say that this carousel may also show up in the AI Mode results. Google wrote, \"The ecosystem carousel is now available in AI Mode.\"",
+      "image": "https://images.seroundtable.com/ecosytem-aimode-gcvIuVHI.png",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "Google: Previous Spammy Domain History Can Be Problematic For A While",
+      "link": "https://www.seroundtable.com/google-spammy-domain-history-seo-42661.html",
+      "date": "2026-12-03T12:31:00+00:00",
+      "description": "Google's John Mueller confirmed, once again, that the previous spammy history of a domain name can be problematic for the site \"for a while\" even after it has removed the spam or has a brand new domain name ownership and website.",
+      "image": "https://images.seroundtable.com/john-linkedin-post-domain-spam-juKCylVX.png",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "Google Corrects How Googlebot Interprets robots.txt Specs",
+      "link": "https://www.seroundtable.com/googlebot-interprets-robots-txt-specifications-42670.html",
+      "date": "2026-12-03T12:21:00+00:00",
+      "description": "Google has updated its How Google interprets the robots.txt specification help document, specifically the Handling of errors and HTTP status codes section, to correct some information. Google said, \"The update adds 429 alongside 5xx errors, corrects how uncached 5xx errors are handled, removes the note about 503 retry frequency, generalizes the period of time where a robots.txt is unreachable, and clarifies DNS and network error handling.\"",
+      "image": "https://images.seroundtable.com/diff-robots-429-mqLzodNq.png",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "Google AI Overviews With Follow Up Query Carousel",
+      "link": "https://www.seroundtable.com/google-ai-overviews-follow-up-query-carousel-42660.html",
+      "date": "2026-12-03T12:11:00+00:00",
+      "description": "Did you know Google can show a carousel of links in the AI Overview that do follow-up queries into AI Mode. I don't think this is particularly new but it is rare to see.",
+      "image": "https://images.seroundtable.com/google-ai-overviews-follow-up-query-carousel-STLQArHj.png",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "Google Shopping Ads Being Removed From Italy On Dec. 16",
+      "link": "https://www.seroundtable.com/google-shopping-ads-italy-removal-42672.html",
+      "date": "2026-12-03T12:05:00+00:00",
+      "description": "Google sent out notices to Google Ads advertisers who run Shopping Ads campaigns in Italy, informing them that Google is temporarily removing Shopping Ads in Italy starting December 16, 2026 over an \"interim injunction.\"",
+      "image": "https://images.seroundtable.com/google-shopping-ads-removal-italy-f9OQeNvM.png",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "Google Updates Guidance On AI SEO With More Actionable Advice via @sejournal, @martinibuster",
+      "link": "https://www.searchenginejournal.com/google-updates-guidance-on-ai-seo-with-more-actionable-advice/600030/",
+      "date": "2026-12-03T10:18:34+00:00",
+      "description": "Google expands its AI SEO guidance with actionable tips for improving AI search visibility. The post Google Updates Guidance On AI SEO With More Actionable Advice appeared first on Search Engine Journal .",
+      "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-ai-seo-258.jpg",
+      "source": "Search Engine Journal",
+      "tags": [
+        "SEO",
+        "AI Search"
+      ]
+    },
+    {
+      "title": "AI Referrals Convert 72% Better Than Non-AI Traffic On Cyber Monday via @sejournal, @MattGSouthern",
+      "link": "https://www.searchenginejournal.com/cyber-monday-ai-visits-converted-better-than-other-traffic/599983/",
+      "date": "2026-12-02T20:47:52+00:00",
+      "description": "Visits from AI tools brought retailers more revenue per visit than other traffic on Cyber Monday, and the gap widened from a year earlier. The post AI Referrals Convert 72% Better Than Non-AI Traffic On Cyber Monday appeared first on Search Engine Journal .",
+      "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/cyber-monday-ai-shopping.jpg",
+      "source": "Search Engine Journal",
+      "tags": [
+        "SEO",
+        "AI Search"
+      ]
+    },
+    {
+      "title": "How Much Should You Spend Defending Your Brand In Google Ads? via @sejournal, @LisaRocksSEM",
+      "link": "https://www.searchenginejournal.com/how-much-should-you-spend-defending-your-brand-in-google-ads/595868/",
+      "date": "2026-12-02T20:00:47+00:00",
+      "description": "Set your Google Ads brand budget around sales your ads actually add, using lift tests, competitive pressure, and margins to guide spending. The post How Much Should You Spend Defending Your Brand In Google Ads? appeared first on Search Engine Journal .",
+      "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/11/google-ads-spend-126.png",
+      "source": "Search Engine Journal",
+      "tags": [
+        "SEO",
+        "AI Search"
+      ]
+    },
+    {
+      "title": "GSC Average Position Dropped On Nov. 28 – Scrapers Are The Likely Cause via @sejournal, @marie_haynes",
+      "link": "https://www.searchenginejournal.com/gsc-average-position-dropped-on-nov-28-scrapers-are-the-likely-cause/599686/",
+      "date": "2026-12-02T18:00:37+00:00",
+      "description": "Noticed a sudden drop in Google Search Console average ranking position starting Nov. 28, with no drop in clicks? The post GSC Average Position Dropped On Nov. 28 – Scrapers Are The Likely Cause appeared first on Search Engine Journal .",
+      "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/ranking-drop-470.webp",
+      "source": "Search Engine Journal",
+      "tags": [
+        "SEO",
+        "AI Search"
+      ]
+    },
+    {
+      "title": "Gemini 4 Powers Google Search Live",
+      "link": "https://www.seroundtable.com/google-search-live-gemini-4-42668.html",
+      "date": "2026-12-02T17:49:00+00:00",
+      "description": "Google announced Gemini 4 Live today and it is already powering Google Search Live. Google said this adds multimodal output to voice conversations, and it will roll out globally over the coming weeks.",
+      "image": "https://images.seroundtable.com/google-search-live-glow-7OAhF7Gh.jpg",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "Google Search Consolidated Some Of Its AI Documentation",
+      "link": "https://www.seroundtable.com/google-search-consolidated-ai-documentation-42667.html",
+      "date": "2026-12-02T17:20:00+00:00",
+      "description": "Google has been busy updating its Google Search developer documentation on AI guidance and AI Search features. Some of those are about the new click and CTR data in the Search Console reports and some are to consolidate the documentation to clean up some of its older content.",
+      "image": "https://images.seroundtable.com/google-content-consolidation-hero-Uyk5yyay.jpg",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
     {
       "title": "Google AI Mode usage jumps 478%, driven by AI Overviews - Search Engine Land",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTFpjTnNoUjN6bEdRRDFfVTk3ZGVNY0NTeTQ1QnBUUy1yenhTTXZxeXZBc2VRZ3NNNndqUnVwQ0JrRUhhZ2JHSVM2WF8tNUlYWjNoNlpjV0FtWHREUzlZazEwaVY0SkV0VWJzeFJhcTJpZVhZWmw2TC1STnNia0RMbg?oc=5",
@@ -40,10 +332,10 @@
       ]
     },
     {
-      "title": "Ease Off PPC Budgets After Cyber Monday – Then Hit The Gas Twice Before Christmas via @sejournal, @gregjarboe",
+      "title": "Cut PPC Budgets After Cyber Monday – 2 More Peaks Come Before Christmas via @sejournal, @gregjarboe",
       "link": "https://www.searchenginejournal.com/ease-off-ppc-budgets-after-cyber-monday-then-hit-the-gas-twice-before-christmas/599419/",
       "date": "2026-12-02T15:00:34+00:00",
-      "description": "Retailers can trim PPC budgets as Cyber Week discounts fade and save that spend for the shipping cutoff rush and the final in-store push. The post Ease Off PPC Budgets After Cyber Monday – Then Hit The Gas Twice Before Christmas appeared first on Search Engine Journal .",
+      "description": "Retailers can trim PPC budgets as Cyber Week discounts fade and save that spend for the shipping cutoff rush and the final in-store push. The post Cut PPC Budgets After Cyber Monday – 2 More Peaks Come Before Christmas appeared first on Search Engine Journal .",
       "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/marketing-growth-featured-599419-1600x840-1.webp",
       "source": "Search Engine Journal",
       "tags": [
@@ -103,10 +395,10 @@
       ]
     },
     {
-      "title": "Find The Constraint Before You Spend More On Marketing",
+      "title": "More Leads Won’t Fix A Stalled Pipeline – Find The Constraint First",
       "link": "https://www.searchenginejournal.com/find-the-constraint-before-you-spend-more-on-marketing/597446/",
       "date": "2026-12-02T13:00:40+00:00",
-      "description": "Find where leads stall before increasing your marketing budget, then fix the obstacle that keeps better channel performance from becoming revenue. The post Find The Constraint Before You Spend More On Marketing appeared first on Search Engine Journal .",
+      "description": "Find where leads stall before increasing your marketing budget, then fix the obstacle that keeps better channel performance from becoming revenue. The post More Leads Won&#8217;t Fix A Stalled Pipeline – Find The Constraint First appeared first on Search Engine Journal .",
       "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/11/business-coins-featured-597446-1600x840-1.webp",
       "source": "Search Engine Journal",
       "tags": [
@@ -180,19 +472,6 @@
       ]
     },
     {
-      "title": "December 2026 Google Webmaster Report",
-      "link": "https://www.seroundtable.com/december-2026-google-webmaster-report-42657.html",
-      "date": "2026-12-02T12:11:00+00:00",
-      "description": "Welcome to the December 2026 Google Webmaster Report where I recap the most significant Google organic stories over the past month. Of course, there is the upcoming and pre-announced December core update and the completed November core update...",
-      "image": "https://images.seroundtable.com/google-webmaster-report-1725365244.jpg",
-      "source": "Search Engine Roundtable",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
       "title": "How to find more SEO opportunities in Google AI Overviews - Search Engine Land",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYVBSSTRKX081YTJEdE1QVGRhUW9lWkFjMkwzRTVodXc2NEZ4UzR3T2tHckNrY0dUcHdCd2l5aVMwaDB6bERqMHB1VnZ5U3JENHNXVGp5cU5ZbkZaQ2NPeHVsVVRBSEJRd1VRLUZDUG1WSG1LaXNaTEVvN1dsYUdERmlVUEROcVZ2YmsxRlZLcmhTNThkaXZ5MA?oc=5",
       "date": "2026-12-02T12:00:00+00:00",
@@ -234,7 +513,7 @@
       "link": "https://www.searchenginejournal.com/complete-crawler-list-for-ai-user-agents-nov-2026/588766/",
       "date": "2026-12-01T20:00:22+00:00",
       "description": "Control AI visibility and server strain with a log-validated index of bots, complete with user-agent strings, official IP ranges, crawl rates, and allowlist/block best practices. The post Complete Crawler List For AI User-Agents (Nov 2026) appeared first on Search Engine Journal .",
-      "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2025/11/ai-crawler-152.jpg",
+      "image": "",
       "source": "Search Engine Journal",
       "tags": [
         "SEO",
@@ -246,20 +525,7 @@
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1ZN1ZwemlRNlBRS2FTNExsZmhVSnRjODk5MUIzTEJXay1EOVJvaVd6THNDcVBwbEJhbHJhQl8ydkU0MDlDN3I3c1dKWmZaeTJwOEt3bENjYkNNdFJIcnVQTzJmSFgzeUhRaE94czdPRk53VTFQX0VrYg?oc=5",
       "date": "2026-12-01T19:16:16+00:00",
       "description": "How to use AI for content strategy without hallucinations &nbsp;&nbsp; Search Engine Land",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "source": "Search Engine Land",
-      "tags": [
-        "SEO",
-        "Google",
-        "AI Search"
-      ]
-    },
-    {
-      "title": "Internal site search is your new landing page: An optimization playbook for AI referral traffic - Search Engine Land",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQd3BtYTRTUlpseUNmNjBCQ2Iwb0J1bkJCUHFsbjRGaW9oV3hoM0phN0xlQnRZNlZsX09uQ3ZfV2JzYU1TQ0oycUJqVHFjaTZxMmtOdTBGYzhkWUhURlgxX2lBcUVvNElLNVpjb1pXZk9pQ2tMQXktUFpuSl82ODRxM0VMR0trVnM4cjZRR28xSVduRmtoY2JZU1NTVk9tRXpOWnE3bUxn?oc=5",
-      "date": "2026-12-01T18:23:24+00:00",
-      "description": "Internal site search is your new landing page: An optimization playbook for AI referral traffic &nbsp;&nbsp; Search Engine Land",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "image": "",
       "source": "Search Engine Land",
       "tags": [
         "SEO",
@@ -272,23 +538,10 @@
       "link": "https://www.searchenginejournal.com/digital-pr-is-not-link-building-6-habits-to-drop/596210/",
       "date": "2026-12-01T18:00:32+00:00",
       "description": "Earn stronger digital PR coverage by replacing link-building habits with relevant pitches, timely stories, and goals that go beyond backlink counts. The post Digital PR Is Not Link Building – 6 Habits To Drop appeared first on Search Engine Journal .",
-      "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/11/customer-reviews-featured-596210-1600x840-1.webp",
+      "image": "",
       "source": "Search Engine Journal",
       "tags": [
         "SEO",
-        "AI Search"
-      ]
-    },
-    {
-      "title": "Google simplifies YouTube and Discover Feed ad requirements - Search Engine Land",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNY1hLY3hmZTZacFdSWnZocks2YU1BYkpTWTdOU3ZSWC00aEczWlBVcVZFQkRHSEhoOFdVbTZrWUV0MjV5TXpLc1Utc3BYUVp3Q2tTanhKcTM1dGV2ek5ycXltaHRMTC00SXBvaVJDVk1PM005eV9uVC1BZEFXRnB2XzlUcmFVX2U5UnJocjk4VEpwbm16ZUhvWmpPbw?oc=5",
-      "date": "2026-12-01T17:57:38+00:00",
-      "description": "Google simplifies YouTube and Discover Feed ad requirements &nbsp;&nbsp; Search Engine Land",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "source": "Search Engine Land",
-      "tags": [
-        "SEO",
-        "Google",
         "AI Search"
       ]
     },
@@ -297,7 +550,7 @@
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdnVhQk5Ta1BBd2dOb19ldkgxY1ppUFRTQVE5YU1YdnhTYms2OGNUREJZS1VUQ0Vfckg1V0NlTS16cnJmWEdvWm1TS2RKUHJsYTVTUTdmOGhZTjlBNXRVYUNvRFhQSHZPbmpqSEs2SWJEOXJCVWFKRGdkVUhFMExHMkZSZ1EzRDVFOWZpSUgwSjZDUmVFeUlYSFRkcEdTa3MxTnFYdXJzaVY?oc=5",
       "date": "2026-12-01T16:37:03+00:00",
       "description": "Google clarifies agency verification requirements for Google Partners &nbsp;&nbsp; Search Engine Land",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "image": "",
       "source": "Search Engine Land",
       "tags": [
         "SEO",
@@ -310,7 +563,7 @@
       "link": "https://www.searchenginejournal.com/be-careful-what-you-prompt-for-the-risks-of-ai-driven-seo/597885/",
       "date": "2026-12-01T15:00:58+00:00",
       "description": "AI agents can optimize your website, but without clear business objectives, they may perfectly \"optimize\" while delivering results that do nothing for your business. The post Be Careful What You Prompt For: The Risks Of AI-Driven SEO appeared first on Search Engine Journal .",
-      "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/11/ai-letters-featured-595011-1600x840-1.webp",
+      "image": "",
       "source": "Search Engine Journal",
       "tags": [
         "SEO",
@@ -318,24 +571,11 @@
       ]
     },
     {
-      "title": "Daily Search Forum Recap: December 1, 2026",
-      "link": "https://www.seroundtable.com/recap-12-01-2026-42653.html",
-      "date": "2026-12-01T15:00:00+00:00",
-      "description": "Here is a recap of what happened in the search forums today, through the eyes of the Search Engine Roundtable and other search forums on the web. It's here, we got the Google AI Mode, AI Overview click data in Google Search Console, with query groups...",
-      "image": "https://www.seroundtable.com/images/ser-feature-graphic-recap.png",
-      "source": "Search Engine Roundtable",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
       "title": "AI agents are expanding SEO’s role from discovery to purchase - Search Engine Land",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRVk1dWFkRW9QWGttd3FOaDdfZGZ6SVpoUGtxRVJySFgyQXNCNXJSSEw2Nm1OS0JZUnRSVUxmUkZFZ1FxVE5zTDdqb1Y0RTdkbHhrcUVObjl5LVJNOVN0LXBGcmsta2RRY2JKd2huOUdKbUh1WUFidktOWTFtREFPNEZlUW0xRVRrWDdoOS1CNWUtTEtxMlAzbzM3aXo?oc=5",
       "date": "2026-12-01T15:00:00+00:00",
       "description": "AI agents are expanding SEO’s role from discovery to purchase &nbsp;&nbsp; Search Engine Land",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "image": "",
       "source": "Search Engine Land",
       "tags": [
         "SEO",
@@ -348,7 +588,7 @@
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA3TWJsMmsxUWN6RlJHWmFzdW5XcWh2YmktTUh6S3JINXZxQldRV184anR4OVBYdnQ1YVN0TXZKSS1sTjlReDZCZlVuT1FvNEpwZm5KWkRLVTRsVlBfbEtnaThVUW1ZZ3dNSWc?oc=5",
       "date": "2026-12-01T14:00:00+00:00",
       "description": "How to write ads for AI Overviews &nbsp;&nbsp; Search Engine Land",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "image": "",
       "source": "Search Engine Land",
       "tags": [
         "SEO",
@@ -361,7 +601,7 @@
       "link": "https://www.searchenginejournal.com/google-merges-preferred-sources-discover-follows-favorites/599557/",
       "date": "2026-12-01T13:45:25+00:00",
       "description": "Preferred Sources and Discover follows are becoming Favorites, one feature that will apply across Top Stories, AI features and Discover. Search profiles expand. The post Google Merges Preferred Sources &#038; Discover Follows Into Favorites appeared first on Search Engine Journal .",
-      "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/11/search-update-d7ef823b3a6f29.jpg",
+      "image": "",
       "source": "Search Engine Journal",
       "tags": [
         "SEO",
@@ -373,7 +613,7 @@
       "link": "https://www.searchenginejournal.com/google-search-console-ai-overviews-ai-mode-clicks/599547/",
       "date": "2026-12-01T13:30:18+00:00",
       "description": "Search Console breaks out clicks and click-through rate from AI Overviews and AI Mode, with AI query groups and an AI impression share figure coming. The post Google Breaks Out AI Overview &amp; AI Mode Clicks In Search Console appeared first on Search Engine Journal .",
-      "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/11/google-search-console-featured.jpg",
+      "image": "",
       "source": "Search Engine Journal",
       "tags": [
         "SEO",
@@ -381,63 +621,11 @@
       ]
     },
     {
-      "title": "Google Search Console Generative Al Click, Query & Impression Share Data",
-      "link": "https://www.seroundtable.com/google-search-console-generative-ai-data-42650.html",
-      "date": "2026-12-01T13:30:00+00:00",
-      "description": "I told you it was coming and it is now here, Google Search Console has not only just given us click data for the Search Console Generative AI features report, we are also getting query groups, and AI impression share data. And yes, this is also for the cross-property dashboard for web, social, and video search performance.",
-      "image": "https://images.seroundtable.com/google-search-console-ai-performance-report-sRKQ8yCK.png",
-      "source": "Search Engine Roundtable",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
-      "title": "Google Search Console Cross Property Dashboard For Web, Social & Video",
-      "link": "https://www.seroundtable.com/google-search-console-cross-property-dashboard-42649.html",
-      "date": "2026-12-01T13:30:00+00:00",
-      "description": "Google is rolling out a new cross property dashboard that combines your web properties with your social and video content properties into one. This will let you \"measure AI Search performance across web, social, and video platforms\" in one place, Google wrote.",
-      "image": "https://images.seroundtable.com/google-search-console-cross-property-report-ILY2HMgj.png",
-      "source": "Search Engine Roundtable",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
-      "title": "Google Search Profiles Goes Global With Insights",
-      "link": "https://www.seroundtable.com/google-search-profiles-goes-global-with-insights-42648.html",
-      "date": "2026-12-01T13:30:00+00:00",
-      "description": "We know Google rolled out Google Search Profiles globally over a week ago, but it has now officially announced it. Along with that, Google also released Search Profiles insights and analytics data to all users.",
-      "image": "https://images.seroundtable.com/google-search-profiles-insights-VbKUNfBX.jpg",
-      "source": "Search Engine Roundtable",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
-      "title": "Google Favorites Combines Preferred Sources & Follow Features",
-      "link": "https://www.seroundtable.com/google-favorites-combines-preferred-sources-and-follow-42647.html",
-      "date": "2026-12-01T13:30:00+00:00",
-      "description": "Google has now replaced the preferred sources feature within Google Search and the follow feature within Google Discover with a single feature named Favorites. Favorites is now how you follow a publisher or creator across Google Search, Top Stories, AI Mode, Google Discover, etc.",
-      "image": "https://images.seroundtable.com/google-search-favorites-khyXFmN8.png",
-      "source": "Search Engine Roundtable",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
       "title": "Google Search Console adds AI click data, query groups, impression share & more - Search Engine Land",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOS3JYajdrckdIT0hmQU1zUl9yaUNkN3pWOUVKeGxhQlZkRzRvOURpTEZhZFF4ZzNHVzcwUkVqbUlLdm1sd0tqeDlVNVFzMlFadnhJTjhxQi0yOTB0RWIwVmNObm9Za2VLZkEweUV4UzJuQ2toQy1YWUY2YUVDYktzNW5LQ3hfb0I0eXF3SUZwNHJkZ0F1TG5Dd1hpdWxvVllQcWNQVVhsZ0RaSFVwYUc3Qg?oc=5",
       "date": "2026-12-01T13:30:00+00:00",
       "description": "Google Search Console adds AI click data, query groups, impression share & more &nbsp;&nbsp; Search Engine Land",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "image": "",
       "source": "Search Engine Land",
       "tags": [
         "SEO",
@@ -450,7 +638,7 @@
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWnFhR1EwM0RYR3FoRXcxeWtXVDZyR2lCTGp4b29wdmNCYVE4eDk1ckgwc3Ytc0ZzenJLdzlXN2VjdkRSR1ZRUDlXSVhzUUgyTklheGZybXRCSzA1aVY5ZElTQTZWaTlMTkducV9HYWtuLXBGVGJWbmM4U0htVmlraE9KZ09adkMyZW0tUGd6ektZV012V2prS1o2ckVETEpiWk55a1RGVkNoZw?oc=5",
       "date": "2026-12-01T13:30:00+00:00",
       "description": "Google Search Profiles rolls out globally and gains insights analytics &nbsp;&nbsp; Search Engine Land",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "image": "",
       "source": "Search Engine Land",
       "tags": [
         "SEO",
@@ -463,7 +651,7 @@
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMWlVWjZmcG4zbHRveWJMRkNOTzVvZVJTbWRXVU16Y1J3RGVRbUdlalZyN19fSlMyZVJZbERxbmJabXBCQWZZdGtIU3NWcjFiblFBLUMyaG5aUXUyV2hxZFF1c1VrNjJFdEo5TjRzZG1aQUN0WDZkUUZFX3I0dXp1MHJqUFFSdEdwd2g0eW1POE83QWRoemV2UDRNcWlwZGpWTWxzYTJzWXVwZw?oc=5",
       "date": "2026-12-01T13:30:00+00:00",
       "description": "Google Search & Discover Favorites replaces preferred sources and follow &nbsp;&nbsp; Search Engine Land",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "image": "",
       "source": "Search Engine Land",
       "tags": [
         "SEO",
@@ -476,76 +664,11 @@
       "link": "https://www.searchenginejournal.com/conductors-aj-kieffer-on-the-cost-of-getting-ai-adoption-wrong/599011/",
       "date": "2026-12-01T13:00:23+00:00",
       "description": "Conductor’s AJ Kieffer explains on SEJ Podcast why frontline managers should set automation requirements and what he asks AI vendors before buying. The post Conductor&#8217;s AJ Kieffer On The Cost Of Getting AI Adoption Wrong appeared first on Search Engine Journal .",
-      "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/11/aj-kieffer-sej-featured-1600x840-1.webp",
+      "image": "",
       "source": "Search Engine Journal",
       "tags": [
         "SEO",
         "AI Search"
-      ]
-    },
-    {
-      "title": "How to automate SEO without losing your brand’s voice - Search Engine Land",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE14MVdscUtwVmR2Z09HdTI2amlsSXIzYVItUHcxbWZleTZyTmtydkxYNndydlhPOER2OFNVR3lFS25XUGVIMk5ObW9jQ1cxcjlmZWdySXduOURTZmZxT3o1czZ2ZVhXNHlVT3VvUw?oc=5",
-      "date": "2026-12-01T13:00:00+00:00",
-      "description": "How to automate SEO without losing your brand’s voice &nbsp;&nbsp; Search Engine Land",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "source": "Search Engine Land",
-      "tags": [
-        "SEO",
-        "Google",
-        "AI Search"
-      ]
-    },
-    {
-      "title": "Google Search Console Sends Out Google Publisher Pulse Survey",
-      "link": "https://www.seroundtable.com/google-publisher-pulse-survey-42646.html",
-      "date": "2026-12-01T12:51:00+00:00",
-      "description": "Google has sent out a \"Google Publisher Pulse Survey\" through Google Search Console that asks all sorts of questions, including AI-focused questions and AI agentic questions.",
-      "image": "https://images.seroundtable.com/google-search-console-publisher-pulse-survey-p0tEMovu.png",
-      "source": "Search Engine Roundtable",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
-      "title": "Google Expands AI Mode Checkout From US To Include Australia & India",
-      "link": "https://www.seroundtable.com/google-ai-mode-checkout-us-australia-india-42654.html",
-      "date": "2026-12-01T12:41:00+00:00",
-      "description": "Google AI Mode now lets searchers checkout and buy products within Search for users not just in the United States but also in Australia and India. Google launched UCP, Universal Commerce Protocol, powered checkout in AI Mode earlier this year and now it is available to more users.",
-      "image": "",
-      "source": "Search Engine Roundtable",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
-      "title": "Google Search History Setting Lets You Opt Out Of AI Training",
-      "link": "https://www.seroundtable.com/ai-training-google-search-history-42645.html",
-      "date": "2026-12-01T12:31:00+00:00",
-      "description": "Google added a new search setting to let you opt out of AI training for Google Search History. The setting I believe is named \"Allow review of saved media to help improve Google Al.\" It says, \"Allow review of your media to train Google's generative Al models so they work even better\" and you can check it or uncheck it.",
-      "image": "",
-      "source": "Search Engine Roundtable",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
-      "title": "New Google Ads Featured Actions",
-      "link": "https://www.seroundtable.com/google-ads-featured-actions-42655.html",
-      "date": "2026-12-01T12:27:00+00:00",
-      "description": "Google Ads published a new help document on something they call \"featured actions.\" It says, \"Featured actions show a communication bar on your website when visitors arrive from your search ad.\"",
-      "image": "",
-      "source": "Search Engine Roundtable",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
       ]
     },
     {
@@ -553,18 +676,6 @@
       "link": "https://www.searchenginejournal.com/local-seo-in-2027-which-kpis-should-guide-your-strategy/599515/",
       "date": "2026-12-01T08:45:01+00:00",
       "description": "Learn how AI discovery changes local SEO priorities and which visibility KPIs to track beyond rankings. Join Alchemer on December 15 at 2 PM ET. The post Local SEO In 2027: Which KPIs Should Guide Your Strategy? [Webinar] appeared first on Search Engine Journal .",
-      "image": "",
-      "source": "Search Engine Journal",
-      "tags": [
-        "SEO",
-        "AI Search"
-      ]
-    },
-    {
-      "title": "Negative Search Result Removal: DIY, Lawyer, Or Reputation Firm? via @sejournal, @EraseDotCom",
-      "link": "https://www.searchenginejournal.com/remove-negative-search-results-erase-spa/594582/",
-      "date": "2026-12-01T06:00:14+00:00",
-      "description": "A client just sent you a link they want gone. Here's when to handle it yourself, when to call a lawyer, and more. The post Negative Search Result Removal: DIY, Lawyer, Or Reputation Firm? appeared first on Search Engine Journal .",
       "image": "",
       "source": "Search Engine Journal",
       "tags": [
@@ -590,36 +701,12 @@
       "link": "https://developers.google.com/search/blog/2026/12/search-generative-ai-insights",
       "date": "2026-12-01T00:00:00+00:00",
       "description": "With AI in Search, people are bringing more nuanced and specific questions to Google, while increasingly seeking out content across a range of media formats and from sources they trust. To help publishers, brands, and creators get discovered, we have been building new reporting tools in Search Console that provide clearer visibility into how people find their content on Google Search.",
-      "image": "",
+      "image": "https://developers.google.com/search/blog/images/query-groups-closeup.png",
       "source": "Google Search Central",
       "tags": [
         "Google",
         "SEO",
         "Technical"
-      ]
-    },
-    {
-      "title": "Google’s 10-Q Says CPCs Rose 4% – One Advertiser Says Costs Tripled via @sejournal, @gregjarboe",
-      "link": "https://www.searchenginejournal.com/googles-10-q-says-cpcs-rose-4-one-advertiser-says-costs-tripled/598148/",
-      "date": "2026-11-30T20:00:19+00:00",
-      "description": "Check whether higher click prices or slipping ad positions are driving up your Google Ads costs before you move your budget. The post Google&#8217;s 10-Q Says CPCs Rose 4% – One Advertiser Says Costs Tripled appeared first on Search Engine Journal .",
-      "image": "",
-      "source": "Search Engine Journal",
-      "tags": [
-        "SEO",
-        "AI Search"
-      ]
-    },
-    {
-      "title": "Google Wants Discover To Cover Topics No One Has Written About via @sejournal, @MattGSouthern",
-      "link": "https://www.searchenginejournal.com/google-ai-discover-roadmap/599487/",
-      "date": "2026-11-30T18:57:17+00:00",
-      "description": "An internal Google Search roadmap describes an AI-driven Discover feed that could catch people up on events even when no one has written about them. The post Google Wants Discover To Cover Topics No One Has Written About appeared first on Search Engine Journal .",
-      "image": "",
-      "source": "Search Engine Journal",
-      "tags": [
-        "SEO",
-        "AI Search"
       ]
     },
     {
@@ -632,93 +719,6 @@
       "tags": [
         "SEO",
         "Google",
-        "AI Search"
-      ]
-    },
-    {
-      "title": "Google Ads introduces $5 daily minimum for Demand Gen campaigns - Search Engine Land",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaHRBMTR0ZTdSbEl3dEoyT3htN21qMFplbTk1eXlsdFlGaEVIdXlQMi1RTm9KczlLaDBmcGtwZ2Z5Ujl1dDJZQnZzVzd2RExjS1JjQW10S1RGR1EyQmtUeXJONTNDYjB3Sk9jQUhCblRzbzk1Q3dsd2o5ZDhCMFU5M3dkVjlVRkNyMUduQW1KZkNJSlVPNi1NWGhpNmg5dVU?oc=5",
-      "date": "2026-11-30T17:51:34+00:00",
-      "description": "Google Ads introduces $5 daily minimum for Demand Gen campaigns &nbsp;&nbsp; Search Engine Land",
-      "image": "",
-      "source": "Search Engine Land",
-      "tags": [
-        "SEO",
-        "Google",
-        "AI Search"
-      ]
-    },
-    {
-      "title": "Google To Turn On PMax Image Extraction By Default Starting Dec. 4 via @sejournal, @MattGSouthern",
-      "link": "https://www.searchenginejournal.com/google-pmax-image-extraction-default/599475/",
-      "date": "2026-11-30T17:30:50+00:00",
-      "description": "Google will turn on landing page image extraction by default for new Performance Max campaigns, even when the account-level Dynamic images setting is off. The post Google To Turn On PMax Image Extraction By Default Starting Dec. 4 appeared first on Search Engine Journal .",
-      "image": "",
-      "source": "Search Engine Journal",
-      "tags": [
-        "SEO",
-        "AI Search"
-      ]
-    },
-    {
-      "title": "Google Search Console sends out a survey about AI search features - Search Engine Land",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYVJnU1lYSHZ4WjVqazlmVkZQYzF3d2lIbmxpb1Q4cm1SQkVYNGwweEczOE5Qa1JoXy1rVGJyTjVuem90cTA3Z09VR1NKSHRMenFVai03dVB2clpVcVU2UFRpV184T3BiazZqVkg5U1g1VTEycW1RY1l2SUczSk5Db2laSURCMk5yay1Wb0hsUFp5Q3hjalRkXzhJRkFKQnl0MzhF?oc=5",
-      "date": "2026-11-30T16:58:42+00:00",
-      "description": "Google Search Console sends out a survey about AI search features &nbsp;&nbsp; Search Engine Land",
-      "image": "",
-      "source": "Search Engine Land",
-      "tags": [
-        "SEO",
-        "Google",
-        "AI Search"
-      ]
-    },
-    {
-      "title": "Google Search Console AI performance report to get click data - Search Engine Land",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRExfX2hMSkhONFprSWxCaURGQXBUd0hZYUxhWmdFbUhrbW81bFpGTkZNOGkzSmZfRE9CeVM5OGU3QzhFUm1fTFN1R3RaVDM3Nk5JZ0stSXROSXRHTktqZGFVRTRaTzEwUmNRb2FxNldhWE1zWXpRU2VQYmxMNjNLM1ZMVnRrdFVqdW5KMURvVnNCektQcmdGRmU0Smhsdw?oc=5",
-      "date": "2026-11-30T16:49:34+00:00",
-      "description": "Google Search Console AI performance report to get click data &nbsp;&nbsp; Search Engine Land",
-      "image": "",
-      "source": "Search Engine Land",
-      "tags": [
-        "SEO",
-        "Google",
-        "AI Search"
-      ]
-    },
-    {
-      "title": "SEO Tests That Look Neutral On Traffic Can Still Move AI Impressions via @sejournal, @MattGSouthern",
-      "link": "https://www.searchenginejournal.com/google-ai-impressions-no-clear-traffic-change-searchpilot/599461/",
-      "date": "2026-11-30T16:48:02+00:00",
-      "description": "SearchPilot found that Google AI impressions moved in 10 page tests where organic traffic showed no clear change. The post SEO Tests That Look Neutral On Traffic Can Still Move AI Impressions appeared first on Search Engine Journal .",
-      "image": "",
-      "source": "Search Engine Journal",
-      "tags": [
-        "SEO",
-        "AI Search"
-      ]
-    },
-    {
-      "title": "AI Content Needs A Context Layer – 7 Assets Competitors Can’t Copy",
-      "link": "https://www.searchenginejournal.com/how-to-build-the-context-layer-that-makes-ai-content-non-commodity/595011/",
-      "date": "2026-11-30T15:00:51+00:00",
-      "description": "Build an AI content workflow that turns expert insights, client results, and brand positions into articles competitors can't replicate. The post AI Content Needs A Context Layer – 7 Assets Competitors Can&#8217;t Copy appeared first on Search Engine Journal .",
-      "image": "",
-      "source": "Search Engine Journal",
-      "tags": [
-        "SEO",
-        "AI Search"
-      ]
-    },
-    {
-      "title": "AI Shopping Agents Are Starting To Buy – 7 Website Fixes For 2027",
-      "link": "https://www.searchenginejournal.com/ai-shopping-agents-are-starting-to-buy-what-websites-need/598647/",
-      "date": "2026-11-30T13:00:48+00:00",
-      "description": "AI shopping agents research, compare and shortlist products, and are starting to buy. Seven steps prepare your website for agent traffic and purchases in 2027. The post AI Shopping Agents Are Starting To Buy – 7 Website Fixes For 2027 appeared first on Search Engine Journal .",
-      "image": "",
-      "source": "Search Engine Journal",
-      "tags": [
-        "SEO",
         "AI Search"
       ]
     },
@@ -740,7 +740,7 @@
       "link": "https://developers.google.com/search/blog/2026/11/crawling-cdn",
       "date": "2026-11-11T00:00:00+00:00",
       "description": "Deploying a Content Delivery Network (CDN) to distribute your site&#39;s assets across fast, globally distributed edge servers closer to users can be a major upgrade for any growing site: it lowers visitor latency and shields your origin server (the backend source of truth holding your original content) from heavy traffic.",
-      "image": "",
+      "image": "https://developers.google.com/search/blog/images/crawling-cdn-captcha.png",
       "source": "Google Search Central",
       "tags": [
         "Google",
@@ -753,7 +753,7 @@
       "link": "https://developers.google.com/search/blog/2026/11/search-central-live-zurich-2026",
       "date": "2026-11-04T00:00:00+00:00",
       "description": "Search Central Live is coming to Zurich on December 4, 2026!",
-      "image": "",
+      "image": "https://developers.google.com/search/blog/images/search-central-live-emea/search-central-live-zurich-2026.jpg",
       "source": "Google Search Central",
       "tags": [
         "Google",
@@ -792,7 +792,7 @@
       "link": "https://developers.google.com/search/blog/2026/09/web-multimodal-in-sc",
       "date": "2026-09-24T00:00:00+00:00",
       "description": "Understanding how users find your content is crucial for any publisher or site owner. As Search evolves to include more visual and multimodal experiences, we want to ensure you have the data you need to analyze your performance.",
-      "image": "",
+      "image": "https://developers.google.com/search/blog/images/lens_pr_image_new@2x.png",
       "source": "Google Search Central",
       "tags": [
         "Google",
@@ -805,7 +805,7 @@
       "link": "https://developers.google.com/search/blog/2026/09/scl-dd-europe-2026-community-speakers",
       "date": "2026-09-16T00:00:00+00:00",
       "description": "It&#39;s happening! We are absolutely pumped that we&#39;re just about two weeks away from Search Central Live Deep Dive Europe 2026! From September 30 to October 2, 2026, the Google Search Central team is heading to the gorgeous city of Barcelona, Spain for three days of deep technical exploration, networking, and collaboration.",
-      "image": "",
+      "image": "https://services.google.com/fh/files/events/alex-wright.jpg",
       "source": "Google Search Central",
       "tags": [
         "Google",
@@ -818,7 +818,7 @@
       "link": "https://developers.google.com/search/blog/2026/09/search-central-live-india-2026",
       "date": "2026-09-14T00:00:00+00:00",
       "description": "Remember back in March when we told our Indian community to &quot;sit tight&quot; while we figured out the APAC event calendar? Hopefully, you didn&#39;t take that too literally, because sitting tight for six months is probably not great for your back. In any case, you can finally stand up and stretch: Search Central Live is officially returning to India in 2026, specifically to Bengaluru!",
-      "image": "",
+      "image": "https://developers.google.com/search/blog/images/search-central-live-apac/2026/search-central-live-india-2026.png",
       "source": "Google Search Central",
       "tags": [
         "Google",
