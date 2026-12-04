@@ -1,17 +1,79 @@
 {
-  "updatedAt": "2026-12-03T19:29:45.642565+00:00",
+  "updatedAt": "2026-12-04T09:59:30.843994+00:00",
   "items": [
     {
-      "title": "Google overhauls Shopping ads carousel in Europe - Search Engine Land",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZUp0bmVraHZDdVRsTTlKTXNtUjE2X0xkVHVxTnVIRl9xdHFrMEVwdHU3WHZOaFNVXzFZcVllM1g0WjhRMUctRlZfd2ZxNzBXSHExUVU3ZkdZQXZRNW5LN1UzbUZIRTNwTUVBckt1NDh0ZW50Tjlhb3pNa3V2Rkd4RTJad2ZBM3lubTBDNQ?oc=5",
-      "date": "2026-12-03T19:24:57+00:00",
-      "description": "Google overhauls Shopping ads carousel in Europe &nbsp;&nbsp; Search Engine Land",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "source": "Search Engine Land",
+      "title": "Google’s UK AI Click Tag Travels With Shared Links via @sejournal, @MattGSouthern",
+      "link": "https://www.searchenginejournal.com/google-uk-ai-click-tag-shared-links/600178/",
+      "date": "2026-12-04T02:57:41+00:00",
+      "description": "A URL parameter marks UK clicks from AI Overviews and AI Mode, but shared links carry it too, so analytics segments need a referrer check. The post Google&#8217;s UK AI Click Tag Travels With Shared Links appeared first on Search Engine Journal .",
+      "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-uk-ai-click-tag.jpg",
+      "source": "Search Engine Journal",
       "tags": [
         "SEO",
-        "Google",
         "AI Search"
+      ]
+    },
+    {
+      "title": "Google’s Core Update Saw Blog Traffic Fall As Store Pages Gained via @sejournal, @MattGSouthern",
+      "link": "https://www.searchenginejournal.com/googles-core-update-saw-blog-traffic-fall-as-store-pages-gained/600168/",
+      "date": "2026-12-04T02:24:36+00:00",
+      "description": "Across one agency's client sites, blog posts lost rankings in the core update's first two weeks while product and category pages gained clicks. The post Google&#8217;s Core Update Saw Blog Traffic Fall As Store Pages Gained appeared first on Search Engine Journal .",
+      "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/blog-rankings-core-update.jpg",
+      "source": "Search Engine Journal",
+      "tags": [
+        "SEO",
+        "AI Search"
+      ]
+    },
+    {
+      "title": "Google Aggregator & Supplier Features Can Show In AI Mode / AI Overviews",
+      "link": "https://www.seroundtable.com/google-aggregator-supplier-ai-search-42682.html",
+      "date": "2026-12-04T02:13:00+00:00",
+      "description": "Google updated the aggregator feature and supplier feature help documentation to state that these features can also in the AI Mode and AI Overviews results within Google Search. This follows Google's update to the ecosystem carousel documentation earlier today, which added AI Mode support.",
+      "image": "https://images.seroundtable.com/aggregator-google-ai-mode-no598DJR.png",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "Gemini 4 Neon Now On Google AI Mode For Subscribers",
+      "link": "https://www.seroundtable.com/google-ai-mode-gemini-4-neon-42681.html",
+      "date": "2026-12-04T02:02:00+00:00",
+      "description": "Google AI Mode in Google Search now offers the latest Gemini model, Gemini 4 Neon, for Google AI Pro & Ultra subscribers. Google announced Gemini 4 Neon a couple of weeks ago and it is now finally in Google AI Mode.",
+      "image": "https://images.seroundtable.com/gemini-4-neon-google-ai-mode-XLvCr1Y8.jpg",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "Your AI Shopping Assistant Chooses From What The Store Hands It via @sejournal, @slobodanmanic",
+      "link": "https://www.searchenginejournal.com/your-ai-shopping-assistant-chooses-from-what-the-store-hands-it/599622/",
+      "date": "2026-12-03T20:00:57+00:00",
+      "description": "Advertisers pay Walmart for sales, and Walmart helps choose what customers see. It has not said that changes for Meta's Muse. The post Your AI Shopping Assistant Chooses From What The Store Hands It appeared first on Search Engine Journal .",
+      "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/ai-shopping-assistant-109.webp",
+      "source": "Search Engine Journal",
+      "tags": [
+        "SEO",
+        "AI Search"
+      ]
+    },
+    {
+      "title": "Comparison Shopping Service (CSS) To Control Google Shopping Ads Carousel",
+      "link": "https://www.seroundtable.com/css-google-shopping-carousel-changes-42679.html",
+      "date": "2026-12-03T18:45:00+00:00",
+      "description": "I am hearing rumors of really big changes coming to the Google Shopping carousel within most of the European regions where instead of competing for individual ad positions within a Google Shopping Ads carousel, Comparison Shopping Services (CSSs) will now compete to display their own version of the entire Google Shopping Ads carousel.",
+      "image": "https://images.seroundtable.com/shoparize-mockup-RtnO0tBw.jpg",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
       ]
     },
     {
@@ -95,19 +157,6 @@
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMnpaaTBaMjhqMFZHcTgzY1pWTDl5alRQcGd0TWIybW8zLVB0M1g3cnB3WTNNdmJFZS00eHZfczZ5ejlRaWtYcS1iV3lFTnpyRkk3NlBHanV0ZnN4YllNamNOYklhNzBfU3AzSThoV0t6QXpYX2lpbTh5NnJySkpSb193OFVDTlg3Zk5BRGMwclJUU29DSTU1WXpBRXNCQVhUcWc?oc=5",
       "date": "2026-12-03T15:00:00+00:00",
       "description": "What AI Overviews mean for every stage of the paid search funnel &nbsp;&nbsp; Search Engine Land",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "source": "Search Engine Land",
-      "tags": [
-        "SEO",
-        "Google",
-        "AI Search"
-      ]
-    },
-    {
-      "title": "Before you buy ChatGPT ads, fix what AI says about you - Search Engine Land",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUjJFcm4wTEQtNFZ3czd1b3NWVXN6RGNWUm1sMUlmZjc3U1dpSnNoRlhLTjk1QVcySDEtRmxvOVYtdS1zQU5salRha1ZhaC1ZckJWMWp3YXdYM0F3dzZmcEZRVmoyRjVITDF6d0lBZ21aTEVWNDY2R1c1U1lEQnM0VWdhTjRTRTFn?oc=5",
-      "date": "2026-12-03T14:00:00+00:00",
-      "description": "Before you buy ChatGPT ads, fix what AI says about you &nbsp;&nbsp; Search Engine Land",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "source": "Search Engine Land",
       "tags": [
@@ -232,10 +281,10 @@
       ]
     },
     {
-      "title": "AI Referrals Convert 72% Better Than Non-AI Traffic On Cyber Monday via @sejournal, @MattGSouthern",
+      "title": "AI Referrals Generate 2X Non-AI Revenue Per Visit On Cyber Monday via @sejournal, @MattGSouthern",
       "link": "https://www.searchenginejournal.com/cyber-monday-ai-visits-converted-better-than-other-traffic/599983/",
       "date": "2026-12-02T20:47:52+00:00",
-      "description": "Visits from AI tools brought retailers more revenue per visit than other traffic on Cyber Monday, and the gap widened from a year earlier. The post AI Referrals Convert 72% Better Than Non-AI Traffic On Cyber Monday appeared first on Search Engine Journal .",
+      "description": "Visits from AI tools brought retailers more revenue per visit than other traffic on Cyber Monday, and the gap widened from a year earlier. The post AI Referrals Generate 2X Non-AI Revenue Per Visit On Cyber Monday appeared first on Search Engine Journal .",
       "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/cyber-monday-ai-shopping.jpg",
       "source": "Search Engine Journal",
       "tags": [
@@ -357,19 +406,6 @@
       ]
     },
     {
-      "title": "How to adapt your PPC strategy for traditional search and AI Mode - Search Engine Land",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVHBQWE54VHN2WXdwZGc2YzRLblZSSXNjX2c0RG5ZXzRUczJXdUR6UW1Galh2X0tfRkl2R01JY3RqRkViNms0cE5rLUZPMHpDbmNtb0pTSWIwMFhTeFdiVXFfSUIzRlZDbEdDQjBpSTFXbjFibDl5R3d4LUg3QUZObzAtNjBNVTNT?oc=5",
-      "date": "2026-12-02T15:00:00+00:00",
-      "description": "How to adapt your PPC strategy for traditional search and AI Mode &nbsp;&nbsp; Search Engine Land",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "source": "Search Engine Land",
-      "tags": [
-        "SEO",
-        "Google",
-        "AI Search"
-      ]
-    },
-    {
       "title": "3 Meta Ads challenges you can address with search data - Search Engine Land",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4zRW5CbHowcG94cUxFRldtdUlTY2RFUWxuQ3VYa20xQU9XMmMwT18tOG1pSUQtdUhEeGZoMU9hV3dySFNqMzc3dmNMVmxHV0p0QThpSW1nX2lNME9jcjZxWDUwSUVRUml0dkVQX2ZQeEZJTS1rX3c?oc=5",
       "date": "2026-12-02T14:00:00+00:00",
@@ -433,45 +469,6 @@
       ]
     },
     {
-      "title": "Google AI Overviews For Brands & Its Reputation Management Concerns",
-      "link": "https://www.seroundtable.com/google-ai-overviews-reputation-management-42635.html",
-      "date": "2026-12-02T12:41:00+00:00",
-      "description": "As you know, Google is showing AI Overviews for brand names now, often and they almost always show up on the right side. But did you know these AI Overviews sometimes don't say the most positive things about your brand?",
-      "image": "https://images.seroundtable.com/american-outfitters-tan0zLmL.jpg",
-      "source": "Search Engine Roundtable",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
-      "title": "Google Ads AI Disclosure Label: Ad Created Or Edited With AI",
-      "link": "https://www.seroundtable.com/google-ai-disclosure-ad-label-42656.html",
-      "date": "2026-12-02T12:31:00+00:00",
-      "description": "We know Google Ads labels some ads with AI labels, such as made with AI or edited with AI. Here is a new label format that says \"AI Disclosure: Ad created or edited with AI.\"",
-      "image": "https://images.seroundtable.com/google-ai-disclosure-ad-label-geEreFVE.jpg",
-      "source": "Search Engine Roundtable",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
-      "title": "Google AI Mode & AI Overview Click Through Rates Aren't Bad For All",
-      "link": "https://www.seroundtable.com/google-ai-mode-ai-overview-ctr-42658.html",
-      "date": "2026-12-02T12:21:00+00:00",
-      "description": "Google finally provided click and click-through rate data in Google Search Console for AI Mode and AI Overviews, i.e. generative AI search features, and the click-through rates being shared online are a big mix from some saying they are worse than normal search, some saying they are the same, and some saying they are even better. The truth is, it depends on the query and the content and if that AI response warrants a click or not.",
-      "image": "https://images.seroundtable.com/ctr-google-ai-report-ySrvJBRt.jpg",
-      "source": "Search Engine Roundtable",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
       "title": "How to find more SEO opportunities in Google AI Overviews - Search Engine Land",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYVBSSTRKX081YTJEdE1QVGRhUW9lWkFjMkwzRTVodXc2NEZ4UzR3T2tHckNrY0dUcHdCd2l5aVMwaDB6bERqMHB1VnZ5U3JENHNXVGp5cU5ZbkZaQ2NPeHVsVVRBSEJRd1VRLUZDUG1WSG1LaXNaTEVvN1dsYUdERmlVUEROcVZ2YmsxRlZLcmhTNThkaXZ5MA?oc=5",
       "date": "2026-12-02T12:00:00+00:00",
@@ -497,10 +494,10 @@
       ]
     },
     {
-      "title": "Google AI CTR Was Less Than Half Of Web CTR In 10-Site Check via @sejournal, @MattGSouthern",
+      "title": "Google’s New AI Click Data: Early Numbers From Real Websites via @sejournal, @MattGSouthern",
       "link": "https://www.searchenginejournal.com/google-ai-ctr-vs-web-search-10-site-check/599708/",
       "date": "2026-12-01T21:12:15+00:00",
-      "description": "An early 10-site check put the combined click-through rate from AI Overviews and AI Mode well below web search. The post Google AI CTR Was Less Than Half Of Web CTR In 10-Site Check appeared first on Search Engine Journal .",
+      "description": "An early 10-site check put the combined click-through rate from AI Overviews and AI Mode well below web search. The post Google’s New AI Click Data: Early Numbers From Real Websites appeared first on Search Engine Journal .",
       "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-ai-ctr-featured-stock.jpg",
       "source": "Search Engine Journal",
       "tags": [
@@ -521,19 +518,6 @@
       ]
     },
     {
-      "title": "How to use AI for content strategy without hallucinations - Search Engine Land",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1ZN1ZwemlRNlBRS2FTNExsZmhVSnRjODk5MUIzTEJXay1EOVJvaVd6THNDcVBwbEJhbHJhQl8ydkU0MDlDN3I3c1dKWmZaeTJwOEt3bENjYkNNdFJIcnVQTzJmSFgzeUhRaE94czdPRk53VTFQX0VrYg?oc=5",
-      "date": "2026-12-01T19:16:16+00:00",
-      "description": "How to use AI for content strategy without hallucinations &nbsp;&nbsp; Search Engine Land",
-      "image": "",
-      "source": "Search Engine Land",
-      "tags": [
-        "SEO",
-        "Google",
-        "AI Search"
-      ]
-    },
-    {
       "title": "Digital PR Is Not Link Building – 6 Habits To Drop",
       "link": "https://www.searchenginejournal.com/digital-pr-is-not-link-building-6-habits-to-drop/596210/",
       "date": "2026-12-01T18:00:32+00:00",
@@ -542,19 +526,6 @@
       "source": "Search Engine Journal",
       "tags": [
         "SEO",
-        "AI Search"
-      ]
-    },
-    {
-      "title": "Google clarifies agency verification requirements for Google Partners - Search Engine Land",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdnVhQk5Ta1BBd2dOb19ldkgxY1ppUFRTQVE5YU1YdnhTYms2OGNUREJZS1VUQ0Vfckg1V0NlTS16cnJmWEdvWm1TS2RKUHJsYTVTUTdmOGhZTjlBNXRVYUNvRFhQSHZPbmpqSEs2SWJEOXJCVWFKRGdkVUhFMExHMkZSZ1EzRDVFOWZpSUgwSjZDUmVFeUlYSFRkcEdTa3MxTnFYdXJzaVY?oc=5",
-      "date": "2026-12-01T16:37:03+00:00",
-      "description": "Google clarifies agency verification requirements for Google Partners &nbsp;&nbsp; Search Engine Land",
-      "image": "",
-      "source": "Search Engine Land",
-      "tags": [
-        "SEO",
-        "Google",
         "AI Search"
       ]
     },
@@ -584,19 +555,6 @@
       ]
     },
     {
-      "title": "How to write ads for AI Overviews - Search Engine Land",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA3TWJsMmsxUWN6RlJHWmFzdW5XcWh2YmktTUh6S3JINXZxQldRV184anR4OVBYdnQ1YVN0TXZKSS1sTjlReDZCZlVuT1FvNEpwZm5KWkRLVTRsVlBfbEtnaThVUW1ZZ3dNSWc?oc=5",
-      "date": "2026-12-01T14:00:00+00:00",
-      "description": "How to write ads for AI Overviews &nbsp;&nbsp; Search Engine Land",
-      "image": "",
-      "source": "Search Engine Land",
-      "tags": [
-        "SEO",
-        "Google",
-        "AI Search"
-      ]
-    },
-    {
       "title": "Google Merges Preferred Sources & Discover Follows Into Favorites via @sejournal, @MattGSouthern",
       "link": "https://www.searchenginejournal.com/google-merges-preferred-sources-discover-follows-favorites/599557/",
       "date": "2026-12-01T13:45:25+00:00",
@@ -609,14 +567,15 @@
       ]
     },
     {
-      "title": "Google Breaks Out AI Overview & AI Mode Clicks In Search Console via @sejournal, @MattGSouthern",
-      "link": "https://www.searchenginejournal.com/google-search-console-ai-overviews-ai-mode-clicks/599547/",
-      "date": "2026-12-01T13:30:18+00:00",
-      "description": "Search Console breaks out clicks and click-through rate from AI Overviews and AI Mode, with AI query groups and an AI impression share figure coming. The post Google Breaks Out AI Overview &amp; AI Mode Clicks In Search Console appeared first on Search Engine Journal .",
+      "title": "Google Search & Discover Favorites replaces preferred sources and follow - Search Engine Land",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMWlVWjZmcG4zbHRveWJMRkNOTzVvZVJTbWRXVU16Y1J3RGVRbUdlalZyN19fSlMyZVJZbERxbmJabXBCQWZZdGtIU3NWcjFiblFBLUMyaG5aUXUyV2hxZFF1c1VrNjJFdEo5TjRzZG1aQUN0WDZkUUZFX3I0dXp1MHJqUFFSdEdwd2g0eW1POE83QWRoemV2UDRNcWlwZGpWTWxzYTJzWXVwZw?oc=5",
+      "date": "2026-12-01T13:30:00+00:00",
+      "description": "Google Search & Discover Favorites replaces preferred sources and follow &nbsp;&nbsp; Search Engine Land",
       "image": "",
-      "source": "Search Engine Journal",
+      "source": "Search Engine Land",
       "tags": [
         "SEO",
+        "Google",
         "AI Search"
       ]
     },
@@ -647,39 +606,15 @@
       ]
     },
     {
-      "title": "Google Search & Discover Favorites replaces preferred sources and follow - Search Engine Land",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMWlVWjZmcG4zbHRveWJMRkNOTzVvZVJTbWRXVU16Y1J3RGVRbUdlalZyN19fSlMyZVJZbERxbmJabXBCQWZZdGtIU3NWcjFiblFBLUMyaG5aUXUyV2hxZFF1c1VrNjJFdEo5TjRzZG1aQUN0WDZkUUZFX3I0dXp1MHJqUFFSdEdwd2g0eW1POE83QWRoemV2UDRNcWlwZGpWTWxzYTJzWXVwZw?oc=5",
-      "date": "2026-12-01T13:30:00+00:00",
-      "description": "Google Search & Discover Favorites replaces preferred sources and follow &nbsp;&nbsp; Search Engine Land",
+      "title": "How to automate SEO without losing your brand’s voice - Search Engine Land",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE14MVdscUtwVmR2Z09HdTI2amlsSXIzYVItUHcxbWZleTZyTmtydkxYNndydlhPOER2OFNVR3lFS25XUGVIMk5ObW9jQ1cxcjlmZWdySXduOURTZmZxT3o1czZ2ZVhXNHlVT3VvUw?oc=5",
+      "date": "2026-12-01T13:00:00+00:00",
+      "description": "How to automate SEO without losing your brand’s voice &nbsp;&nbsp; Search Engine Land",
       "image": "",
       "source": "Search Engine Land",
       "tags": [
         "SEO",
         "Google",
-        "AI Search"
-      ]
-    },
-    {
-      "title": "Conductor’s AJ Kieffer On The Cost Of Getting AI Adoption Wrong via @sejournal, @hethr_campbell",
-      "link": "https://www.searchenginejournal.com/conductors-aj-kieffer-on-the-cost-of-getting-ai-adoption-wrong/599011/",
-      "date": "2026-12-01T13:00:23+00:00",
-      "description": "Conductor’s AJ Kieffer explains on SEJ Podcast why frontline managers should set automation requirements and what he asks AI vendors before buying. The post Conductor&#8217;s AJ Kieffer On The Cost Of Getting AI Adoption Wrong appeared first on Search Engine Journal .",
-      "image": "",
-      "source": "Search Engine Journal",
-      "tags": [
-        "SEO",
-        "AI Search"
-      ]
-    },
-    {
-      "title": "Local SEO In 2027: Which KPIs Should Guide Your Strategy? [Webinar] via @sejournal, @hethr_campbell",
-      "link": "https://www.searchenginejournal.com/local-seo-in-2027-which-kpis-should-guide-your-strategy/599515/",
-      "date": "2026-12-01T08:45:01+00:00",
-      "description": "Learn how AI discovery changes local SEO priorities and which visibility KPIs to track beyond rankings. Join Alchemer on December 15 at 2 PM ET. The post Local SEO In 2027: Which KPIs Should Guide Your Strategy? [Webinar] appeared first on Search Engine Journal .",
-      "image": "",
-      "source": "Search Engine Journal",
-      "tags": [
-        "SEO",
         "AI Search"
       ]
     },
@@ -714,6 +649,71 @@
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1mZFNBcmc4ekZ4aU9MdlVMbVZSZDFBWHQxMngwT3hteDBtcmdTRjA2V1IxSEx4RDd1bjl2Vm4xR3VnX1JEc1NUczN6VWxmbEpJZUpqUFVZLURCdUJhWmpxTkxzTmhnTUExVG83Q0djaVlWN09yYWMzZ1NqbTR0QQ?oc=5",
       "date": "2026-11-30T18:15:25+00:00",
       "description": "Google Position 1 CTR fell 44% in 2026: Study &nbsp;&nbsp; Search Engine Land",
+      "image": "",
+      "source": "Search Engine Land",
+      "tags": [
+        "SEO",
+        "Google",
+        "AI Search"
+      ]
+    },
+    {
+      "title": "Google Search Console sends out a survey about AI search features - Search Engine Land",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYVJnU1lYSHZ4WjVqazlmVkZQYzF3d2lIbmxpb1Q4cm1SQkVYNGwweEczOE5Qa1JoXy1rVGJyTjVuem90cTA3Z09VR1NKSHRMenFVai03dVB2clpVcVU2UFRpV184T3BiazZqVkg5U1g1VTEycW1RY1l2SUczSk5Db2laSURCMk5yay1Wb0hsUFp5Q3hjalRkXzhJRkFKQnl0MzhF?oc=5",
+      "date": "2026-11-30T16:58:42+00:00",
+      "description": "Google Search Console sends out a survey about AI search features &nbsp;&nbsp; Search Engine Land",
+      "image": "",
+      "source": "Search Engine Land",
+      "tags": [
+        "SEO",
+        "Google",
+        "AI Search"
+      ]
+    },
+    {
+      "title": "Google Search Console AI performance report to get click data - Search Engine Land",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRExfX2hMSkhONFprSWxCaURGQXBUd0hZYUxhWmdFbUhrbW81bFpGTkZNOGkzSmZfRE9CeVM5OGU3QzhFUm1fTFN1R3RaVDM3Nk5JZ0stSXROSXRHTktqZGFVRTRaTzEwUmNRb2FxNldhWE1zWXpRU2VQYmxMNjNLM1ZMVnRrdFVqdW5KMURvVnNCektQcmdGRmU0Smhsdw?oc=5",
+      "date": "2026-11-30T16:49:34+00:00",
+      "description": "Google Search Console AI performance report to get click data &nbsp;&nbsp; Search Engine Land",
+      "image": "",
+      "source": "Search Engine Land",
+      "tags": [
+        "SEO",
+        "Google",
+        "AI Search"
+      ]
+    },
+    {
+      "title": "Google Search to become personal knowledge agent in 2027: Report - Search Engine Land",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdjRKa2tZZUZVcnA3cXh4cGJjWkVDZ3J2dnBmNXI3dnptLU5mYUh4dmsxd0RNMlZMOUtESnZOeDZkU2sxM0lZWjBHRHBlVEtDZmNpRVItLTRNSUpfWWh5dzZnZF9JV0x2UGlRY1RpXzNCTzhUQVRwSXVaYUUzQ0Y0S19wWkZJaW53SVZwSmJlbUd0akx6TWRCMGwzMzlmVzUtS1pET2JzOA?oc=5",
+      "date": "2026-11-30T14:33:13+00:00",
+      "description": "Google Search to become personal knowledge agent in 2027: Report &nbsp;&nbsp; Search Engine Land",
+      "image": "",
+      "source": "Search Engine Land",
+      "tags": [
+        "SEO",
+        "Google",
+        "AI Search"
+      ]
+    },
+    {
+      "title": "Why you should still run Standard Shopping alongside Performance Max - Search Engine Land",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5aNWU1WE4xcW9lUVNlanRKOGk1WHBHbUVXcEszYVhLYXpleHBmZVN5YVdGc19YdmNycWdRN0NWRkNTYmR6WU9jWUhuNkFhOHZSSVdQNnp1YnJWai1SeEJkcTZMRmFWNmFHOERUcGhQUmZhUW5mLWNGUHlKbnJKUQ?oc=5",
+      "date": "2026-11-30T14:00:00+00:00",
+      "description": "Why you should still run Standard Shopping alongside Performance Max &nbsp;&nbsp; Search Engine Land",
+      "image": "",
+      "source": "Search Engine Land",
+      "tags": [
+        "SEO",
+        "Google",
+        "AI Search"
+      ]
+    },
+    {
+      "title": "4 soft skills that are critical for SEOs in 2027 - Search Engine Land",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBIXzU4dmdIS2R3dlQxOXJSeXpXUGhOTEdGWDhjNlhOYjFoX05hQTdIYmZDTGxTTTRXU1Bvb0RMbEp0NmF0UzM3a2lVZWN1Sjlab3JISWVKTFhZQlJCdXNNVU1oUWhldklSSndFZExB?oc=5",
+      "date": "2026-11-30T13:00:00+00:00",
+      "description": "4 soft skills that are critical for SEOs in 2027 &nbsp;&nbsp; Search Engine Land",
       "image": "",
       "source": "Search Engine Land",
       "tags": [
