@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-05T09:49:25.918095+00:00",
+  "updatedAt": "2026-12-05T18:46:24.868917+00:00",
   "items": [
+    {
+      "title": "Google Reveals AI Click Data & How It Picks Sources – SEO Pulse via @sejournal, @MattGSouthern",
+      "link": "https://www.searchenginejournal.com/seo-pulse-google-ai-click-data-how-it-picks-sources/600184/",
+      "date": "2026-12-05T13:00:00+00:00",
+      "description": "Search Console shows AI clicks, docs explain how AI search picks pages, and a 410 note, Favorites, and a Discover roadmap fill out the week. The post Google Reveals AI Click Data &#038; How It Picks Sources – SEO Pulse appeared first on Search Engine Journal .",
+      "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/seo-pulse-ai-clicks-featured-1600x840-1.jpg",
+      "source": "Search Engine Journal",
+      "tags": [
+        "SEO",
+        "AI Search"
+      ]
+    },
     {
       "title": "Query Intent Was Never Funnel Stage – AI Search Makes It Hard To Ignore via @sejournal, @bngsrc",
       "link": "https://www.searchenginejournal.com/query-intent-was-never-funnel-stage-ai-search-makes-it-hard-to-ignore/596720/",
@@ -89,10 +101,10 @@
       ]
     },
     {
-      "title": "Shoppers Let AI Shop But Want The Final Say, Data Shows – Where PPC Wins The Review Step via @sejournal, @gregjarboe",
+      "title": "Only 13% Would Let AI Buy Unchecked – Where PPC Wins The Review Step via @sejournal, @gregjarboe",
       "link": "https://www.searchenginejournal.com/shoppers-let-ai-shop-but-want-the-final-say-data-shows/599943/",
       "date": "2026-12-04T15:00:45+00:00",
-      "description": "PPC teams can win sales at the review step, where a Samsung Ads survey of 1,000 holiday shoppers suggests most want the final say. The post Shoppers Let AI Shop But Want The Final Say, Data Shows – Where PPC Wins The Review Step appeared first on Search Engine Journal .",
+      "description": "PPC teams can win sales at the review step, where a Samsung Ads survey of 1,000 holiday shoppers suggests most want the final say. The post Only 13% Would Let AI Buy Unchecked – Where PPC Wins The Review Step appeared first on Search Engine Journal .",
       "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/ai-shoppers.webp",
       "source": "Search Engine Journal",
       "tags": [
@@ -111,6 +123,19 @@
         "Google",
         "SEO",
         "Technical"
+      ]
+    },
+    {
+      "title": "When should you scale PPC campaigns? - Search Engine Land",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAxZEh0aHFaZUZLdGQtREtWNHUxRTMwa3FfeGFrWEQ4a01YNTNHV0ZyRHVhZ0VnSkF1RUQ5VGJHeDdLNkpZdy1jZ1NTRkZqbzJ0SnJNT1d4UlJocmZaTXlReUZES2FDR2ZaUzNkbw?oc=5",
+      "date": "2026-12-04T15:00:00+00:00",
+      "description": "When should you scale PPC campaigns? &nbsp;&nbsp; Search Engine Land",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "source": "Search Engine Land",
+      "tags": [
+        "SEO",
+        "Google",
+        "AI Search"
       ]
     },
     {
@@ -424,7 +449,7 @@
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUjJFcm4wTEQtNFZ3czd1b3NWVXN6RGNWUm1sMUlmZjc3U1dpSnNoRlhLTjk1QVcySDEtRmxvOVYtdS1zQU5salRha1ZhaC1ZckJWMWp3YXdYM0F3dzZmcEZRVmoyRjVITDF6d0lBZ21aTEVWNDY2R1c1U1lEQnM0VWdhTjRTRTFn?oc=5",
       "date": "2026-12-03T14:00:00+00:00",
       "description": "Before you buy ChatGPT ads, fix what AI says about you &nbsp;&nbsp; Search Engine Land",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "image": "",
       "source": "Search Engine Land",
       "tags": [
         "SEO",
@@ -485,7 +510,7 @@
       "link": "https://www.searchenginejournal.com/gsc-average-position-dropped-on-nov-28-scrapers-are-the-likely-cause/599686/",
       "date": "2026-12-02T18:00:37+00:00",
       "description": "Noticed a sudden drop in Google Search Console average ranking position starting Nov. 28, with no drop in clicks? The post GSC Average Position Dropped On Nov. 28 – Scrapers Are The Likely Cause appeared first on Search Engine Journal .",
-      "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/ranking-drop-470.webp",
+      "image": "",
       "source": "Search Engine Journal",
       "tags": [
         "SEO",
@@ -497,7 +522,7 @@
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTFpjTnNoUjN6bEdRRDFfVTk3ZGVNY0NTeTQ1QnBUUy1yenhTTXZxeXZBc2VRZ3NNNndqUnVwQ0JrRUhhZ2JHSVM2WF8tNUlYWjNoNlpjV0FtWHREUzlZazEwaVY0SkV0VWJzeFJhcTJpZVhZWmw2TC1STnNia0RMbg?oc=5",
       "date": "2026-12-02T16:39:30+00:00",
       "description": "Google AI Mode usage jumps 478%, driven by AI Overviews &nbsp;&nbsp; Search Engine Land",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "image": "",
       "source": "Search Engine Land",
       "tags": [
         "SEO",
@@ -560,18 +585,6 @@
       "link": "https://www.searchenginejournal.com/jetoctopus-mcp-gives-ai-what-no-prompt-can-your-real-seo-data-spn/599325/",
       "date": "2026-12-02T13:30:28+00:00",
       "description": "For SEO pros asking AI which technical issues to fix first, JetOctopus MCP adds Google Analytics 4 to its crawl, log, and Search Console data. The post JetOctopus MCP Gives AI What No Prompt Can: Your Real SEO Data appeared first on Search Engine Journal .",
-      "image": "",
-      "source": "Search Engine Journal",
-      "tags": [
-        "SEO",
-        "AI Search"
-      ]
-    },
-    {
-      "title": "More Leads Won’t Fix A Stalled Pipeline – Find The Constraint First",
-      "link": "https://www.searchenginejournal.com/find-the-constraint-before-you-spend-more-on-marketing/597446/",
-      "date": "2026-12-02T13:00:40+00:00",
-      "description": "Find where leads stall before increasing your marketing budget, then fix the obstacle that keeps better channel performance from becoming revenue. The post More Leads Won&#8217;t Fix A Stalled Pipeline – Find The Constraint First appeared first on Search Engine Journal .",
       "image": "",
       "source": "Search Engine Journal",
       "tags": [
@@ -697,23 +710,10 @@
       ]
     },
     {
-      "title": "Google Position 1 CTR fell 44% in 2026: Study - Search Engine Land",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1mZFNBcmc4ekZ4aU9MdlVMbVZSZDFBWHQxMngwT3hteDBtcmdTRjA2V1IxSEx4RDd1bjl2Vm4xR3VnX1JEc1NUczN6VWxmbEpJZUpqUFVZLURCdUJhWmpxTkxzTmhnTUExVG83Q0djaVlWN09yYWMzZ1NqbTR0QQ?oc=5",
-      "date": "2026-11-30T18:15:25+00:00",
-      "description": "Google Position 1 CTR fell 44% in 2026: Study &nbsp;&nbsp; Search Engine Land",
-      "image": "",
-      "source": "Search Engine Land",
-      "tags": [
-        "SEO",
-        "Google",
-        "AI Search"
-      ]
-    },
-    {
-      "title": "Google Search Console sends out a survey about AI search features - Search Engine Land",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYVJnU1lYSHZ4WjVqazlmVkZQYzF3d2lIbmxpb1Q4cm1SQkVYNGwweEczOE5Qa1JoXy1rVGJyTjVuem90cTA3Z09VR1NKSHRMenFVai03dVB2clpVcVU2UFRpV184T3BiazZqVkg5U1g1VTEycW1RY1l2SUczSk5Db2laSURCMk5yay1Wb0hsUFp5Q3hjalRkXzhJRkFKQnl0MzhF?oc=5",
-      "date": "2026-11-30T16:58:42+00:00",
-      "description": "Google Search Console sends out a survey about AI search features &nbsp;&nbsp; Search Engine Land",
+      "title": "Google Ads introduces $5 daily minimum for Demand Gen campaigns - Search Engine Land",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaHRBMTR0ZTdSbEl3dEoyT3htN21qMFplbTk1eXlsdFlGaEVIdXlQMi1RTm9KczlLaDBmcGtwZ2Z5Ujl1dDJZQnZzVzd2RExjS1JjQW10S1RGR1EyQmtUeXJONTNDYjB3Sk9jQUhCblRzbzk1Q3dsd2o5ZDhCMFU5M3dkVjlVRkNyMUduQW1KZkNJSlVPNi1NWGhpNmg5dVU?oc=5",
+      "date": "2026-11-30T17:51:34+00:00",
+      "description": "Google Ads introduces $5 daily minimum for Demand Gen campaigns &nbsp;&nbsp; Search Engine Land",
       "image": "",
       "source": "Search Engine Land",
       "tags": [
