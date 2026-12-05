@@ -1,6 +1,31 @@
 {
-  "updatedAt": "2026-12-04T19:00:37.798982+00:00",
+  "updatedAt": "2026-12-05T01:46:39.490880+00:00",
   "items": [
+    {
+      "title": "Query Intent Was Never Funnel Stage – AI Search Makes It Hard To Ignore via @sejournal, @bngsrc",
+      "link": "https://www.searchenginejournal.com/query-intent-was-never-funnel-stage-ai-search-makes-it-hard-to-ignore/596720/",
+      "date": "2026-12-04T20:00:06+00:00",
+      "description": "Plan content around the questions buyers need answered, as AI search exposes why query intent cannot reliably tell you their funnel stage. The post Query Intent Was Never Funnel Stage – AI Search Makes It Hard To Ignore appeared first on Search Engine Journal .",
+      "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/tangled-lines-featured-596720-1600x840-1.webp",
+      "source": "Search Engine Journal",
+      "tags": [
+        "SEO",
+        "AI Search"
+      ]
+    },
+    {
+      "title": "Google AI clicks rise 1% as traditional search clicks fall 14%: Study - Search Engine Land",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOOXZ6TkdQd0RTWFNRb0pydjZBbVE1aFpLTE9Sc081eURnLUhLMVpTU1c2UWh2cV81Z19PV0c1Wkp4Z2lnbXY2Y2gwTzFSQm8zSm84M3o5cDFIRFNOX1pkSXFKMHFoOHFvQWdTR3RBLUlDZU95VzRaWm9iZUF6aDEyRmNDNlY3UTdtdlEzbU45b1FTR2xPY1lrRU9R?oc=5",
+      "date": "2026-12-04T19:09:20+00:00",
+      "description": "Google AI clicks rise 1% as traditional search clicks fall 14%: Study &nbsp;&nbsp; Search Engine Land",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "source": "Search Engine Land",
+      "tags": [
+        "SEO",
+        "Google",
+        "AI Search"
+      ]
+    },
     {
       "title": "Google’s Generative AI Click Reports In GSC: What You Can Do With This Information via @sejournal, @marie_haynes",
       "link": "https://www.searchenginejournal.com/googles-generative-ai-click-reports-in-gsc-what-you-can-do-with-this-information/600094/",
@@ -14,10 +39,10 @@
       ]
     },
     {
-      "title": "Google: Schema.org Feeds Indexing Pipelines, Not AI Mode Directly via @sejournal, @MattGSouthern",
+      "title": "Google: Schema Feeds Indexing Pipelines, Not AI Mode Directly via @sejournal, @MattGSouthern",
       "link": "https://www.searchenginejournal.com/google-shows-how-structured-data-reaches-ai-mode-answers/600308/",
       "date": "2026-12-04T17:08:08+00:00",
-      "description": "A Google slide at Search Central Live says AI Mode doesn't read raw JSON-LD at query time. It shows markup going into indexed entities first. The post Google: Schema.org Feeds Indexing Pipelines, Not AI Mode Directly appeared first on Search Engine Journal .",
+      "description": "A Google slide at Search Central Live says AI Mode doesn't read raw JSON-LD at query time. It shows markup going into indexed entities first. The post Google: Schema Feeds Indexing Pipelines, Not AI Mode Directly appeared first on Search Engine Journal .",
       "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-structured-data-letterpress-card.jpg",
       "source": "Search Engine Journal",
       "tags": [
@@ -73,6 +98,32 @@
         "Google",
         "SEO",
         "Technical"
+      ]
+    },
+    {
+      "title": "When should you scale PPC campaigns? - Search Engine Land",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAxZEh0aHFaZUZLdGQtREtWNHUxRTMwa3FfeGFrWEQ4a01YNTNHV0ZyRHVhZ0VnSkF1RUQ5VGJHeDdLNkpZdy1jZ1NTRkZqbzJ0SnJNT1d4UlJocmZaTXlReUZES2FDR2ZaUzNkbw?oc=5",
+      "date": "2026-12-04T15:00:00+00:00",
+      "description": "When should you scale PPC campaigns? &nbsp;&nbsp; Search Engine Land",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "source": "Search Engine Land",
+      "tags": [
+        "SEO",
+        "Google",
+        "AI Search"
+      ]
+    },
+    {
+      "title": "3 PPC keyword themes for B2B demand generation - Search Engine Land",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYVhDUldkbk0xNUl5TDJqVVowRnJOZTZOb0FJdEVZX2p1Vk5mOTZ0ek1yWnByck5FQlpzaW5jVzd6cmY2RDdEeEdmaGtVa2E1VjNuWHdZdGNYWkN4Y2FmUUZqUlloMWJUS0FKNEpVaElXQW5tWXN5bEozX3VoLXdOT2hn?oc=5",
+      "date": "2026-12-04T14:00:00+00:00",
+      "description": "3 PPC keyword themes for B2B demand generation &nbsp;&nbsp; Search Engine Land",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "source": "Search Engine Land",
+      "tags": [
+        "SEO",
+        "Google",
+        "AI Search"
       ]
     },
     {
@@ -394,19 +445,6 @@
       ]
     },
     {
-      "title": "What does AI tell people about your business? - Search Engine Land",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNDhnb0x0Q1dOMWYyWHZZOS16QmN6UTlDTmhGbHpiTVl5ZFZGSlUya1d1V1pUeGJKQmVRLUlwVmFCdm1CZUs4REtBSXA4WGVzVlR4aVBwVWFTODlaUGFJV0x3VDJaVFZQbUpfczh4RlVBZE44Tjk0YXpva3IxSTRUVTFB?oc=5",
-      "date": "2026-12-03T13:00:00+00:00",
-      "description": "What does AI tell people about your business? &nbsp;&nbsp; Search Engine Land",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "source": "Search Engine Land",
-      "tags": [
-        "SEO",
-        "Google",
-        "AI Search"
-      ]
-    },
-    {
       "title": "Google Updates Guidance On AI SEO With More Actionable Advice via @sejournal, @martinibuster",
       "link": "https://www.searchenginejournal.com/google-updates-guidance-on-ai-seo-with-more-actionable-advice/600030/",
       "date": "2026-12-03T10:18:34+00:00",
@@ -472,7 +510,7 @@
       "link": "https://www.searchenginejournal.com/prepare-your-2027-seo-strategy-for-ai-agents-doing-buyers-research-webinar/599741/",
       "date": "2026-12-02T15:34:46+00:00",
       "description": "Join our December 16 webinar with seoClarity to prepare your 2027 SEO strategy for AI agents researching purchases and learn how to prioritize page improvements. The post Prepare Your 2027 SEO Strategy For AI Agents Doing Buyers’ Research [Webinar] appeared first on Search Engine Journal .",
-      "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/robotic-hand-shopping-cart-ai-buyers-sej.png",
+      "image": "",
       "source": "Search Engine Journal",
       "tags": [
         "SEO",
@@ -484,7 +522,7 @@
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQi1ucFlra3EyRjJNYk1pb3FxdVdDQXJ3S0JEd3FrZ1ZqdllHTjFHMnV1clo1U0loZDFxMVNwaUlrNE8tZllRdFJyN2JhXzJidUw5OV84ZnBFdTFMN3RiZGI3OUQyblZuZlhVZk9SdlBzS1VnZW5VcVdkcU1hWWZudURvVkVQNDJwRG15RFluVzZScmIzeVVHZXFYLVJ2UQ?oc=5",
       "date": "2026-12-02T15:17:12+00:00",
       "description": "Meta introduces 28-day value optimization for app advertisers &nbsp;&nbsp; Search Engine Land",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "image": "",
       "source": "Search Engine Land",
       "tags": [
         "SEO",
@@ -497,7 +535,7 @@
       "link": "https://www.searchenginejournal.com/ease-off-ppc-budgets-after-cyber-monday-then-hit-the-gas-twice-before-christmas/599419/",
       "date": "2026-12-02T15:00:34+00:00",
       "description": "Retailers can trim PPC budgets as Cyber Week discounts fade and save that spend for the shipping cutoff rush and the final in-store push. The post Cut PPC Budgets After Cyber Monday – 2 More Peaks Come Before Christmas appeared first on Search Engine Journal .",
-      "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/marketing-growth-featured-599419-1600x840-1.webp",
+      "image": "",
       "source": "Search Engine Journal",
       "tags": [
         "SEO",
@@ -564,18 +602,6 @@
       "tags": [
         "SEO",
         "Google",
-        "AI Search"
-      ]
-    },
-    {
-      "title": "Google’s AI Distillation Reports Add New Context To SERP Poisoning via @sejournal, @martinibuster",
-      "link": "https://www.searchenginejournal.com/googles-ai-distillation-reports-add-new-context-to-serp-poisoning/599773/",
-      "date": "2026-12-02T11:52:57+00:00",
-      "description": "Google's new disclosures about its fight against AI distillation attacks offer context for the emergence of SERP poisoning. The post Google&#8217;s AI Distillation Reports Add New Context To SERP Poisoning appeared first on Search Engine Journal .",
-      "image": "",
-      "source": "Search Engine Journal",
-      "tags": [
-        "SEO",
         "AI Search"
       ]
     },
@@ -688,32 +714,6 @@
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRExfX2hMSkhONFprSWxCaURGQXBUd0hZYUxhWmdFbUhrbW81bFpGTkZNOGkzSmZfRE9CeVM5OGU3QzhFUm1fTFN1R3RaVDM3Nk5JZ0stSXROSXRHTktqZGFVRTRaTzEwUmNRb2FxNldhWE1zWXpRU2VQYmxMNjNLM1ZMVnRrdFVqdW5KMURvVnNCektQcmdGRmU0Smhsdw?oc=5",
       "date": "2026-11-30T16:49:34+00:00",
       "description": "Google Search Console AI performance report to get click data &nbsp;&nbsp; Search Engine Land",
-      "image": "",
-      "source": "Search Engine Land",
-      "tags": [
-        "SEO",
-        "Google",
-        "AI Search"
-      ]
-    },
-    {
-      "title": "Where Google Maps gets lost — and AI search does better - Search Engine Land",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNGRRLXBZdWt5S1lLdTM4R2ZwRDR2TlNJMmtwZWp6S2VZZUwwTFY1RnB6aGk2UWFFLW1MMlJpOXhUdWxnU1A3UmtnRHRfanBGNXJXLU91VmJDUjR6NElPTEczMjV5VHMzOFRZMzh5OWhMVU10RlEwUUlSWW93WXBxbU9lV3owbVRPVXVqb09HQlozOGM?oc=5",
-      "date": "2026-11-30T15:00:00+00:00",
-      "description": "Where Google Maps gets lost — and AI search does better &nbsp;&nbsp; Search Engine Land",
-      "image": "",
-      "source": "Search Engine Land",
-      "tags": [
-        "SEO",
-        "Google",
-        "AI Search"
-      ]
-    },
-    {
-      "title": "Google Search to become personal knowledge agent in 2027: Report - Search Engine Land",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdjRKa2tZZUZVcnA3cXh4cGJjWkVDZ3J2dnBmNXI3dnptLU5mYUh4dmsxd0RNMlZMOUtESnZOeDZkU2sxM0lZWjBHRHBlVEtDZmNpRVItLTRNSUpfWWh5dzZnZF9JV0x2UGlRY1RpXzNCTzhUQVRwSXVaYUUzQ0Y0S19wWkZJaW53SVZwSmJlbUd0akx6TWRCMGwzMzlmVzUtS1pET2JzOA?oc=5",
-      "date": "2026-11-30T14:33:13+00:00",
-      "description": "Google Search to become personal knowledge agent in 2027: Report &nbsp;&nbsp; Search Engine Land",
       "image": "",
       "source": "Search Engine Land",
       "tags": [
