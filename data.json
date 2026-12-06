@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T18:46:24.868917+00:00",
+  "updatedAt": "2026-12-06T00:36:13.601548+00:00",
   "items": [
     {
       "title": "Google Reveals AI Click Data & How It Picks Sources – SEO Pulse via @sejournal, @MattGSouthern",
@@ -51,10 +51,10 @@
       ]
     },
     {
-      "title": "Google: Schema Feeds Indexing Pipelines, Not AI Mode Directly via @sejournal, @MattGSouthern",
+      "title": "Google Explains Where Structured Data Fits In AI Mode via @sejournal, @MattGSouthern",
       "link": "https://www.searchenginejournal.com/google-shows-how-structured-data-reaches-ai-mode-answers/600308/",
       "date": "2026-12-04T17:08:08+00:00",
-      "description": "A Google slide at Search Central Live says AI Mode doesn't read raw JSON-LD at query time. It shows markup going into indexed entities first. The post Google: Schema Feeds Indexing Pipelines, Not AI Mode Directly appeared first on Search Engine Journal .",
+      "description": "A Google slide at Search Central Live says AI Mode doesn't read raw JSON-LD at query time. It shows markup going into indexed entities first. The post Google Explains Where Structured Data Fits In AI Mode appeared first on Search Engine Journal .",
       "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-structured-data-letterpress-card.jpg",
       "source": "Search Engine Journal",
       "tags": [
@@ -449,7 +449,7 @@
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUjJFcm4wTEQtNFZ3czd1b3NWVXN6RGNWUm1sMUlmZjc3U1dpSnNoRlhLTjk1QVcySDEtRmxvOVYtdS1zQU5salRha1ZhaC1ZckJWMWp3YXdYM0F3dzZmcEZRVmoyRjVITDF6d0lBZ21aTEVWNDY2R1c1U1lEQnM0VWdhTjRTRTFn?oc=5",
       "date": "2026-12-03T14:00:00+00:00",
       "description": "Before you buy ChatGPT ads, fix what AI says about you &nbsp;&nbsp; Search Engine Land",
-      "image": "",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "source": "Search Engine Land",
       "tags": [
         "SEO",
@@ -581,6 +581,19 @@
       ]
     },
     {
+      "title": "3 Meta Ads challenges you can address with search data - Search Engine Land",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4zRW5CbHowcG94cUxFRldtdUlTY2RFUWxuQ3VYa20xQU9XMmMwT18tOG1pSUQtdUhEeGZoMU9hV3dySFNqMzc3dmNMVmxHV0p0QThpSW1nX2lNME9jcjZxWDUwSUVRUml0dkVQX2ZQeEZJTS1rX3c?oc=5",
+      "date": "2026-12-02T14:00:00+00:00",
+      "description": "3 Meta Ads challenges you can address with search data &nbsp;&nbsp; Search Engine Land",
+      "image": "",
+      "source": "Search Engine Land",
+      "tags": [
+        "SEO",
+        "Google",
+        "AI Search"
+      ]
+    },
+    {
       "title": "JetOctopus MCP Gives AI What No Prompt Can: Your Real SEO Data via @sejournal, @JetOctopus",
       "link": "https://www.searchenginejournal.com/jetoctopus-mcp-gives-ai-what-no-prompt-can-your-real-seo-data-spn/599325/",
       "date": "2026-12-02T13:30:28+00:00",
@@ -610,6 +623,19 @@
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYVBSSTRKX081YTJEdE1QVGRhUW9lWkFjMkwzRTVodXc2NEZ4UzR3T2tHckNrY0dUcHdCd2l5aVMwaDB6bERqMHB1VnZ5U3JENHNXVGp5cU5ZbkZaQ2NPeHVsVVRBSEJRd1VRLUZDUG1WSG1LaXNaTEVvN1dsYUdERmlVUEROcVZ2YmsxRlZLcmhTNThkaXZ5MA?oc=5",
       "date": "2026-12-02T12:00:00+00:00",
       "description": "How to find more SEO opportunities in Google AI Overviews &nbsp;&nbsp; Search Engine Land",
+      "image": "",
+      "source": "Search Engine Land",
+      "tags": [
+        "SEO",
+        "Google",
+        "AI Search"
+      ]
+    },
+    {
+      "title": "Internal site search is your new landing page: An optimization playbook for AI referral traffic - Search Engine Land",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQd3BtYTRTUlpseUNmNjBCQ2Iwb0J1bkJCUHFsbjRGaW9oV3hoM0phN0xlQnRZNlZsX09uQ3ZfV2JzYU1TQ0oycUJqVHFjaTZxMmtOdTBGYzhkWUhURlgxX2lBcUVvNElLNVpjb1pXZk9pQ2tMQXktUFpuSl82ODRxM0VMR0trVnM4cjZRR28xSVduRmtoY2JZU1NTVk9tRXpOWnE3bUxn?oc=5",
+      "date": "2026-12-01T18:23:24+00:00",
+      "description": "Internal site search is your new landing page: An optimization playbook for AI referral traffic &nbsp;&nbsp; Search Engine Land",
       "image": "",
       "source": "Search Engine Land",
       "tags": [
@@ -671,19 +697,6 @@
       ]
     },
     {
-      "title": "Google Search Profiles rolls out globally and gains insights analytics - Search Engine Land",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWnFhR1EwM0RYR3FoRXcxeWtXVDZyR2lCTGp4b29wdmNCYVE4eDk1ckgwc3Ytc0ZzenJLdzlXN2VjdkRSR1ZRUDlXSVhzUUgyTklheGZybXRCSzA1aVY5ZElTQTZWaTlMTkducV9HYWtuLXBGVGJWbmM4U0htVmlraE9KZ09adkMyZW0tUGd6ektZV012V2prS1o2ckVETEpiWk55a1RGVkNoZw?oc=5",
-      "date": "2026-12-01T13:30:00+00:00",
-      "description": "Google Search Profiles rolls out globally and gains insights analytics &nbsp;&nbsp; Search Engine Land",
-      "image": "",
-      "source": "Search Engine Land",
-      "tags": [
-        "SEO",
-        "Google",
-        "AI Search"
-      ]
-    },
-    {
       "title": "How to be heard within the AI search conversation",
       "link": "https://developers.google.com/search/blog/2026/12/the-ai-search-conversation",
       "date": "2026-12-01T00:00:00+00:00",
@@ -707,19 +720,6 @@
         "Google",
         "SEO",
         "Technical"
-      ]
-    },
-    {
-      "title": "Google Ads introduces $5 daily minimum for Demand Gen campaigns - Search Engine Land",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaHRBMTR0ZTdSbEl3dEoyT3htN21qMFplbTk1eXlsdFlGaEVIdXlQMi1RTm9KczlLaDBmcGtwZ2Z5Ujl1dDJZQnZzVzd2RExjS1JjQW10S1RGR1EyQmtUeXJONTNDYjB3Sk9jQUhCblRzbzk1Q3dsd2o5ZDhCMFU5M3dkVjlVRkNyMUduQW1KZkNJSlVPNi1NWGhpNmg5dVU?oc=5",
-      "date": "2026-11-30T17:51:34+00:00",
-      "description": "Google Ads introduces $5 daily minimum for Demand Gen campaigns &nbsp;&nbsp; Search Engine Land",
-      "image": "",
-      "source": "Search Engine Land",
-      "tags": [
-        "SEO",
-        "Google",
-        "AI Search"
       ]
     },
     {
