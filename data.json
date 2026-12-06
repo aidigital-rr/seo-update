@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-06T17:04:20.445287+00:00",
+  "updatedAt": "2026-12-06T23:19:31.243070+00:00",
   "items": [
+    {
+      "title": "Marvin: Smart Bidding Can Learn From Just 10 Closed Deals A Month via @sejournal, @brookeosmundson",
+      "link": "https://www.searchenginejournal.com/marvin-smart-bidding-can-learn-from-just-10-closed-deals-a-month/600389/",
+      "date": "2026-12-06T21:33:11+00:00",
+      "description": "Google’s Ginny Marvin explains how low-volume Google Ads accounts can bid toward qualified leads and use closed deals as secondary conversions in Smart Bidding. The post Marvin: Smart Bidding Can Learn From Just 10 Closed Deals A Month appeared first on Search Engine Journal .",
+      "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-ads-smart-bidding-1600x840-176.png",
+      "source": "Search Engine Journal",
+      "tags": [
+        "SEO",
+        "AI Search"
+      ]
+    },
     {
       "title": "Google Search Interview On 2027, Search Console Releases, AI Agents & More",
       "link": "https://www.seroundtable.com/google-search-interview-2027-42695.html",
@@ -136,6 +148,19 @@
         "Google",
         "SEO",
         "Technical"
+      ]
+    },
+    {
+      "title": "3 PPC keyword themes for B2B demand generation - Search Engine Land",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYVhDUldkbk0xNUl5TDJqVVowRnJOZTZOb0FJdEVZX2p1Vk5mOTZ0ek1yWnByck5FQlpzaW5jVzd6cmY2RDdEeEdmaGtVa2E1VjNuWHdZdGNYWkN4Y2FmUUZqUlloMWJUS0FKNEpVaElXQW5tWXN5bEozX3VoLXdOT2hn?oc=5",
+      "date": "2026-12-04T14:00:00+00:00",
+      "description": "3 PPC keyword themes for B2B demand generation &nbsp;&nbsp; Search Engine Land",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "source": "Search Engine Land",
+      "tags": [
+        "SEO",
+        "Google",
+        "AI Search"
       ]
     },
     {
@@ -483,7 +508,7 @@
       "link": "https://www.searchenginejournal.com/prepare-your-2027-seo-strategy-for-ai-agents-doing-buyers-research-webinar/599741/",
       "date": "2026-12-02T15:34:46+00:00",
       "description": "Join our December 16 webinar with seoClarity to prepare your 2027 SEO strategy for AI agents researching purchases and learn how to prioritize page improvements. The post Prepare Your 2027 SEO Strategy For AI Agents Doing Buyers’ Research [Webinar] appeared first on Search Engine Journal .",
-      "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/robotic-hand-shopping-cart-ai-buyers-sej.png",
+      "image": "",
       "source": "Search Engine Journal",
       "tags": [
         "SEO",
@@ -495,7 +520,7 @@
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQi1ucFlra3EyRjJNYk1pb3FxdVdDQXJ3S0JEd3FrZ1ZqdllHTjFHMnV1clo1U0loZDFxMVNwaUlrNE8tZllRdFJyN2JhXzJidUw5OV84ZnBFdTFMN3RiZGI3OUQyblZuZlhVZk9SdlBzS1VnZW5VcVdkcU1hWWZudURvVkVQNDJwRG15RFluVzZScmIzeVVHZXFYLVJ2UQ?oc=5",
       "date": "2026-12-02T15:17:12+00:00",
       "description": "Meta introduces 28-day value optimization for app advertisers &nbsp;&nbsp; Search Engine Land",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "image": "",
       "source": "Search Engine Land",
       "tags": [
         "SEO",
@@ -529,14 +554,15 @@
       ]
     },
     {
-      "title": "JetOctopus MCP Gives AI What No Prompt Can: Your Real SEO Data via @sejournal, @JetOctopus",
-      "link": "https://www.searchenginejournal.com/jetoctopus-mcp-gives-ai-what-no-prompt-can-your-real-seo-data-spn/599325/",
-      "date": "2026-12-02T13:30:28+00:00",
-      "description": "For SEO pros asking AI which technical issues to fix first, JetOctopus MCP adds Google Analytics 4 to its crawl, log, and Search Console data. The post JetOctopus MCP Gives AI What No Prompt Can: Your Real SEO Data appeared first on Search Engine Journal .",
+      "title": "The impact of blocking AI training bots - Search Engine Land",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ZeXN3U3B5N0hLbFg1MWVkWl9ZbTFVTDNtZ1dkU3QwMTBlZk1RY2hHdFpJYllpay14TGM1Tlk1bEo2S1NMTmtsM2FMZWlIYkQxcGpMYXNOdU55cWJaUnduSFNUbEdSSHFWVzRqc0wwb2hyUXQ5OG1v?oc=5",
+      "date": "2026-12-02T13:00:00+00:00",
+      "description": "The impact of blocking AI training bots &nbsp;&nbsp; Search Engine Land",
       "image": "",
-      "source": "Search Engine Journal",
+      "source": "Search Engine Land",
       "tags": [
         "SEO",
+        "Google",
         "AI Search"
       ]
     },
@@ -710,19 +736,6 @@
       ]
     },
     {
-      "title": "Google Search gets major upgrade with Gemini 4 Hydrogen - Search Engine Land",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYTJlelI2cWwtaFlMci1xSTctbEozeVlCclYtbm5MUG5GZzM2eXlpWGNUaGlOSVBpVW1jUlBSUUF2dmZHVVREV3ZiT0RzSVhVVmotVHpnV1VhcTZRYmhnZXV0NGhCTU1MVWFJMTRlZFdpcXVwUnFaMDBXdnNFOGZpWGx5QkhJdFY1OTltWVpUczlGb0plekE?oc=5",
-      "date": "2026-11-12T08:00:00+00:00",
-      "description": "Google Search gets major upgrade with Gemini 4 Hydrogen &nbsp;&nbsp; Search Engine Land",
-      "image": "",
-      "source": "Search Engine Land",
-      "tags": [
-        "SEO",
-        "Google",
-        "AI Search"
-      ]
-    },
-    {
       "title": "Moving to a CDN without overwhelming your origin (or blocking Googlebot)",
       "link": "https://developers.google.com/search/blog/2026/11/crawling-cdn",
       "date": "2026-11-11T00:00:00+00:00",
@@ -733,19 +746,6 @@
         "Google",
         "SEO",
         "Technical"
-      ]
-    },
-    {
-      "title": "ChatGPT visual ads are rolling out - Search Engine Land",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1LemQ4RlJRNzJUeFUzdHl0dHBHNFdtN3cyekFCQVlYZ0FpTGNiUjdsUlA4SnhNdVdfUnY0c2pSTzZEQ3d3Rm9pNEM2QWM1M2NKZHlDYkFfTGpfUy1uRmJERXc4Mjg3N1lTdVY2c3NqRGZZRUZ2X0pNTlhn?oc=5",
-      "date": "2026-11-10T08:00:00+00:00",
-      "description": "ChatGPT visual ads are rolling out &nbsp;&nbsp; Search Engine Land",
-      "image": "",
-      "source": "Search Engine Land",
-      "tags": [
-        "SEO",
-        "Google",
-        "AI Search"
       ]
     },
     {
