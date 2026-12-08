@@ -18,6 +18,18 @@ button,input,select{font:inherit}button{cursor:pointer}a{color:inherit}
 .last-updated strong{display:block;color:#344054;font-size:12px;margin-top:2px}
 .refresh{border:0;background:var(--blue);color:#fff;padding:10px 15px;border-radius:8px;font-size:12px;font-weight:750}
 .refresh:hover{background:#1d4ed8}.refresh:disabled{opacity:.6;cursor:wait}
+
+/* Primary navigation: AI is the default landing view */
+.main-tabs{display:flex;gap:8px;padding:6px;background:#fff;border:1px solid var(--border);border-radius:10px;margin:0 0 18px}
+.main-tab{flex:1;border:0;background:transparent;color:#667085;border-radius:7px;padding:11px 14px;font-size:13px;font-weight:800;display:flex;align-items:center;justify-content:center;gap:8px}
+.main-tab:hover{background:#F8FAFC;color:#344054}
+.main-tab.active{background:#EFF6FF;color:#2563EB;box-shadow:inset 0 0 0 1px #D7E5FF}
+.main-tab[data-tab="SEO"].active{background:#F1F5F9;color:#334155;box-shadow:inset 0 0 0 1px #E2E8F0}
+.tab-count{font-size:10px;font-weight:750;background:rgba(255,255,255,.8);border:1px solid rgba(148,163,184,.25);padding:2px 7px;border-radius:999px}
+.section[hidden]{display:none!important}
+.section{margin-top:0}
+@media(max-width:600px){.main-tabs{position:static;gap:5px}.main-tab{padding:10px 7px;font-size:12px}}
+
 .section{margin-top:25px}
 .section-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px}
 .section-title{display:flex;align-items:center;gap:9px;margin:0;font-size:21px;letter-spacing:-.35px}
@@ -83,8 +95,8 @@ button,input,select{font:inherit}button{cursor:pointer}a{color:inherit}
 <main class="container">
   <header class="header">
     <div class="brand">
-      <h1>SEO &amp; AI Updates</h1>
-      <p>Pantau perkembangan SEO, search, dan artificial intelligence</p>
+      <h1>AI &amp; SEO Updates</h1>
+      <p>Pantau perkembangan AI dan SEO dalam satu dashboard</p>
     </div>
     <div class="header-right">
       <div class="last-updated">Terakhir diperbarui<strong id="updatedAt">Memuat...</strong></div>
@@ -92,7 +104,42 @@ button,input,select{font:inherit}button{cursor:pointer}a{color:inherit}
     </div>
   </header>
 
-  <section class="section seo" id="seoSection">
+  </header>
+
+  <nav class="main-tabs" aria-label="Kategori update">
+    <button type="button" class="main-tab active" data-tab="AI" aria-selected="true">
+      ✦ AI Updates <span class="tab-count" id="aiTabCount">—</span>
+    </button>
+    <button type="button" class="main-tab" data-tab="SEO" aria-selected="false">
+      ◈ SEO Updates <span class="tab-count" id="seoTabCount">—</span>
+    </button>
+  </nav>
+
+  <section class="section ai" id="aiSection">  <section class="section ai" id="aiSection">
+    <div class="section-heading">
+      <h2 class="section-title"><span class="section-mark"></span>AI Updates</h2>
+      <span class="section-count" id="aiCount">0 artikel</span>
+    </div>
+    <div class="controls">
+      <div class="control-top">
+        <input class="search" id="aiSearch" type="search" placeholder="Cari artikel AI..." aria-label="Cari artikel AI">
+        <select class="select" id="aiSort" aria-label="Urutan AI"><option value="newest">Terbaru</option><option value="oldest">Terlama</option></select>
+        <select class="select" id="aiLimit" aria-label="Jumlah artikel AI"><option value="25">25 artikel</option><option value="50" selected>50 artikel</option><option value="100">100 artikel</option></select>
+      </div>
+      <div class="filter-groups">
+        <div class="filter-group"><span class="filter-label">Topik</span><div class="filter-row" id="aiTopics"></div></div>
+        <div class="filter-group"><span class="filter-label">Sumber</span><div class="filter-row" id="aiSources"></div></div>
+      </div>
+      <div class="filter-groups">
+        <div class="filter-group"><span class="filter-label">Periode</span><div class="filter-row" id="aiTimes"></div></div>
+        <div class="filter-group"><span class="filter-label">Atur filter</span><div class="filter-row"><button class="filter" id="aiReset">Reset filter AI</button></div></div>
+      </div>
+    </div>
+    <div class="section-meta"><div class="stats" id="aiStats"></div></div>
+    <div class="source-summary" id="aiSummary"></div>
+    <div id="aiArticles"><div class="loading">Memuat artikel AI...</div></div>
+  </section>
+  <section class="section seo" id="seoSection" hidden>
     <div class="section-heading">
       <h2 class="section-title"><span class="section-mark"></span>SEO Updates</h2>
       <span class="section-count" id="seoCount">0 artikel</span>
@@ -117,30 +164,6 @@ button,input,select{font:inherit}button{cursor:pointer}a{color:inherit}
     <div id="seoArticles"><div class="loading">Memuat artikel SEO...</div></div>
   </section>
 
-  <section class="section ai" id="aiSection">
-    <div class="section-heading">
-      <h2 class="section-title"><span class="section-mark"></span>AI Updates</h2>
-      <span class="section-count" id="aiCount">0 artikel</span>
-    </div>
-    <div class="controls">
-      <div class="control-top">
-        <input class="search" id="aiSearch" type="search" placeholder="Cari artikel AI..." aria-label="Cari artikel AI">
-        <select class="select" id="aiSort" aria-label="Urutan AI"><option value="newest">Terbaru</option><option value="oldest">Terlama</option></select>
-        <select class="select" id="aiLimit" aria-label="Jumlah artikel AI"><option value="25">25 artikel</option><option value="50" selected>50 artikel</option><option value="100">100 artikel</option></select>
-      </div>
-      <div class="filter-groups">
-        <div class="filter-group"><span class="filter-label">Topik</span><div class="filter-row" id="aiTopics"></div></div>
-        <div class="filter-group"><span class="filter-label">Sumber</span><div class="filter-row" id="aiSources"></div></div>
-      </div>
-      <div class="filter-groups">
-        <div class="filter-group"><span class="filter-label">Periode</span><div class="filter-row" id="aiTimes"></div></div>
-        <div class="filter-group"><span class="filter-label">Atur filter</span><div class="filter-row"><button class="filter" id="aiReset">Reset filter AI</button></div></div>
-      </div>
-    </div>
-    <div class="section-meta"><div class="stats" id="aiStats"></div></div>
-    <div class="source-summary" id="aiSummary"></div>
-    <div id="aiArticles"><div class="loading">Memuat artikel AI...</div></div>
-  </section>
 </main>
 <script>
 (() => {
@@ -205,6 +228,7 @@ button,input,select{font:inherit}button{cursor:pointer}a{color:inherit}
     });
     const total=items.length;
     $(p+"Count").textContent=`${total} artikel`;
+    const tabCount=$(p+"TabCount");if(tabCount)tabCount.textContent=total;
     $(p+"Stats").innerHTML=`<span class="stat"><strong>${total}</strong> artikel ditemukan</span>`;
     const counts={};items.forEach(x=>counts[x.source]=(counts[x.source]||0)+1);
     $(p+"Summary").innerHTML=Object.entries(counts).sort((a,b)=>b[1]-a[1]).map(([name,count])=>
@@ -253,6 +277,22 @@ button,input,select{font:inherit}button{cursor:pointer}a{color:inherit}
     $(p+"Limit").addEventListener("change",()=>renderSection(category));
     $(p+"Reset").addEventListener("click",()=>reset(category));
   });
+
+  function activateTab(category){
+    document.querySelectorAll(".main-tab").forEach(btn=>{
+      const active=btn.dataset.tab===category;
+      btn.classList.toggle("active",active);
+      btn.setAttribute("aria-selected",active?"true":"false");
+    });
+    $("aiSection").hidden=category!=="AI";
+    $("seoSection").hidden=category!=="SEO";
+    // Start each tab at its own heading, without scrolling the page unexpectedly.
+  }
+  document.querySelectorAll(".main-tab").forEach(btn=>{
+    btn.addEventListener("click",()=>activateTab(btn.dataset.tab));
+  });
+  activateTab("AI");
+
   $("refreshBtn").addEventListener("click",async()=>{
     $("refreshBtn").disabled=true;$("refreshBtn").textContent="↻ Memuat...";
     await load();$("refreshBtn").disabled=false;$("refreshBtn").textContent="↻ Refresh";
