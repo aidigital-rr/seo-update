@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T02:57:55.391114+00:00",
+  "updatedAt": "2026-12-08T05:05:07.840308+00:00",
   "items": [
     {
       "title": "Instinct and DoorDash team up for agent-led deliveries",
@@ -735,7 +735,7 @@
     },
     {
       "title": "AI answer ads forecast to double to $22.9 billion in 2027",
-      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b17721f56e0479ba44d26ba9d8ce36f&url=https%3a%2f%2fsearchengineland.com%2fai-answer-ads-forecast-double-2027-503872&c=7283604175983729463&mkt=en-us",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b178ff1554a443e8d487dce5bc7ff19&url=https%3a%2f%2fsearchengineland.com%2fai-answer-ads-forecast-double-2027-503872&c=7283604175983729463&mkt=en-us",
       "date": "2026-12-07T08:29:00+00:00",
       "description": "Generative search accounts for just 3.5% of search ad revenue in 2026, but WPP Media expects it to exceed $120 billion by 2030.",
       "image": "",
@@ -1724,34 +1724,6 @@
       ]
     },
     {
-      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-      "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-      "date": "2026-12-01T17:01:46+00:00",
-      "description": "",
-      "image": "",
-      "source": "Google DeepMind",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Research",
-        "Google"
-      ]
-    },
-    {
-      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
-      "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-      "date": "2026-12-01T16:58:29+00:00",
-      "description": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
-      "image": "https://lh3.googleusercontent.com/ekkQ6Btl85pQ3igeIjWSa4QxXw_zZDmP_UCzT1wPNQvevAb7eyrgl2BEeUK31HvN0ElX1H8kiDADcz26CslS_kvoa3t30JLB9fGhxL3eOk5wQ7pV3g=w528-h297-n-nu-rw-lo",
-      "source": "Google DeepMind",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Research",
-        "Google"
-      ]
-    },
-    {
       "title": "OpenAI and AWS expand partnership at re:Invent",
       "link": "https://openai.com/index/openai-aws-reinvent-2026",
       "date": "2026-12-01T16:30:00+00:00",
@@ -2234,20 +2206,6 @@
       ]
     },
     {
-      "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
-      "link": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
-      "date": "2026-11-24T13:07:53+00:00",
-      "description": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
-      "image": "https://lh3.googleusercontent.com/CtAfS_JWygw2R9cuDNty3xd0S4WFRzVew1vtNDiPaN1ZOGa88hCwTiCLxtgCtpSFER2t3jFO-moRkPnQYPjXziNgMvKHVc0wkOkzBTdGRoOYL3Ld=w528-h297-n-nu-rw-lo",
-      "source": "Google DeepMind",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Research",
-        "Google"
-      ]
-    },
-    {
       "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
       "link": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
       "date": "2026-11-24T13:00:00+00:00",
@@ -2364,20 +2322,6 @@
       "tags": [
         "AI",
         "Gemini",
-        "Google"
-      ]
-    },
-    {
-      "title": "Finding faster quantum algorithms with agents and formal verification",
-      "link": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-      "date": "2026-11-23T16:59:40+00:00",
-      "description": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
-      "image": "https://lh3.googleusercontent.com/jIoM2lo98EDqLMQjIaXBlXPmXgPbUPpM2GgtXcDsGekZBOPUY41IjBsnuZIhLac7MSOuRkklNBsp20a5M25oDz-xTIY0BIqoBxUqmmXvEHwlM3MJJw=w528-h297-n-nu-rw-lo",
-      "source": "Google DeepMind",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Research",
         "Google"
       ]
     },
@@ -2648,34 +2592,6 @@
       ]
     },
     {
-      "title": "Introducing Gemini 4 Neon",
-      "link": "https://deepmind.google/blog/introducing-gemini-4-neon/",
-      "date": "2026-11-18T21:35:43+00:00",
-      "description": "",
-      "image": "",
-      "source": "Google DeepMind",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Research",
-        "Google"
-      ]
-    },
-    {
-      "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
-      "link": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
-      "date": "2026-11-18T21:35:43+00:00",
-      "description": "",
-      "image": "",
-      "source": "Google DeepMind",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Research",
-        "Google"
-      ]
-    },
-    {
       "title": "DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency",
       "link": "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin",
       "date": "2026-11-18T19:54:56+00:00",
@@ -2699,20 +2615,6 @@
       "tags": [
         "AI",
         "Open Source"
-      ]
-    },
-    {
-      "title": "Genie 4 is now available",
-      "link": "https://deepmind.google/blog/genie-4-is-now-available/",
-      "date": "2026-11-18T18:13:42+00:00",
-      "description": "",
-      "image": "",
-      "source": "Google DeepMind",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Research",
-        "Google"
       ]
     },
     {
@@ -3273,20 +3175,6 @@
       ]
     },
     {
-      "title": "Introducing Gemini 4 Hydrogen",
-      "link": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
-      "date": "2026-11-12T18:00:50+00:00",
-      "description": "",
-      "image": "",
-      "source": "Google DeepMind",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Research",
-        "Google"
-      ]
-    },
-    {
       "title": "Google Search gets a major upgrade with Gemini 4 Hydrogen",
       "link": "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/",
       "date": "2026-11-12T18:00:00+00:00",
@@ -3367,6 +3255,114 @@
         "Claude",
         "Anthropic"
       ]
+    },
+    {
+      "title": "J.Crew’s Style Advisor: an AI stylist built with Claude",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9CcVItZUtSVHg0dmlGRkdwYjNrd0pwWngyUnc5eGF6Q3pTc0RuZEV6cVRzODV0QmRoUUtZSUJNUFJxSlFraTNiVlpjSm9XeVRwUkQwNnpkcjdPcmhQcUdEeHEwazE4VG5jZ0w1V0VVOUhBa3ZNRnQtQkRB?oc=5",
+      "date": "2026-11-12T08:00:00+00:00",
+      "description": "J.Crew’s Style Advisor: an AI stylist built with Claude &nbsp;&nbsp; claude.com",
+      "image": "",
+      "source": "Anthropic / Claude",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Claude",
+        "Anthropic"
+      ]
+    },
+    {
+      "title": "Which Claude model is best to use for knowledge work",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNREZxQnNGSUotOUpGY2dRbUctYXdkbjhFV0ZHMFRtQjBETzVRN2VDM2xXMFZMblhTNjdRVUtVX1M3WmVVMHNjY0wzUDhvUC1rdXdGSDFjc0dFaFhrQUc1SjZBMHQ2dFZnWWhVZDVnNFVVeGlHbmtCeFU0VTV1WjJpZDZHQmZSMDN0eTlmSEhHeHhJTjNRUmRhbHJmOUdUZWdW?oc=5",
+      "date": "2026-11-12T08:00:00+00:00",
+      "description": "Which Claude model is best to use for knowledge work &nbsp;&nbsp; claude.com",
+      "image": "",
+      "source": "Anthropic / Claude",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Claude",
+        "Anthropic"
+      ]
+    },
+    {
+      "title": "Supporting research on AI and children’s safety",
+      "link": "https://openai.com/index/children-first-declaration",
+      "date": "2026-11-12T00:00:00+00:00",
+      "description": "OpenAI commits $2 million to research on AI and children’s safety. The work supports shared tools to measure risks and opportunities for young people.",
+      "image": "",
+      "source": "OpenAI",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "OpenAI"
+      ]
+    },
+    {
+      "title": "ChatGPT Ads increases its market presence in 44 countries",
+      "link": "https://openai.com/ads/blog/chatgpt-ads-increases-its-market-presence",
+      "date": "2026-11-12T00:00:00+00:00",
+      "description": "Aleph selected as ChatGPT Ads’ exclusive reseller in 44 countries to offer local invoicing, in-person support and local market expertise to brands and agencies",
+      "image": "",
+      "source": "OpenAI",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "OpenAI"
+      ]
+    },
+    {
+      "title": "Gilbert + Tobin rethinks the business of law with AI",
+      "link": "https://openai.com/index/gilbert-tobin-sam-nickless",
+      "date": "2026-11-12T00:00:00+00:00",
+      "description": "A conversation with Sam Nickless, Partner and Chief Executive Officer at Gilbert + Tobin.",
+      "image": "",
+      "source": "OpenAI",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "OpenAI"
+      ]
+    },
+    {
+      "title": "The Definitive Fine-Tuning Guide for 3D Generation Models",
+      "link": "https://huggingface.co/blog/3d-lora-finetuning",
+      "date": "2026-11-12T00:00:00+00:00",
+      "description": "",
+      "image": "",
+      "source": "Hugging Face",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Open Source"
+      ]
+    },
+    {
+      "title": "Gemini Decisions API: Fast, calibrated multimodal decisions",
+      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/",
+      "date": "2026-11-11T18:00:00+00:00",
+      "description": "Meet the Gemini Decisions API, powered by our state-of-the-art model Gemini Decision for fast, calibrated multimodal decisions.",
+      "image": "",
+      "source": "Google Gemini",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Gemini",
+        "Google"
+      ]
+    },
+    {
+      "title": "Try Tabletop: Customizable, collaborative spaces for groups to plan, play and do more together.",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/tabletop/",
+      "date": "2026-11-11T16:00:00+00:00",
+      "description": "",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/labs_tabletop_blog_image_2784x1.max-600x600.format-webp.webp",
+      "source": "Google Gemini",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Gemini",
+        "Google"
+      ]
     }
   ],
   "sources": [
@@ -3395,7 +3391,7 @@
       "name": "Search Engine Land",
       "category": "SEO",
       "ok": true,
-      "count": 11,
+      "count": 12,
       "method": "Bing News",
       "fallback": true,
       "limited_to": 20
@@ -3425,9 +3421,10 @@
     {
       "name": "Google DeepMind",
       "category": "AI",
-      "ok": true,
-      "count": 100,
-      "method": "RSS"
+      "ok": false,
+      "count": 0,
+      "method": "RSS/fallback",
+      "error": "RSS: not well-formed (invalid token): line 1, column 0"
     },
     {
       "name": "Hugging Face",
