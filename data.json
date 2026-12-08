@@ -1,6 +1,294 @@
 {
-  "updatedAt": "2026-12-08T05:05:07.840308+00:00",
+  "updatedAt": "2026-12-08T16:38:32.998590+00:00",
   "items": [
+    {
+      "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+      "link": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+      "date": "2026-12-08T16:12:03+00:00",
+      "description": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. Inside NVIDIA, Perplexity’s agent platform helps teams work faster and more accurately by connecting internal knowledge with outside research, from field operations and executive strategy to cookie compliance and operations automation. Following [&#8230;]",
+      "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/logo-lockup-social-perplexity-press-1920x1080-6050229-r3.png",
+      "source": "NVIDIA",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Technology"
+      ]
+    },
+    {
+      "title": "Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity",
+      "link": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/",
+      "date": "2026-12-08T16:00:00+00:00",
+      "description": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Ear-note_GROUP-RENDER_WHITE_A_V4_16X9.jpg?resize=1200,675",
+      "source": "TechCrunch AI",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Industry",
+        "News"
+      ]
+    },
+    {
+      "title": "Nori launches an AI agent to help families manage their everyday lives",
+      "link": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+      "date": "2026-12-08T16:00:00+00:00",
+      "description": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/dinner-family-cooking-together-desktop-CqjF9EZ0.webp?resize=1200,593",
+      "source": "TechCrunch AI",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Industry",
+        "News"
+      ]
+    },
+    {
+      "title": "Nvidia keeps finding out about chip diversion from journalists",
+      "link": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
+      "date": "2026-12-08T15:47:40+00:00",
+      "description": "Many senior executives seemed to have learned about the problems at Megaspeed from a New York Times piece on October 2025",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2303987004.jpg?w=1024",
+      "source": "TechCrunch AI",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Industry",
+        "News"
+      ]
+    },
+    {
+      "title": "Roblox brings its AI game creation tool Build to the US",
+      "link": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+      "date": "2026-12-08T15:41:08+00:00",
+      "description": "Roblox says Build has been used by more than 1.3 million players who have used it create more than 300,000 games.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/02/roblox-header.jpg?resize=1200,800",
+      "source": "TechCrunch AI",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Industry",
+        "News"
+      ]
+    },
+    {
+      "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+      "link": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+      "date": "2026-12-08T15:01:22+00:00",
+      "description": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity.",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/02/GettyImages-2198481572.jpg?resize=1200,800",
+      "source": "TechCrunch AI",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Industry",
+        "News"
+      ]
+    },
+    {
+      "title": "ChatGPT Business Hub Gives SMBs More Control, But Claiming Doesn’t Guarantee Visibility via @sejournal, @krystal_taing",
+      "link": "https://www.searchenginejournal.com/chatgpt-business-hub-gives-smbs-more-control-but-claiming-doesnt-guarantee-visibility/598193/",
+      "date": "2026-12-08T15:00:46+00:00",
+      "description": "Small businesses can claim their ChatGPT profiles to manage key details and keep investing in the listings and content that help customers find them. The post ChatGPT Business Hub Gives SMBs More Control, But Claiming Doesn&#8217;t Guarantee Visibility appeared first on Search Engine Journal .",
+      "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/11/smb.webp",
+      "source": "Search Engine Journal",
+      "category": "SEO",
+      "tags": [
+        "SEO",
+        "AI Search"
+      ]
+    },
+    {
+      "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
+      "link": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+      "date": "2026-12-08T14:00:00+00:00",
+      "description": "Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on third-party marketplaces like DoorDash and Uber Eats.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/ChatGPT-Flow-3.png?resize=1200,677",
+      "source": "TechCrunch AI",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Industry",
+        "News"
+      ]
+    },
+    {
+      "title": "Bringing QuickBooks Financial Platform into Claude",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1LQXRKazBJRGdFcjM3YklvUXo1dy00UlhlZEpvclFjeEhqeTEwMEZYTTBBNnVJZVJnZXZtMjJ6ZmtNYURwNWZfMEN4OHZXdnIyQXZkN2x2NjdWOHBPeFhkZkI3YjdHV1pFdnVaWHJBSkd1M2c?oc=5",
+      "date": "2026-12-08T13:16:37+00:00",
+      "description": "Bringing QuickBooks Financial Platform into Claude &nbsp;&nbsp; claude.com",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "source": "Anthropic / Claude",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Claude",
+        "Anthropic"
+      ]
+    },
+    {
+      "title": "What Still Works For Brand Discovery As AI Changes Search – Tim Soulo On Being ‘Discoverable’ via @sejournal, @lorenbaker",
+      "link": "https://www.searchenginejournal.com/what-still-works-for-brand-discovery-as-ai-changes-search/599143/",
+      "date": "2026-12-08T13:00:32+00:00",
+      "description": "Ahrefs CMO Tim Soulo on how search, attention, and word of mouth still drive brand discovery as AI changes how customers look for answers. The post What Still Works For Brand Discovery As AI Changes Search – Tim Soulo On Being &#8216;Discoverable&#8217; appeared first on Search Engine Journal .",
+      "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/11/sej-podcast-tim-soulo-featured-1600x840-1.jpg",
+      "source": "Search Engine Journal",
+      "category": "SEO",
+      "tags": [
+        "SEO",
+        "AI Search"
+      ]
+    },
+    {
+      "title": "OpenAI ChatGPT Ads Enable Agent Chats Adds Chat Button To Ads",
+      "link": "https://www.seroundtable.com/openai-chatgpt-ads-enable-agent-chats-42703.html",
+      "date": "2026-12-08T12:51:00+00:00",
+      "description": "A few months ago, OpenAI announced the ability to add sponsored agent chats to ads, and now advertisers can \"enable agent chats\" on their ads. This will add to the ChatGPT ad the ability to click a chat button, the chat button can say \"Chat with us,\" \"Start chat,\" \"Chat with us\" and various flavors of that.",
+      "image": "https://images.seroundtable.com/20001651-enable-agent-chats-6oAbbocz.webp",
+      "source": "Search Engine Roundtable",
+      "category": "SEO",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "Google Ads Lets You Dismiss All Recommendations For Time Period",
+      "link": "https://www.seroundtable.com/google-ads-dismiss-recommendations-time-period-42708.html",
+      "date": "2026-12-08T12:41:00+00:00",
+      "description": "Google Ads updated the feature to dismiss recommendations in the advertiser console to let you specify (a) if you want to dismiss this recommendation or all current and future recommendations and (b) for how long you want to dismiss those recommendations.",
+      "image": "https://images.seroundtable.com/google-ads-dismiss-recommendations-time-period-cjBsogg9.jpg",
+      "source": "Search Engine Roundtable",
+      "category": "SEO",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "Google AI Mode Gets Recipe Carousels For Unbranded Queries",
+      "link": "https://www.seroundtable.com/google-ai-mode-recipe-carousels-unbranded-queries-42694.html",
+      "date": "2026-12-08T12:31:00+00:00",
+      "description": "Google is now showing the recipe carousel cards in the AI Mode results for unbranded queries. Supposedly, Google would only show recipe carousels for branded queries, but not for generic queries like [butter sandwich recipe].",
+      "image": "https://images.seroundtable.com/google-ai-mode-recipe-carousel-UgQ1DGp6.png",
+      "source": "Search Engine Roundtable",
+      "category": "SEO",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "Google News GAI Features: Story Previews, Audio Briefings & Multimedia",
+      "link": "https://www.seroundtable.com/google-news-gai-features-42691.html",
+      "date": "2026-12-08T12:21:00+00:00",
+      "description": "Google posted a new help document in the Google Publisher Center named About Google News GAI features and publisher partnerships. This document talks about how Google News licenses content that \"powers Google News GAI features.\" These features include story previews, audio briefings and multimedia article cards - some features we've covered here before.",
+      "image": "https://images.seroundtable.com/google-news-gai-ocuz1SzR.png",
+      "source": "Search Engine Roundtable",
+      "category": "SEO",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "Google Ads Suggested Reporting Columns",
+      "link": "https://www.seroundtable.com/google-ads-suggested-columns-42693.html",
+      "date": "2026-12-08T12:11:00+00:00",
+      "description": "Google Ads is now testing showing \"suggested\" columns within reporting on the Account, Campaign, Ad Group or Ad reporting levels.",
+      "image": "https://images.seroundtable.com/google-ads-siuggested-columns-rFsBQJDj.png",
+      "source": "Search Engine Roundtable",
+      "category": "SEO",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "Google Announces December 2026 Spam Update via @sejournal, @martinibuster",
+      "link": "https://www.searchenginejournal.com/google-announces-december-2026-spam-update/600601/",
+      "date": "2026-12-08T11:28:11+00:00",
+      "description": "Google's December spam update comes with new guidance on why some ranking losses cannot be reversed. The post Google Announces December 2026 Spam Update appeared first on Search Engine Journal .",
+      "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-december-2026-spam-update-817.jpg",
+      "source": "Search Engine Journal",
+      "category": "SEO",
+      "tags": [
+        "SEO",
+        "AI Search"
+      ]
+    },
+    {
+      "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+      "link": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+      "date": "2026-12-08T11:00:00+00:00",
+      "description": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its hard-earned engineering know-how will keep it ahead.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/inco-ai.jpg?resize=1200,800",
+      "source": "TechCrunch AI",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Industry",
+        "News"
+      ]
+    },
+    {
+      "title": "Google Unleashed The December 2026 Spam Update",
+      "link": "https://www.seroundtable.com/google-december-2026-spam-update-42709.html",
+      "date": "2026-12-08T10:50:00+00:00",
+      "description": "Google announced the December 2026 spam update and said it could take up to a week to roll out (though Google posted two weeks on LinkedIn). This is a global update and impacts all languages. This only impacts sites that spam, but any update may cause collateral damage.",
+      "image": "https://images.seroundtable.com/volatility/serprecon-2026-12-08-lg.png?v=1796727003",
+      "source": "Search Engine Roundtable",
+      "category": "SEO",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "link": "https://openai.com/index/millennium-expands-openai-access",
+      "date": "2026-12-08T05:00:00+00:00",
+      "description": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/5pt7orUcBpvyslllK9o1Wx/0ebb634a9199ac3dc43c8b18035b6aba/millennium-expands-openai-access-social.png?w=1600&h=900&fit=fill",
+      "source": "OpenAI",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "OpenAI"
+      ]
+    },
+    {
+      "title": "Google clarifies how Italy’s Shopping ads suspension will impact PMax",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18327422fc4aa38fd3fa5b9443efaf&url=https%3a%2f%2fsearchengineland.com%2fgoogle-clarifies-how-italys-shopping-ads-suspension-will-impact-pmax-503983&c=15723214177006967609&mkt=en-us",
+      "date": "2026-12-08T02:30:00+00:00",
+      "description": "Google clarifies Performance Max delivery during Italy’s Shopping ads suspension, with no confirmed restart date.",
+      "image": "",
+      "source": "Search Engine Land",
+      "category": "SEO",
+      "tags": [
+        "SEO",
+        "Google",
+        "AI Search"
+      ]
+    },
+    {
+      "title": "Post-quantum SSH on the Hub",
+      "link": "https://huggingface.co/blog/ssh-post-quantum",
+      "date": "2026-12-08T00:00:00+00:00",
+      "description": "",
+      "image": "https://huggingface.co/blog/assets/ssh-post-quantum/thumbnail.png",
+      "source": "Hugging Face",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Open Source"
+      ]
+    },
     {
       "title": "Instinct and DoorDash team up for agent-led deliveries",
       "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
@@ -528,10 +816,10 @@
       ]
     },
     {
-      "title": "39% Of Advertisers Are Losing Search Query Data – 45% Are Gaining It, IAB Finds via @sejournal, @gregjarboe",
+      "title": "39% Losing Search Query Data, 45% Gaining, IAB Finds – What PPC Teams Can Fix Now via @sejournal, @gregjarboe",
       "link": "https://www.searchenginejournal.com/39-of-advertisers-are-losing-search-query-data-45-are-gaining-it-iab-finds/599927/",
       "date": "2026-12-07T15:00:33+00:00",
-      "description": "Check how much of your Google Ads spend you can tie to search terms as advertisers report both gains and losses in query data. The post 39% Of Advertisers Are Losing Search Query Data – 45% Are Gaining It, IAB Finds appeared first on Search Engine Journal .",
+      "description": "Check how much of your Google Ads spend you can tie to search terms as advertisers report both gains and losses in query data. The post 39% Losing Search Query Data, 45% Gaining, IAB Finds – What PPC Teams Can Fix Now appeared first on Search Engine Journal .",
       "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/ai-shoppers-2.webp",
       "source": "Search Engine Journal",
       "category": "SEO",
@@ -583,10 +871,10 @@
       ]
     },
     {
-      "title": "The Week After Christmas Splits Retailers – 2 Years Of Data From 4 Brands",
+      "title": "The Week After Christmas Splits Retailers – When To Cut Or Keep Search Spend",
       "link": "https://www.searchenginejournal.com/the-week-after-christmas-splits-retailers-2-years-of-data-from-4-brands/596276/",
       "date": "2026-12-07T13:00:26+00:00",
-      "description": "Should you cut or keep search spend after Christmas? Store data from four ecommerce brands shows what separates them, and how to set budgets. The post The Week After Christmas Splits Retailers – 2 Years Of Data From 4 Brands appeared first on Search Engine Journal .",
+      "description": "Should you cut or keep search spend after Christmas? Store data from four ecommerce brands shows what separates them, and how to set budgets. The post The Week After Christmas Splits Retailers – When To Cut Or Keep Search Spend appeared first on Search Engine Journal .",
       "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/11/shoppers-445.webp",
       "source": "Search Engine Journal",
       "category": "SEO",
@@ -652,53 +940,11 @@
       ]
     },
     {
-      "title": "Google Ads Excluded Products Filter",
-      "link": "https://www.seroundtable.com/google-ads-filter-excluded-products-42687.html",
-      "date": "2026-12-07T12:21:00+00:00",
-      "description": "Google Ads has a new feature for advertisers to quickly filter excluded products by (a) display excluded products or (b) hide excluded products. This should make it a bit faster to go through your products ads within Google Ads.",
-      "image": "https://images.seroundtable.com/google-ads-filter-excluded-products-r5PmAuKb.jpg",
-      "source": "Search Engine Roundtable",
-      "category": "SEO",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
-      "title": "Google Updates Crawling Errors, Sitemaps, Multi-Regional/Lingual Sites",
-      "link": "https://www.seroundtable.com/google-updates-seo-docs-42696.html",
-      "date": "2026-12-07T12:15:00+00:00",
-      "description": "Google updated four of its search developer help documents this morning including the Troubleshoot Google Search crawling errors, Build and submit a sitemap, Managing multi-regional and multilingual sites, and Manage your sitemaps with a sitemap index file. Here is what changed in these documents.",
-      "image": "https://images.seroundtable.com/google-troubleshooting-crawling-errors-diff-u3JPsOjR.png",
-      "source": "Search Engine Roundtable",
-      "category": "SEO",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
-      "title": "Google Added googsrc=ai-uk To UK Google Search AI Features On Dec 1",
-      "link": "https://www.seroundtable.com/googsrc-ai-uk-42686.html",
-      "date": "2026-12-07T12:11:00+00:00",
-      "description": "I keep getting messages from SEOs and site owners saying they are seeing googsrc=ai-uk in their logs and in the URL parameters of referrals from Google Search. I covered this in my big December 1 story, but I guess it was missed. When searchers in the United Kingdom click a link in AI Mode or AI Overviews, Google is now appending googsrc=ai-uk due to the CMA ruling.",
-      "image": "https://images.seroundtable.com/googsrc-ai-uk-wntvyJJO.png",
-      "source": "Search Engine Roundtable",
-      "category": "SEO",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
       "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
       "link": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
       "date": "2026-12-07T11:21:08+00:00",
       "description": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to systems that&#8230;",
-      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/241107_OAI_ExecPortraits_JakubPachocki_2422.jpg",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/perplexity-threshold3.jpg?resize=1200,600",
       "source": "MIT Technology Review",
       "category": "AI",
       "tags": [
@@ -708,10 +954,10 @@
       ]
     },
     {
-      "title": "GA4 Data For ChatGPT Ads: What OpenAI Imports From Your Property via @sejournal, @MattGSouthern",
+      "title": "Your Site-Wide AI CTR May Understate How Content Pages Do via @sejournal, @MattGSouthern",
       "link": "https://www.searchenginejournal.com/ga4-data-for-chatgpt-ads-what-openai-imports-from-your-property/600406/",
       "date": "2026-12-07T11:00:27+00:00",
-      "description": "A ChatGPT Ads beta links GA4 to Ads Manager for attribution comparisons. Connecting shares aggregate reports, purchase revenue included, across traffic sources. The post GA4 Data For ChatGPT Ads: What OpenAI Imports From Your Property appeared first on Search Engine Journal .",
+      "description": "A ChatGPT Ads beta links GA4 to Ads Manager for attribution comparisons. Connecting shares aggregate reports, purchase revenue included, across traffic sources. The post Your Site-Wide AI CTR May Understate How Content Pages Do appeared first on Search Engine Journal .",
       "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/ga4-chatgpt-ads-cover.jpg",
       "source": "Search Engine Journal",
       "category": "SEO",
@@ -721,29 +967,15 @@
       ]
     },
     {
-      "title": "Adding Stats & Quotes Barely Moved AI Citations, Study Finds via @sejournal, @MattGSouthern",
+      "title": "Three GEO Edits Did Little For AI Citations In Researchers’ Tests via @sejournal, @MattGSouthern",
       "link": "https://www.searchenginejournal.com/adding-stats-quotes-barely-moved-ai-citations-study-finds/600401/",
       "date": "2026-12-07T09:30:03+00:00",
-      "description": "Researchers tested common GEO rewrites in a lab version of AI search. Adding statistics or quotes did little for citations, while targeted fixes did more. The post Adding Stats &#038; Quotes Barely Moved AI Citations, Study Finds appeared first on Search Engine Journal .",
+      "description": "Researchers tested common GEO rewrites in a lab version of AI search. Adding statistics or quotes did little for citations, while targeted fixes did more. The post Three GEO Edits Did Little For AI Citations In Researchers&#8217; Tests appeared first on Search Engine Journal .",
       "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/ai-citation-study-cover.jpg",
       "source": "Search Engine Journal",
       "category": "SEO",
       "tags": [
         "SEO",
-        "AI Search"
-      ]
-    },
-    {
-      "title": "AI answer ads forecast to double to $22.9 billion in 2027",
-      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b178ff1554a443e8d487dce5bc7ff19&url=https%3a%2f%2fsearchengineland.com%2fai-answer-ads-forecast-double-2027-503872&c=7283604175983729463&mkt=en-us",
-      "date": "2026-12-07T08:29:00+00:00",
-      "description": "Generative search accounts for just 3.5% of search ad revenue in 2026, but WPP Media expects it to exceed $120 billion by 2030.",
-      "image": "",
-      "source": "Search Engine Land",
-      "category": "SEO",
-      "tags": [
-        "SEO",
-        "Google",
         "AI Search"
       ]
     },
@@ -856,20 +1088,6 @@
       ]
     },
     {
-      "title": "Google Search Interview On 2027, Search Console Releases, AI Agents & More",
-      "link": "https://www.seroundtable.com/google-search-interview-2027-42695.html",
-      "date": "2026-12-06T15:55:00+00:00",
-      "description": "Aleyda Solis sat down with John Mueller, Martin Splitt, and Daniel Waisberg of the Google Search team for an hour-long interview. Aleyda summed up the interview on her blog if you don't want to watch the whole interview, but the key points that I liked were how Google decides what Search Console features to release and also what SEOs should prioritize for 2027.",
-      "image": "https://images.seroundtable.com/google-crystal-ball-Jx89k6HQ.jpg",
-      "source": "Search Engine Roundtable",
-      "category": "SEO",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
       "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
       "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
       "date": "2026-12-05T20:22:40+00:00",
@@ -912,20 +1130,6 @@
       ]
     },
     {
-      "title": "Jensen Huang does not recall",
-      "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
-      "date": "2026-12-05T16:45:11+00:00",
-      "description": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang-Senate-hearings.png?resize=1200,687",
-      "source": "TechCrunch AI",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Industry",
-        "News"
-      ]
-    },
-    {
       "title": "Google Reveals AI Click Data & How It Picks Sources – SEO Pulse via @sejournal, @MattGSouthern",
       "link": "https://www.searchenginejournal.com/seo-pulse-google-ai-click-data-how-it-picks-sources/600184/",
       "date": "2026-12-05T13:00:00+00:00",
@@ -952,67 +1156,11 @@
       ]
     },
     {
-      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-      "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-      "date": "2026-12-05T01:29:08+00:00",
-      "description": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-03-at-8.48.32-AM.png?resize=1200,796",
-      "source": "TechCrunch AI",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Industry",
-        "News"
-      ]
-    },
-    {
-      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-      "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-      "date": "2026-12-05T00:14:47+00:00",
-      "description": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
-      "image": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-2197366846.jpg?resize=1200,800",
-      "source": "TechCrunch AI",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Industry",
-        "News"
-      ]
-    },
-    {
-      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-      "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
-      "date": "2026-12-04T22:07:35+00:00",
-      "description": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/TSMC-Wei-Getty.jpg?resize=1200,788",
-      "source": "TechCrunch AI",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Industry",
-        "News"
-      ]
-    },
-    {
-      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-      "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-      "date": "2026-12-04T21:02:42+00:00",
-      "description": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2297239919.jpg?resize=1200,800",
-      "source": "TechCrunch AI",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Industry",
-        "News"
-      ]
-    },
-    {
       "title": "Query Intent Was Never Funnel Stage – AI Search Makes It Hard To Ignore via @sejournal, @bngsrc",
       "link": "https://www.searchenginejournal.com/query-intent-was-never-funnel-stage-ai-search-makes-it-hard-to-ignore/596720/",
       "date": "2026-12-04T20:00:06+00:00",
       "description": "Plan content around the questions buyers need answered, as AI search exposes why query intent cannot reliably tell you their funnel stage. The post Query Intent Was Never Funnel Stage – AI Search Makes It Hard To Ignore appeared first on Search Engine Journal .",
-      "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/tangled-lines-featured-596720-1600x840-1.webp",
+      "image": "",
       "source": "Search Engine Journal",
       "category": "SEO",
       "tags": [
@@ -1021,25 +1169,11 @@
       ]
     },
     {
-      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
-      "link": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
-      "date": "2026-12-04T18:52:15+00:00",
-      "description": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Jensen_Huang_Stanford_2026-04-30_010_cropped.jpg?resize=901,1200",
-      "source": "TechCrunch AI",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Industry",
-        "News"
-      ]
-    },
-    {
       "title": "Google’s Generative AI Click Reports In GSC: What You Can Do With This Information via @sejournal, @marie_haynes",
       "link": "https://www.searchenginejournal.com/googles-generative-ai-click-reports-in-gsc-what-you-can-do-with-this-information/600094/",
       "date": "2026-12-04T18:00:00+00:00",
       "description": "Which of your pages earn clicks from AI Overviews and AI Mode? Marie Haynes dug into her own Search Console data to find out. The post Google&#8217;s Generative AI Click Reports In GSC: What You Can Do With This Information appeared first on Search Engine Journal .",
-      "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/click-report-288.jpeg",
+      "image": "",
       "source": "Search Engine Journal",
       "category": "SEO",
       "tags": [
@@ -1052,7 +1186,7 @@
       "link": "https://www.searchenginejournal.com/google-shows-how-structured-data-reaches-ai-mode-answers/600308/",
       "date": "2026-12-04T17:08:08+00:00",
       "description": "A Google slide at Search Central Live says AI Mode doesn't read raw JSON-LD at query time. It shows markup going into indexed entities first. The post Google Explains Where Structured Data Fits In AI Mode appeared first on Search Engine Journal .",
-      "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-structured-data-letterpress-card.jpg",
+      "image": "",
       "source": "Search Engine Journal",
       "category": "SEO",
       "tags": [
@@ -1065,7 +1199,7 @@
       "link": "https://openai.com/index/expanding-ai-access-california-government",
       "date": "2026-12-04T16:00:00+00:00",
       "description": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/6wcHLEkeEtCghCAbtZsWQS/f4328839de693e50df949dce0aeb57d9/expanding-ai-access-california-public-servants-social.png?w=1600&h=900&fit=fill",
+      "image": "",
       "source": "OpenAI",
       "category": "AI",
       "tags": [
@@ -1078,7 +1212,7 @@
       "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
       "date": "2026-12-04T15:30:06+00:00",
       "description": "",
-      "image": "https://cdn-uploads.huggingface.co/production/uploads/68aea9113e6515ab6246bc1a/qlHcLMa3T031GlcmUkMbY.png",
+      "image": "",
       "source": "Hugging Face",
       "category": "AI",
       "tags": [
@@ -1091,26 +1225,12 @@
       "link": "https://www.searchenginejournal.com/google-brings-search-ai-slop-signals-to-discover/600238/",
       "date": "2026-12-04T15:20:38+00:00",
       "description": "Google's slides show Discover drawing on Search signals aimed at AI slop, plus an eligibility check that filters policy violations and low-quality content. The post Google Brings Search&#8217;s AI Slop Signals To Discover appeared first on Search Engine Journal .",
-      "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-discover-ai-slop.jpg",
+      "image": "",
       "source": "Search Engine Journal",
       "category": "SEO",
       "tags": [
         "SEO",
         "AI Search"
-      ]
-    },
-    {
-      "title": "New Google AI Mode Navigational Site Feature",
-      "link": "https://www.seroundtable.com/google-ai-mode-navigational-site-feature-42688.html",
-      "date": "2026-12-04T15:15:00+00:00",
-      "description": "Google Search rolled out a new AI Mode navigational site feature that shows a website navigation card that looks like the first search result listing in web search, with site links. In some cases, this only shows the navigational site card and in other cases, it shows an AI response below the card.",
-      "image": "https://images.seroundtable.com/google-ai-mode-navigational-site-feature-5WzSfiR1.jpg",
-      "source": "Search Engine Roundtable",
-      "category": "SEO",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
       ]
     },
     {
@@ -1118,73 +1238,6 @@
       "link": "https://www.searchenginejournal.com/shoppers-let-ai-shop-but-want-the-final-say-data-shows/599943/",
       "date": "2026-12-04T15:00:45+00:00",
       "description": "PPC teams can win sales at the review step, where a Samsung Ads survey of 1,000 holiday shoppers suggests most want the final say. The post Only 13% Would Let AI Buy Unchecked – Where PPC Wins The Review Step appeared first on Search Engine Journal .",
-      "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/ai-shoppers.webp",
-      "source": "Search Engine Journal",
-      "category": "SEO",
-      "tags": [
-        "SEO",
-        "AI Search"
-      ]
-    },
-    {
-      "title": "Daily Search Forum Recap: December 4, 2026",
-      "link": "https://www.seroundtable.com/recap-12-04-2026-42684.html",
-      "date": "2026-12-04T15:00:00+00:00",
-      "description": "Here is a recap of what happened in the search forums today, through the eyes of the Search Engine Roundtable and other search forums on the web. Google Search Central Live was today in Zurich...",
-      "image": "https://www.seroundtable.com/images/ser-feature-graphic-recap.png",
-      "source": "Search Engine Roundtable",
-      "category": "SEO",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
-      "title": "Adding ‘Black Friday’ To Prompts Lifted Store Mentions From 9% To 64% via @sejournal, @MattGSouthern",
-      "link": "https://www.searchenginejournal.com/ai-answers-named-stores-far-more-often-on-black-friday-questions/600149/",
-      "date": "2026-12-04T13:00:00+00:00",
-      "description": "Adding \"Black Friday\" to shopping questions led AI answers to name stores more often in LLMtel's tests, and brand changes were most consistent in software. The post Adding &#8216;Black Friday&#8217; To Prompts Lifted Store Mentions From 9% To 64% appeared first on Search Engine Journal .",
-      "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/black-friday-ai-shopping-questions.jpg",
-      "source": "Search Engine Journal",
-      "category": "SEO",
-      "tags": [
-        "SEO",
-        "AI Search"
-      ]
-    },
-    {
-      "title": "The biggest obstacle to runaway AI is paying for compute",
-      "link": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
-      "date": "2026-12-04T13:00:00+00:00",
-      "description": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
-      "image": "",
-      "source": "TechCrunch AI",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Industry",
-        "News"
-      ]
-    },
-    {
-      "title": "Google’s UK AI Click Tag Travels With Shared Links via @sejournal, @MattGSouthern",
-      "link": "https://www.searchenginejournal.com/google-uk-ai-click-tag-shared-links/600178/",
-      "date": "2026-12-04T02:57:41+00:00",
-      "description": "A URL parameter marks UK clicks from AI Overviews and AI Mode, but shared links carry it too, so analytics segments need a referrer check. The post Google&#8217;s UK AI Click Tag Travels With Shared Links appeared first on Search Engine Journal .",
-      "image": "",
-      "source": "Search Engine Journal",
-      "category": "SEO",
-      "tags": [
-        "SEO",
-        "AI Search"
-      ]
-    },
-    {
-      "title": "Google’s Core Update: Blog Rankings Slipped At One Agency’s Clients via @sejournal, @MattGSouthern",
-      "link": "https://www.searchenginejournal.com/googles-core-update-saw-blog-traffic-fall-as-store-pages-gained/600168/",
-      "date": "2026-12-04T02:24:36+00:00",
-      "description": "Across one agency's client sites, blog posts lost rankings in the core update's first two weeks while product and category pages gained clicks. The post Google&#8217;s Core Update: Blog Rankings Slipped At One Agency&#8217;s Clients appeared first on Search Engine Journal .",
       "image": "",
       "source": "Search Engine Journal",
       "category": "SEO",
@@ -1884,19 +1937,6 @@
       ]
     },
     {
-      "title": "America’s Industrial Expansion Accelerates With NVIDIA and Partners, Supporting Chip Production, Jobs and Local Suppliers",
-      "link": "https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers/",
-      "date": "2026-12-01T10:00:05+00:00",
-      "description": "Across the U.S., NVIDIA and its partners are expanding manufacturing capacity to meet demand for accelerated computing. In addition, NVIDIA is working with industrial software partners to help reinvent American manufacturing — from how engineers design products and factories to how workers improve production, quality and safety. These investments are creating jobs across skilled trades, [&#8230;]",
-      "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/reindustrializing-america-blog.jpg",
-      "source": "NVIDIA",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Technology"
-      ]
-    },
-    {
       "title": "How to be heard within the AI search conversation",
       "link": "https://developers.google.com/search/blog/2026/12/the-ai-search-conversation",
       "date": "2026-12-01T00:00:00+00:00",
@@ -2260,10 +2300,10 @@
       ]
     },
     {
-      "title": "How Intentful uses dots to make more time for growth",
-      "link": "https://openai.com/business/customer-stories/intentful-dots",
+      "title": "Clay helps sales teams win with Codex and ChatGPT",
+      "link": "https://openai.com/business/customer-stories/clay-plugins-openai",
       "date": "2026-11-24T00:00:00+00:00",
-      "description": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
+      "description": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
       "image": "",
       "source": "OpenAI",
       "category": "AI",
@@ -2273,10 +2313,10 @@
       ]
     },
     {
-      "title": "Clay helps sales teams win with Codex and ChatGPT",
-      "link": "https://openai.com/business/customer-stories/clay-plugins-openai",
+      "title": "How Intentful uses dots to make more time for growth",
+      "link": "https://openai.com/business/customer-stories/intentful-dots",
       "date": "2026-11-24T00:00:00+00:00",
-      "description": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
+      "description": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
       "image": "",
       "source": "OpenAI",
       "category": "AI",
@@ -2540,10 +2580,10 @@
       ]
     },
     {
-      "title": "Deploying Daybreak Red",
-      "link": "https://openai.com/business/learn/deploying-daybreak-red",
+      "title": "Explore the Codex Security Plugin",
+      "link": "https://openai.com/business/learn/codex-security-plugin-demo",
       "date": "2026-11-19T00:00:00+00:00",
-      "description": "Explore a reference architecture for supervised security investigations with Daybreak Red, including safety controls, setup, and monitoring.",
+      "description": "Watch a demo of the Codex Security Plugin and see the workflow in action, from getting started to reviewing the results shown in the recording.",
       "image": "",
       "source": "OpenAI",
       "category": "AI",
@@ -2553,10 +2593,10 @@
       ]
     },
     {
-      "title": "See PR scans in action",
-      "link": "https://openai.com/business/learn/pr-scans-demo",
+      "title": "Deploying Daybreak Red",
+      "link": "https://openai.com/business/learn/deploying-daybreak-red",
       "date": "2026-11-19T00:00:00+00:00",
-      "description": "Watch a walkthrough of PR scans and see how the presenter reviews scan results in a pull request workflow.",
+      "description": "Explore a reference architecture for supervised security investigations with Daybreak Red, including safety controls, setup, and monitoring.",
       "image": "",
       "source": "OpenAI",
       "category": "AI",
@@ -2579,10 +2619,10 @@
       ]
     },
     {
-      "title": "Explore the Codex Security Plugin",
-      "link": "https://openai.com/business/learn/codex-security-plugin-demo",
+      "title": "See PR scans in action",
+      "link": "https://openai.com/business/learn/pr-scans-demo",
       "date": "2026-11-19T00:00:00+00:00",
-      "description": "Watch a demo of the Codex Security Plugin and see the workflow in action, from getting started to reviewing the results shown in the recording.",
+      "description": "Watch a walkthrough of PR scans and see how the presenter reviews scan results in a pull request workflow.",
       "image": "",
       "source": "OpenAI",
       "category": "AI",
@@ -2711,10 +2751,10 @@
       ]
     },
     {
-      "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
-      "link": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
+      "title": "Advancing chip design with OpenAI models",
+      "link": "https://openai.com/index/advancing-chip-design-with-our-models",
       "date": "2026-11-18T00:00:00+00:00",
-      "description": "Le Groupe Figaro and OpenAI partner to bring Le Figaro’s journalism to ChatGPT through summaries and excerpts, with links to original stories.",
+      "description": "OpenAI models optimized circuits used in Jalapeño silicon and improved RISC‑V core designs, showing progress in AI-assisted chip design with GPT‑6 Astra.",
       "image": "",
       "source": "OpenAI",
       "category": "AI",
@@ -2724,10 +2764,10 @@
       ]
     },
     {
-      "title": "Advancing chip design with OpenAI models",
-      "link": "https://openai.com/index/advancing-chip-design-with-our-models",
+      "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
+      "link": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
       "date": "2026-11-18T00:00:00+00:00",
-      "description": "OpenAI models optimized circuits used in Jalapeño silicon and improved RISC‑V core designs, showing progress in AI-assisted chip design with GPT‑6 Astra.",
+      "description": "Le Groupe Figaro and OpenAI partner to bring Le Figaro’s journalism to ChatGPT through summaries and excerpts, with links to original stories.",
       "image": "",
       "source": "OpenAI",
       "category": "AI",
@@ -2976,10 +3016,10 @@
       ]
     },
     {
-      "title": "More ways to move care forward with ChatGPT for Healthcare",
-      "link": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare",
+      "title": "Advancing computer-use agents for healthcare teams",
+      "link": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
       "date": "2026-11-16T06:00:00+00:00",
-      "description": "Introducing computer-use agents, improved clinical answers, and new healthcare plugins that work across healthcare software to get real work done.",
+      "description": "",
       "image": "",
       "source": "OpenAI",
       "category": "AI",
@@ -2989,10 +3029,10 @@
       ]
     },
     {
-      "title": "Advancing computer-use agents for healthcare teams",
-      "link": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
+      "title": "More ways to move care forward with ChatGPT for Healthcare",
+      "link": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare",
       "date": "2026-11-16T06:00:00+00:00",
-      "description": "",
+      "description": "Introducing computer-use agents, improved clinical answers, and new healthcare plugins that work across healthcare software to get real work done.",
       "image": "",
       "source": "OpenAI",
       "category": "AI",
@@ -3322,47 +3362,6 @@
         "AI",
         "OpenAI"
       ]
-    },
-    {
-      "title": "The Definitive Fine-Tuning Guide for 3D Generation Models",
-      "link": "https://huggingface.co/blog/3d-lora-finetuning",
-      "date": "2026-11-12T00:00:00+00:00",
-      "description": "",
-      "image": "",
-      "source": "Hugging Face",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Open Source"
-      ]
-    },
-    {
-      "title": "Gemini Decisions API: Fast, calibrated multimodal decisions",
-      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/",
-      "date": "2026-11-11T18:00:00+00:00",
-      "description": "Meet the Gemini Decisions API, powered by our state-of-the-art model Gemini Decision for fast, calibrated multimodal decisions.",
-      "image": "",
-      "source": "Google Gemini",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Gemini",
-        "Google"
-      ]
-    },
-    {
-      "title": "Try Tabletop: Customizable, collaborative spaces for groups to plan, play and do more together.",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/tabletop/",
-      "date": "2026-11-11T16:00:00+00:00",
-      "description": "",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/labs_tabletop_blog_image_2784x1.max-600x600.format-webp.webp",
-      "source": "Google Gemini",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Gemini",
-        "Google"
-      ]
     }
   ],
   "sources": [
@@ -3400,7 +3399,7 @@
       "name": "OpenAI",
       "category": "AI",
       "ok": true,
-      "count": 1447,
+      "count": 1448,
       "method": "RSS"
     },
     {
@@ -3430,7 +3429,7 @@
       "name": "Hugging Face",
       "category": "AI",
       "ok": true,
-      "count": 929,
+      "count": 930,
       "method": "RSS"
     },
     {
