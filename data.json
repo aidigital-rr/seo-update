@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-12T19:34:54.019900+00:00",
+  "updatedAt": "2026-12-13T08:11:19.190260+00:00",
   "items": [
+    {
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "date": "2026-12-12T20:50:56+00:00",
+      "description": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/10/54888410931_c37fed4674_k.jpg?resize=1200,800",
+      "source": "TechCrunch AI",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Industry",
+        "News"
+      ]
+    },
     {
       "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
       "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
@@ -427,7 +441,7 @@
     },
     {
       "title": "ChatGPT Ads expands Business Agents and simplifies product feed management",
-      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1da1cc100e4dc09f3e8a7c5d92e5b8&url=https%3a%2f%2fsearchengineland.com%2fchatgpt-ads-expands-business-agents-and-simplifies-product-feed-management-504215&c=2736352661761093753&mkt=en-us",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1e5316cb474707a7596d2e91478271&url=https%3a%2f%2fsearchengineland.com%2fchatgpt-ads-expands-business-agents-and-simplifies-product-feed-management-504215&c=2736352661761093753&mkt=en-us",
       "date": "2026-12-11T02:40:00+00:00",
       "description": "OpenAI adds shareable Business Agent links, redesigned conversational ads and in-chat product feed management.",
       "image": "",
@@ -1058,7 +1072,7 @@
       "link": "https://www.searchenginejournal.com/google-year-in-search-2026/600929/",
       "date": "2026-12-10T13:00:02+00:00",
       "description": "Google's Year in Search came with year-end figures showing searches getting longer and more personal. Here's what Google reported and what the lists measure. The post Google Year In Search 2026 – World Cup Tops U.S. Trending Searches appeared first on Search Engine Journal .",
-      "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-year-in-search-video-speechless-still-sej.jpg",
+      "image": "",
       "source": "Search Engine Journal",
       "category": "SEO",
       "tags": [
@@ -1226,20 +1240,6 @@
         "AI",
         "Gemini",
         "Google"
-      ]
-    },
-    {
-      "title": "Former product chief at X launches trust infrastructure startup called Foil",
-      "link": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
-      "date": "2026-12-09T22:26:39+00:00",
-      "description": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
-      "image": "",
-      "source": "TechCrunch AI",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Industry",
-        "News"
       ]
     },
     {
@@ -1857,20 +1857,6 @@
       ]
     },
     {
-      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE90X09tUXlQQnU2emdNdXcycE5xWHVBTDV3aWdtZ1o2VWcxWTVGSk4tTnphU2ltTVVBZmZWbnlraGdSRTdyelNvTEd0M0ZhelpONmVRaHl3alkxUmpmS3p2WUNYQlB5VGZhVkFB?oc=5",
-      "date": "2026-12-05T17:26:01+00:00",
-      "description": "Joint statement from Anthropic and OpenAI on recent advances in cryptography &nbsp;&nbsp; Anthropic",
-      "image": "",
-      "source": "Anthropic / Claude",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Claude",
-        "Anthropic"
-      ]
-    },
-    {
       "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
       "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
       "date": "2026-12-05T09:00:00+00:00",
@@ -1881,6 +1867,20 @@
       "tags": [
         "AI",
         "OpenAI"
+      ]
+    },
+    {
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE90X09tUXlQQnU2emdNdXcycE5xWHVBTDV3aWdtZ1o2VWcxWTVGSk4tTnphU2ltTVVBZmZWbnlraGdSRTdyelNvTEd0M0ZhelpONmVRaHl3alkxUmpmS3p2WUNYQlB5VGZhVkFB?oc=5",
+      "date": "2026-12-05T08:00:00+00:00",
+      "description": "Joint statement from Anthropic and OpenAI on recent advances in cryptography &nbsp;&nbsp; Anthropic",
+      "image": "",
+      "source": "Anthropic / Claude",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Claude",
+        "Anthropic"
       ]
     },
     {
@@ -2683,10 +2683,10 @@
       ]
     },
     {
-      "title": "Claude projects now in beta on Team and Enterprise plans",
+      "title": "Claude projects are now in beta on Team and Enterprise plans",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRWNkSERWOXBTWVMtanZwZkdjT3lDaXZWZF8yNHR0TllvWDEzQlJQZzBkZTd5S3dFenNqXzhoMXNSZkZVT0o1SENzc0lMeFBSUHpJNHVObTlicmRfRi1wc3JQU1NXeUlLLWtHeDQweGNkWkhZM21vSlF1RUFTT2ZHUUVkRElmLWtw?oc=5",
       "date": "2026-11-30T08:00:00+00:00",
-      "description": "Claude projects now in beta on Team and Enterprise plans &nbsp;&nbsp; claude.com",
+      "description": "Claude projects are now in beta on Team and Enterprise plans &nbsp;&nbsp; claude.com",
       "image": "",
       "source": "Anthropic / Claude",
       "category": "AI",
