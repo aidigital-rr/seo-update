@@ -1,6 +1,87 @@
 {
-  "updatedAt": "2026-12-16T22:46:55.690540+00:00",
+  "updatedAt": "2026-12-17T02:51:08.391188+00:00",
   "items": [
+    {
+      "title": "Google Rank Trackers Hit A Sign-In Wall After 30 Results via @sejournal, @MattGSouthern",
+      "link": "https://www.searchenginejournal.com/google-rank-trackers-hit-a-sign-in-wall-after-30-results/601921/",
+      "date": "2026-12-17T01:36:10+00:00",
+      "description": "Rank tracking vendors say their signed-out checks of Google now hit a sign-in page instead of deeper results, after the first few pages. The post Google Rank Trackers Hit A Sign-In Wall After 30 Results appeared first on Search Engine Journal .",
+      "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-rank-trackers-sign-in-wall.jpg",
+      "source": "Search Engine Journal",
+      "category": "SEO",
+      "tags": [
+        "SEO",
+        "AI Search"
+      ]
+    },
+    {
+      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+      "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+      "date": "2026-12-17T01:09:22+00:00",
+      "description": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/09/muse-ai-meta.jpg?w=1200",
+      "source": "TechCrunch AI",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Industry",
+        "News"
+      ]
+    },
+    {
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "date": "2026-12-17T00:21:58+00:00",
+      "description": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/08/sam-altman-dario-amodei-split-screen.jpeg?w=1021",
+      "source": "TechCrunch AI",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Industry",
+        "News"
+      ]
+    },
+    {
+      "title": "Google Ads Rolls Out New Search Insights Report via @sejournal, @brookeosmundson",
+      "link": "https://www.searchenginejournal.com/google-ads-rolls-out-new-search-insights-report/601886/",
+      "date": "2026-12-16T23:50:38+00:00",
+      "description": "The new Google Ads Search Insights report connects search terms, ad copy, and landing pages, showing where Google AI changed what advertisers served. The post Google Ads Rolls Out New Search Insights Report appeared first on Search Engine Journal .",
+      "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/shutterstock_2583502887_1600x840-600.png",
+      "source": "Search Engine Journal",
+      "category": "SEO",
+      "tags": [
+        "SEO",
+        "AI Search"
+      ]
+    },
+    {
+      "title": "Google Announces January Core Update With December’s Still Rolling Out via @sejournal, @MattGSouthern",
+      "link": "https://www.searchenginejournal.com/google-january-2027-core-update/601905/",
+      "date": "2026-12-16T23:20:13+00:00",
+      "description": "Google has scheduled its next core update before the current rollout ends. The next one focuses on how Google evaluates content, including freshness. The post Google Announces January Core Update With December&#8217;s Still Rolling Out appeared first on Search Engine Journal .",
+      "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-january-2027-core-update.jpg",
+      "source": "Search Engine Journal",
+      "category": "SEO",
+      "tags": [
+        "SEO",
+        "AI Search"
+      ]
+    },
+    {
+      "title": "Google January 2027 Core Update Preannounced - Freshness, Longer Complex Queries",
+      "link": "https://www.seroundtable.com/google-preannounces-january-2027-core-update-42786.html",
+      "date": "2026-12-16T23:10:00+00:00",
+      "description": "Google has just pre-announced the January 2027 core update, saying this core update will roll out sometime in January 2027. Google said this January 2027 core update \"focuses on improving how our systems evaluate content, including freshness, especially when people ask longer, more complex questions.\"",
+      "image": "https://images.seroundtable.com/january-2027-core-update-infographic-4Pu1Ba1r.png",
+      "source": "Search Engine Roundtable",
+      "category": "SEO",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
     {
       "title": "Google launches Titanium, its first dedicated frontier cyber model",
       "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
@@ -33,7 +114,7 @@
       "title": "State AGs say they don’t need new laws to rein in frontier AI",
       "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
       "date": "2026-12-16T20:48:54+00:00",
-      "description": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+      "description": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/prateek-katyal-_YzGQvASeMk-unsplash.jpg?resize=1200,692",
       "source": "TechCrunch AI",
       "category": "AI",
@@ -222,11 +303,11 @@
       ]
     },
     {
-      "title": "Let users sign up and connect to your plugin with their Claude account",
+      "title": "Claude Resources Let users sign up and connect to your plugin with their Claude account",
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBfOU8tMmcxMUZVLUIyVEptQ2F3MVpPZ2xEanF0ck5vekVudW5sUkhqTmRodUp3N0NmZ3JpM2wtN1dDeTFmcng3YVV3X0FNSXdrd0U5c2hQa2Y4ZU9UaTEyM2k3eEYwVnhncUNrMDc3eklJR1pBcVc1djNKUW1mQQ?oc=5",
       "date": "2026-12-16T16:51:10+00:00",
-      "description": "Let users sign up and connect to your plugin with their Claude account &nbsp;&nbsp; claude.com",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "description": "Claude Resources Let users sign up and connect to your plugin with their Claude account &nbsp;&nbsp; claude.com",
+      "image": "",
       "source": "Anthropic / Claude",
       "category": "AI",
       "tags": [
@@ -308,7 +389,7 @@
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5oc3pzQ3E5OFBwaUl2bXZPUGVmY0szMVc0Zk41c3ZxOWFULWoxY0FuZTJPZ1JINGVxYnh4c0lrOWd1LVdib0JPdEdSaHMyelR1dGhia0psYy1aRmJBY0FvSksycS1zUlBUUUE?oc=5",
       "date": "2026-12-16T15:58:11+00:00",
       "description": "Advancing the Model Hardware Standard with Arm &nbsp;&nbsp; Anthropic",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "image": "",
       "source": "Anthropic / Claude",
       "category": "AI",
       "tags": [
@@ -566,6 +647,20 @@
       ]
     },
     {
+      "title": "Google preannounces January 2027 core update",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b234e0d099c4cd1a6d0727360f1c298&url=https%3a%2f%2fsearchengineland.com%2fgoogle-preannounces-january-2027-core-update-504540&c=11187505468137114935&mkt=en-us",
+      "date": "2026-12-16T10:23:00+00:00",
+      "description": "Yes, the December 2026 core update is still rolling out but Google preannounced the next core update, which will happen sometime next month.",
+      "image": "",
+      "source": "Search Engine Land",
+      "category": "SEO",
+      "tags": [
+        "SEO",
+        "Google",
+        "AI Search"
+      ]
+    },
+    {
       "title": "Policy principles for embedding independent evaluators in frontier AI companies",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9OUVhEeENQSkExVFVNajBZVGFBSHNEbEZwMzFpZ2trSVRrOTkzTG5hbFFyVFBLcFY3UEVGWDZ4RGVoMXpBNXktQmlqelVPVzJnQ0pTbGo5SzJlWVpwTWI1eEdZektMam8wLTJKeDZCSk1OMXdaQ2k4?oc=5",
       "date": "2026-12-16T05:41:34+00:00",
@@ -577,20 +672,6 @@
         "AI",
         "Claude",
         "Anthropic"
-      ]
-    },
-    {
-      "title": "Google shares three ways to scale ad creative with AI and creators in 2027",
-      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2314cd3c6d4b9c97a587743c5a1f6d&url=https%3a%2f%2fsearchengineland.com%2fgoogle-shares-three-ways-to-scale-ad-creative-with-ai-and-creators-in-2027-504498&c=15339578222474591196&mkt=en-us",
-      "date": "2026-12-16T05:18:00+00:00",
-      "description": "Google highlights how advertisers can repurpose existing assets and leverage AI and creator partnerships to scale multi-format advertising in 2027.",
-      "image": "",
-      "source": "Search Engine Land",
-      "category": "SEO",
-      "tags": [
-        "SEO",
-        "Google",
-        "AI Search"
       ]
     },
     {
@@ -608,10 +689,10 @@
       ]
     },
     {
-      "title": "ChatGPT Business Hub Guide Says Agents Can Publish Automatically via @sejournal, @MattGSouthern",
+      "title": "OpenAI’s Business Hub Guide Adds Auto-Publish For Business Agents via @sejournal, @MattGSouthern",
       "link": "https://www.searchenginejournal.com/chatgpt-business-hub-agents-publish-automatically/601707/",
       "date": "2026-12-16T01:40:40+00:00",
-      "description": "ChatGPT's Business Hub guide now says eligible agents can publish automatically. It also documents new routes in for local businesses and site owners. The post ChatGPT Business Hub Guide Says Agents Can Publish Automatically appeared first on Search Engine Journal .",
+      "description": "ChatGPT's Business Hub guide now says eligible agents can publish automatically. It also documents new routes in for local businesses and site owners. The post OpenAI&#8217;s Business Hub Guide Adds Auto-Publish For Business Agents appeared first on Search Engine Journal .",
       "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/chatgpt-business-hub-agents-publish-automatically.jpg",
       "source": "Search Engine Journal",
       "category": "SEO",
@@ -800,10 +881,10 @@
       ]
     },
     {
-      "title": "Google Ads Adds AI Max Filters & A Final URL Suffix Banner via @sejournal, @MattGSouthern",
+      "title": "Google AI Max Campaigns Using Final URL Expansion Get A Suffix Banner via @sejournal, @MattGSouthern",
       "link": "https://www.searchenginejournal.com/google-ads-adds-ai-max-filters-a-final-url-suffix-banner/601690/",
       "date": "2026-12-15T19:14:43+00:00",
-      "description": "New AI Max workflow updates include campaign filters and a banner recommending the Final URL suffix when Final URL expansion is on. The post Google Ads Adds AI Max Filters &#038; A Final URL Suffix Banner appeared first on Search Engine Journal .",
+      "description": "New AI Max workflow updates include campaign filters and a banner recommending the Final URL suffix when Final URL expansion is on. The post Google AI Max Campaigns Using Final URL Expansion Get A Suffix Banner appeared first on Search Engine Journal .",
       "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-ads-ai-max.jpg",
       "source": "Search Engine Journal",
       "category": "SEO",
@@ -857,7 +938,7 @@
       "link": "https://www.searchenginejournal.com/cloudflare-will-tell-ai-services-which-pages-you-have-on-by-default-from-jan-15/600864/",
       "date": "2026-12-15T18:00:35+00:00",
       "description": "A page few websites link to is a page AI crawlers rarely reach. Cloudflare's new default setting tells AI services it exists. The post Cloudflare Will Tell AI Services Which Pages You Have – On By Default From Jan. 15 appeared first on Search Engine Journal .",
-      "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/cloudflare-chatgpt.webp",
+      "image": "",
       "source": "Search Engine Journal",
       "category": "SEO",
       "tags": [
@@ -870,7 +951,7 @@
       "link": "https://openai.com/index/dynamic-weird-machine-programming",
       "date": "2026-12-15T18:00:00+00:00",
       "description": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/6d9tdxmDBdbL2DutOYBSfU/3283c238f891d74f56a0124f12097157/dynamic-weird-machine-programming-social.png?w=1600&h=900&fit=fill",
+      "image": "",
       "source": "OpenAI",
       "category": "AI",
       "tags": [
@@ -883,7 +964,7 @@
       "link": "https://openai.com/index/the-judgement-bubble",
       "date": "2026-12-15T18:00:00+00:00",
       "description": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/rQkvxp3xCHgrPE6rHmw1t/b87ef2638b8f0555ae8b85c12577f2ca/judgement-bubble-01.png?w=1600&h=900&fit=fill",
+      "image": "",
       "source": "OpenAI",
       "category": "AI",
       "tags": [
@@ -910,7 +991,7 @@
       "link": "https://www.seroundtable.com/google-ads-rolls-out-four-ai-max-updates-42773.html",
       "date": "2026-12-15T17:35:00+00:00",
       "description": "Ginny Marvin, the Google Ads Liaison, announced four new AI Max features aimed to \"make managing AI Max campaigns easier.\" These are rolling out this week and they include:",
-      "image": "https://images.seroundtable.com/adsliaison-ai-max-news-PdSCDehJ.png",
+      "image": "",
       "source": "Search Engine Roundtable",
       "category": "SEO",
       "tags": [
@@ -938,7 +1019,7 @@
       "link": "https://www.seroundtable.com/insights-for-google-search-profiles-42772.html",
       "date": "2026-12-15T17:25:00+00:00",
       "description": "Google promised to roll out insights or analytics for your Google Search profiles earlier this month, and today is the day - insights are now live globally for those who have Google Search profiles.",
-      "image": "https://images.seroundtable.com/barry-schwartz-insights-search-profile-z70hRiho.png",
+      "image": "",
       "source": "Search Engine Roundtable",
       "category": "SEO",
       "tags": [
@@ -952,7 +1033,7 @@
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1BRDZHb0E4X2VLY1lYM0RIRlZpYmtJV1VFeVJNcnRZdHlZV3AyWWRjWTFSeWFnWDFHSFlnbENNbzFnZ2ZYTjNIUzF0am40U0hIMmJmby1JN19yb1p1b1J3aFNzYmNVLTc4T2UtLVprV0xLZ1lzQnBweVRn?oc=5",
       "date": "2026-12-15T17:12:04+00:00",
       "description": "Disrupting a deceptive recruitment operation &nbsp;&nbsp; Anthropic",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "image": "",
       "source": "Anthropic / Claude",
       "category": "AI",
       "tags": [
@@ -1099,20 +1180,6 @@
       ]
     },
     {
-      "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
-      "link": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
-      "date": "2026-12-15T14:00:00+00:00",
-      "description": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
-      "image": "",
-      "source": "TechCrunch AI",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Industry",
-        "News"
-      ]
-    },
-    {
       "title": "Who Owns AI Search And How To Rethink Marketing Roles via @sejournal, @hethr_campbell",
       "link": "https://www.searchenginejournal.com/who-owns-ai-search-and-how-to-rethink-marketing-budgets/597922/",
       "date": "2026-12-15T13:00:25+00:00",
@@ -1123,34 +1190,6 @@
       "tags": [
         "SEO",
         "AI Search"
-      ]
-    },
-    {
-      "title": "Microsoft Advertising: Why Do You Want To See Copilot Ads Metrics Broken Out",
-      "link": "https://www.seroundtable.com/microsoft-advertising-copilot-ads-broken-out-42755.html",
-      "date": "2026-12-15T12:51:00+00:00",
-      "description": "Navah Hopkins, the Microsoft Ads Liaison, asked, \"How would those metrics help you in your campaign management?\" when speaking about Copilot Ads in Bing Search or the Copilot interface. Currently, both Google Ads and Microsoft Advertising do not break down how your ads perform within AI experiences, like Microsoft Copilot or Google AI Mode or AI Overviews.",
-      "image": "",
-      "source": "Search Engine Roundtable",
-      "category": "SEO",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
-      "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
-      "link": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
-      "date": "2026-12-15T12:41:58+00:00",
-      "description": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues.",
-      "image": "",
-      "source": "TechCrunch AI",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Industry",
-        "News"
       ]
     },
     {
@@ -1207,20 +1246,6 @@
       ]
     },
     {
-      "title": "Physical AI",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE15U0NyR2lKS3BkMTYxaDJ0MC15Tnh3Z3R5R2ZsZUZkZWM3V1VzRkVYaVJ4Vm1WUTR6VzJYOE1rZ3o0Q2FmSW1vTXl3dHlad1hobURWdw?oc=5",
-      "date": "2026-12-15T02:16:33+00:00",
-      "description": "Physical AI &nbsp;&nbsp; Anthropic",
-      "image": "",
-      "source": "Anthropic / Claude",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Claude",
-        "Anthropic"
-      ]
-    },
-    {
       "title": "AI Assistants Told Shoppers To Wait For 40% Off, Lovesac Says via @sejournal, @MattGSouthern",
       "link": "https://www.searchenginejournal.com/ai-assistants-told-shoppers-to-wait-for-a-sale-lovesac-says/601613/",
       "date": "2026-12-15T00:24:26+00:00",
@@ -1260,19 +1285,6 @@
       ]
     },
     {
-      "title": "State Of Agentic AEO For 2027: What’s Scaling & What’s Stalling via @sejournal, @hethr_campbell",
-      "link": "https://www.searchenginejournal.com/state-of-agentic-aeo-for-2027-whats-scaling-whats-stalling-recap/600026/",
-      "date": "2026-12-14T21:43:42+00:00",
-      "description": "A weekly search report can save time without showing who made a buyer’s shortlist. Conductor’s Shannon Vize & AJ Kieffer explained which signals filled gaps. The post State Of Agentic AEO For 2027: What&#8217;s Scaling &#038; What&#8217;s Stalling appeared first on Search Engine Journal .",
-      "image": "",
-      "source": "Search Engine Journal",
-      "category": "SEO",
-      "tags": [
-        "SEO",
-        "AI Search"
-      ]
-    },
-    {
       "title": "Introducing the reseller program for the Claude Partner Network",
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB0OGlZT0hfQkk4ZEtRV3JMcFRsWHlLWHRBZEVPR2hTMDJscEZkOGwzd2puZW5PWVVqTzlkd3BnY0c5UjFTOXVsd0xZNDRKOHQxWVU2M0xmS0hIWUM2YzJseHkyanFmVFdqTlRXSWtDVkM5TF9s?oc=5",
       "date": "2026-12-14T21:13:30+00:00",
@@ -1301,19 +1313,6 @@
       ]
     },
     {
-      "title": "Google AI Mode Got 2027 Ad Forecasts Mostly Right – It Missed A 6.8% To 15% Spread via @sejournal, @gregjarboe",
-      "link": "https://www.searchenginejournal.com/google-ai-mode-got-2027-ad-forecasts-mostly-right/601049/",
-      "date": "2026-12-14T20:00:37+00:00",
-      "description": "Google AI Mode misses context in the ad forecasts that can change how much of your 2027 PPC budget you put toward testing AI search. The post Google AI Mode Got 2027 Ad Forecasts Mostly Right – It Missed A 6.8% To 15% Spread appeared first on Search Engine Journal .",
-      "image": "",
-      "source": "Search Engine Journal",
-      "category": "SEO",
-      "tags": [
-        "SEO",
-        "AI Search"
-      ]
-    },
-    {
       "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
       "link": "https://openai.com/index/norad-tracks-santa-2026",
       "date": "2026-12-14T20:00:00+00:00",
@@ -1324,19 +1323,6 @@
       "tags": [
         "AI",
         "OpenAI"
-      ]
-    },
-    {
-      "title": "4 In 5 Sites On Vibe-Coding Platforms Miss Core Web Vitals via @sejournal, @MattGSouthern",
-      "link": "https://www.searchenginejournal.com/vibe-coding-platforms-core-web-vitals/601593/",
-      "date": "2026-12-14T19:06:27+00:00",
-      "description": "Vibe-coding platform sites passed Core Web Vitals far less often than similarly popular sites in Android field data. The post 4 In 5 Sites On Vibe-Coding Platforms Miss Core Web Vitals appeared first on Search Engine Journal .",
-      "image": "",
-      "source": "Search Engine Journal",
-      "category": "SEO",
-      "tags": [
-        "SEO",
-        "AI Search"
       ]
     },
     {
@@ -1368,10 +1354,10 @@
       ]
     },
     {
-      "title": "Make your own phone widgets with Claude",
+      "title": "Claude Resources Make your own phone widgets with Claude",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9CWGhseTJRVlNwLTBrbDRNUGVfbFZqeG5nTkNjSlE0TGJGM2RxZU9DX2NyOGpTaUVzcnNXV1VKMzJKel8wWHBDV2pRWXp3cnJBcXdoZ2tITzZPMVBXNUVN?oc=5",
       "date": "2026-12-14T18:00:44+00:00",
-      "description": "Make your own phone widgets with Claude &nbsp;&nbsp; claude.com",
+      "description": "Claude Resources Make your own phone widgets with Claude &nbsp;&nbsp; claude.com",
       "image": "",
       "source": "Anthropic / Claude",
       "category": "AI",
@@ -3369,6 +3355,20 @@
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZ0Vxdy1GZnZibDZZTXhxbnQwM2lWdk1mN0VFWUNWb0ZoanVJQmZnc1JHbDRRcURCN1ltdk1ZMXFKenNyTURWX1Qwck0yeUU3Vk9VUGFkNDJpTEkyWTdGbEJEQXRHZWJKby1jYVBsQXd6WjRSeTFQUDNOVHUyVWNUcE9PNUhUWGc?oc=5",
       "date": "2026-11-23T08:00:00+00:00",
       "description": "The enterprise guide to securing coding agents &nbsp;&nbsp; claude.com",
+      "image": "",
+      "source": "Anthropic / Claude",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Claude",
+        "Anthropic"
+      ]
+    },
+    {
+      "title": "Zero data retention with Enterprise Frontier Safeguards is now in beta",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOS0hmcDNIUVBfLTkyUHhjeWJ3WjNzdXNxTU1EejBVRll0YzBtVkUzNlZWZFlObTV5cTg0cTNXT3hvQVltUFJSZEhZUkJOUVU5SldPSDlWeGRqdGdYSHhEcUVSYnNoQTd3alh5UFFIeWNXX3N3NXAtbHpqUDlkUVl2NEh0R1g4cUc0R2FPU1kwYmU5YjN3SzJiag?oc=5",
+      "date": "2026-11-23T08:00:00+00:00",
+      "description": "Zero data retention with Enterprise Frontier Safeguards is now in beta &nbsp;&nbsp; claude.com",
       "image": "",
       "source": "Anthropic / Claude",
       "category": "AI",
