@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T05:43:58.606328+00:00",
+  "updatedAt": "2026-12-19T11:00:34.857832+00:00",
   "items": [
     {
       "title": "Expanding our safeguards on AI research",
@@ -127,6 +127,20 @@
       ]
     },
     {
+      "title": "Salesforce’s Meir Amiel on why safeguards belong in architecture",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRWVOczZVc1dlU0RQZFh0WVdwSWpyOGMxcjRBdnl1RHh6dTRxdTh0b1VDZFdTT2ZUbFZTN2MyZ0VQTUNUd0pSQ1ZsUlk0MDUtV2p5T2dSUlNndTgxVzN4a3pmekUtX0V0bTZudEl4UDZwT1k4RjdnZ3dRdC1ZZW1XV1lEVENVMmZyZERzUUk1RzJuOTZLMGNUNTBkaEZLZWoyRVE?oc=5",
+      "date": "2026-12-18T17:47:46+00:00",
+      "description": "Salesforce’s Meir Amiel on why safeguards belong in architecture &nbsp;&nbsp; claude.com",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "source": "Anthropic / Claude",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Claude",
+        "Anthropic"
+      ]
+    },
+    {
       "title": "Gemini Helium Now On Google AI Mode For Subscribers",
       "link": "https://www.seroundtable.com/google-ai-mode-gemini-helium-42798.html",
       "date": "2026-12-18T16:45:00+00:00",
@@ -197,10 +211,10 @@
       ]
     },
     {
-      "title": "Google, Bing & ChatGPT Count AI Visibility 3 Different Ways – None Show The Prompt via @sejournal, @TaylorDanRW",
+      "title": "3 AI Visibility Reports Measure 3 Different Things – None Show What Users Asked via @sejournal, @TaylorDanRW",
       "link": "https://www.searchenginejournal.com/google-bing-chatgpt-count-ai-visibility-3-different-ways-none-show-the-prompt/600603/",
       "date": "2026-12-18T15:00:08+00:00",
-      "description": "Mixing Google clicks, Bing citations, and ChatGPT mentions skews AI visibility reporting, and none of the three shows what users asked. The post Google, Bing &#038; ChatGPT Count AI Visibility 3 Different Ways – None Show The Prompt appeared first on Search Engine Journal .",
+      "description": "Mixing Google clicks, Bing citations, and ChatGPT mentions skews AI visibility reporting, and none of the three shows what users asked. The post 3 AI Visibility Reports Measure 3 Different Things – None Show What Users Asked appeared first on Search Engine Journal .",
       "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/ai-visibility.webp",
       "source": "Search Engine Journal",
       "category": "SEO",
@@ -428,20 +442,6 @@
       ]
     },
     {
-      "title": "Workload Authorization Grant: an open standard for secure agent access",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9Td0tpaUF5bm95MXU4Y193d2dTVU9tajZJVnJJWWpCeXoxT0VhNUV3T2stX3ZwZllFamZVbUJrMGVVdThCR3JNQWpiQjhrWWhLRnQ4RWtHQ0hrWks0T0E4VmVtRFJvRGdQVzl1S1hBN0tzYW9z?oc=5",
-      "date": "2026-12-18T07:59:59+00:00",
-      "description": "Workload Authorization Grant: an open standard for secure agent access &nbsp;&nbsp; claude.com",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "source": "Anthropic / Claude",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Claude",
-        "Anthropic"
-      ]
-    },
-    {
       "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
       "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
       "date": "2026-12-18T05:00:13+00:00",
@@ -456,7 +456,7 @@
     },
     {
       "title": "Google to introduce standalone Commerce Audiences advertising policy",
-      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b26198c477b45d5becc2df39013947e&url=https%3a%2f%2fsearchengineland.com%2fgoogle-to-introduce-standalone-commerce-audiences-advertising-policy-504698&c=7606418095627084990&mkt=en-us",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2663b59838492d9ec8438274f46153&url=https%3a%2f%2fsearchengineland.com%2fgoogle-to-introduce-standalone-commerce-audiences-advertising-policy-504698&c=7606418095627084990&mkt=en-us",
       "date": "2026-12-18T04:13:00+00:00",
       "description": "Google formalizes Commerce Audiences requirements and clarifies advertiser eligibility across Google Ads and Display & Video 360.",
       "image": "",
@@ -2739,6 +2739,20 @@
       ]
     },
     {
+      "title": "Workload Authorization Grant: an open standard for secure agent access",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9Td0tpaUF5bm95MXU4Y193d2dTVU9tajZJVnJJWWpCeXoxT0VhNUV3T2stX3ZwZllFamZVbUJrMGVVdThCR3JNQWpiQjhrWWhLRnQ4RWtHQ0hrWks0T0E4VmVtRFJvRGdQVzl1S1hBN0tzYW9z?oc=5",
+      "date": "2026-12-08T08:00:00+00:00",
+      "description": "Workload Authorization Grant: an open standard for secure agent access &nbsp;&nbsp; claude.com",
+      "image": "",
+      "source": "Anthropic / Claude",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Claude",
+        "Anthropic"
+      ]
+    },
+    {
       "title": "Millennium expands access to OpenAI models and expertise",
       "link": "https://openai.com/index/millennium-expands-openai-access",
       "date": "2026-12-08T05:00:00+00:00",
@@ -3372,19 +3386,6 @@
       "tags": [
         "AI",
         "OpenAI"
-      ]
-    },
-    {
-      "title": "Voxtral Transcribe 3: Under the hood.",
-      "link": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/",
-      "date": "2026-12-01T12:00:23+00:00",
-      "description": "Voxtral Transcribe 3 achieves state-of-the-art transcription and diarization with support for more than 50 languages. It provides fast, accurate and realtime transcriptions to a global audience.",
-      "image": "",
-      "source": "Mistral AI",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Models"
       ]
     }
   ],
