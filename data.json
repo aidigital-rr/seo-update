@@ -1,6 +1,34 @@
 {
-  "updatedAt": "2026-12-19T19:49:05.422017+00:00",
+  "updatedAt": "2026-12-19T22:59:37.203391+00:00",
   "items": [
+    {
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "date": "2026-12-19T20:43:28+00:00",
+      "description": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/10/westjet-plane-2234258492.jpg?w=1024",
+      "source": "TechCrunch AI",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Industry",
+        "News"
+      ]
+    },
+    {
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "date": "2026-12-19T20:05:57+00:00",
+      "description": "Anthropic said, \"We expect this approach to be unpopular.\"",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2295579000.jpg?resize=1200,800",
+      "source": "TechCrunch AI",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Industry",
+        "News"
+      ]
+    },
     {
       "title": "2 Core Updates, A Rank Check Wall & GA4’s AI Report – SEO Pulse via @sejournal, @MattGSouthern",
       "link": "https://www.searchenginejournal.com/seo-pulse-two-core-updates-rank-check-wall-ga4-ai-report/602061/",
@@ -469,7 +497,7 @@
     },
     {
       "title": "Google to introduce standalone Commerce Audiences advertising policy",
-      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b26dfa79aae463d83842b358ef4b9a7&url=https%3a%2f%2fsearchengineland.com%2fgoogle-to-introduce-standalone-commerce-audiences-advertising-policy-504698&c=7606418095627084990&mkt=en-us",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b270c450246424d9756d101340ea65f&url=https%3a%2f%2fsearchengineland.com%2fgoogle-to-introduce-standalone-commerce-audiences-advertising-policy-504698&c=7606418095627084990&mkt=en-us",
       "date": "2026-12-18T04:13:00+00:00",
       "description": "Google formalizes Commerce Audiences requirements and clarifies advertiser eligibility across Google Ads and Display & Video 360.",
       "image": "",
@@ -980,7 +1008,7 @@
       "link": "https://www.searchenginejournal.com/google-now-counts-the-clicks-from-ai-answers-i-said-it-wouldnt/601378/",
       "date": "2026-12-17T16:00:56+00:00",
       "description": "Google now counts three of five steps between an AI answer and revenue. Here is where Search Console's AI click data stops. The post Google Now Counts The Clicks From AI Answers – I Said It Wouldn’t appeared first on Search Engine Journal .",
-      "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/gsc.webp",
+      "image": "",
       "source": "Search Engine Journal",
       "category": "SEO",
       "tags": [
@@ -993,7 +1021,7 @@
       "link": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
       "date": "2026-12-17T15:21:16+00:00",
       "description": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/07/GettyImages-1609818039.jpg?resize=1200,814",
+      "image": "",
       "source": "TechCrunch AI",
       "category": "AI",
       "tags": [
@@ -1014,20 +1042,6 @@
         "Google",
         "SEO",
         "Technical"
-      ]
-    },
-    {
-      "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
-      "link": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
-      "date": "2026-12-17T14:30:22+00:00",
-      "description": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action.",
-      "image": "",
-      "source": "TechCrunch AI",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Industry",
-        "News"
       ]
     },
     {
@@ -1109,20 +1123,6 @@
       "tags": [
         "AI",
         "Research",
-        "News"
-      ]
-    },
-    {
-      "title": "How Higgsfield built a fast-growing business around AI video",
-      "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
-      "date": "2026-12-17T04:53:24+00:00",
-      "description": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
-      "image": "",
-      "source": "TechCrunch AI",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Industry",
         "News"
       ]
     },
@@ -1272,10 +1272,10 @@
       ]
     },
     {
-      "title": "Claude Resources How the Claude Code team uses Artifacts",
+      "title": "How the Claude Code team uses Artifacts",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNXIzZ0dIcFRjdFd3TVJELWppOVN1a1ZPQlRSY19NTy1ubjZFd3JRVGhZTzJsOFctOExERUFoLXRUQ3FGOW95dlNDZHJCTUFtMGxHbzVEZUU5eTBzOE1Sd1FCNy1BX016dXFQUGkxX0I1QkdJUDFWRlNWTzh4ejBnWV8yUQ?oc=5",
       "date": "2026-12-16T17:55:13+00:00",
-      "description": "Claude Resources How the Claude Code team uses Artifacts &nbsp;&nbsp; claude.com",
+      "description": "How the Claude Code team uses Artifacts &nbsp;&nbsp; claude.com",
       "image": "",
       "source": "Anthropic / Claude",
       "category": "AI",
@@ -2504,10 +2504,10 @@
       ]
     },
     {
-      "title": "Claude Tag is now generally available in Slack",
+      "title": "Claude Resources Claude Tag is now generally available in Slack",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPYUZRTnlNS2RmTWMwUGFHZ3RBVGQzdjhFNDlsV29oc0I3TS1YZGNvVXBKNWNtbnItZVV6S0RNODhpbkpELUFYWHlpZ2ZPajVJYkUwb3FYeTNENUxKdkxvOEtfdDk4c1dJXzhjTmEwQWRTTDZ4TExPRWRuZ2I3ZThwdDFRaw?oc=5",
       "date": "2026-12-08T19:14:03+00:00",
-      "description": "Claude Tag is now generally available in Slack &nbsp;&nbsp; claude.com",
+      "description": "Claude Resources Claude Tag is now generally available in Slack &nbsp;&nbsp; claude.com",
       "image": "",
       "source": "Anthropic / Claude",
       "category": "AI",
