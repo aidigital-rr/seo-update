@@ -1,6 +1,48 @@
 {
-  "updatedAt": "2026-12-20T18:49:54.782010+00:00",
+  "updatedAt": "2026-12-20T22:19:55.360009+00:00",
   "items": [
+    {
+      "title": "‘Dune’ director says ‘there’s no AI in the film’",
+      "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "date": "2026-12-20T21:48:42+00:00",
+      "description": "\"If it replaces human creativity, then there's a problem.\"",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/dune-part-3.jpg?resize=1200,800",
+      "source": "TechCrunch AI",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Industry",
+        "News"
+      ]
+    },
+    {
+      "title": "US Senate passes new chip export controls",
+      "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "date": "2026-12-20T21:05:06+00:00",
+      "description": "The House could take up the bill on Monday.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2264644532.jpg?resize=1200,800",
+      "source": "TechCrunch AI",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Industry",
+        "News"
+      ]
+    },
+    {
+      "title": "Google Confirms: Far Fewer People Click Through To See The Source",
+      "link": "https://www.seroundtable.com/google-far-fewer-people-click-through-to-see-the-source-42804.html",
+      "date": "2026-12-20T19:02:00+00:00",
+      "description": "Google published a blog post on the Google Cloud blog that outright says that \"Far fewer people click through to see the source\" with AI search features and AI search engines. Google even wrote that the \"contract is breaking\" with Google and websites.",
+      "image": "https://images.seroundtable.com/blog-highlight-xFgrLgHr.png",
+      "source": "Search Engine Roundtable",
+      "category": "SEO",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
     {
       "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
       "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
@@ -81,6 +123,20 @@
       "tags": [
         "SEO",
         "AI Search"
+      ]
+    },
+    {
+      "title": "Don't let infrastructure slow down your agent build",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQUk3TTN1V2RDVnBuM1E2aHlLYS16UU5YMV85a0Ftd3RGbjBHYmVWa1dVemdmNDRHaWNVOXNGOFdhUzE0VTZXSHJ5NTNXV09vQk9LSEhtT0dGaDQxbldiTzNjV282QlRsdHZWTEVYcUM1Vi03WEIzWHpQSUNkQ3FTVEdQLVhmVWZ3a1BOZU9zZ1FiQQ?oc=5",
+      "date": "2026-12-19T07:59:59+00:00",
+      "description": "Don't let infrastructure slow down your agent build &nbsp;&nbsp; claude.com",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "source": "Anthropic / Claude",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Claude",
+        "Anthropic"
       ]
     },
     {
@@ -524,7 +580,7 @@
     },
     {
       "title": "Google to introduce standalone Commerce Audiences advertising policy",
-      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b28233fd2614b868d0c55e9f5980718&url=https%3a%2f%2fsearchengineland.com%2fgoogle-to-introduce-standalone-commerce-audiences-advertising-policy-504698&c=7606418095627084990&mkt=en-us",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b285478f7ca4ac588fc29c446e1ed8b&url=https%3a%2f%2fsearchengineland.com%2fgoogle-to-introduce-standalone-commerce-audiences-advertising-policy-504698&c=7606418095627084990&mkt=en-us",
       "date": "2026-12-18T04:13:00+00:00",
       "description": "Google formalizes Commerce Audiences requirements and clarifies advertiser eligibility across Google Ads and Display & Video 360.",
       "image": "",
@@ -866,44 +922,16 @@
       ]
     },
     {
-      "title": "Claude will now let you trigger tasks and write emails by voice",
-      "link": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
-      "date": "2026-12-17T18:00:08+00:00",
-      "description": "Claude can also now live translate a conversation with another person.",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Claude_Voice_Work.jpeg?resize=1200,675",
-      "source": "TechCrunch AI",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Industry",
-        "News"
-      ]
-    },
-    {
       "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
       "link": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
       "date": "2026-12-17T17:52:43+00:00",
       "description": "",
-      "image": "https://cdn-uploads.huggingface.co/production/uploads/662836b742709fe826510597/NJ8ktkGyLA3eZ5bAJjnkQ.png",
+      "image": "",
       "source": "Hugging Face",
       "category": "AI",
       "tags": [
         "AI",
         "Open Source"
-      ]
-    },
-    {
-      "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
-      "link": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
-      "date": "2026-12-17T17:42:57+00:00",
-      "description": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2308080376.jpg?w=1024",
-      "source": "TechCrunch AI",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Industry",
-        "News"
       ]
     },
     {
@@ -924,7 +952,7 @@
       "link": "https://openai.com/index/global-post-election-report",
       "date": "2026-12-17T17:00:00+00:00",
       "description": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/74vlTnjmA6cU4vDZbt1CYN/4008eb2179983156071aa79a59e80706/global-post-election-report-social.png?w=1600&h=900&fit=fill",
+      "image": "",
       "source": "OpenAI",
       "category": "AI",
       "tags": [
@@ -1061,20 +1089,6 @@
       "link": "https://www.seroundtable.com/google-to-publishers-adapt-42782.html",
       "date": "2026-12-17T12:51:00+00:00",
       "description": "Vikram Dhillon, a Manager, Trust and Safety, Search Discover at Google, told publishers who are losing traffic from Google Discover that they need to adapt. Google is adapting to what users are expecting with these new experiences and, I guess, so should publishers.",
-      "image": "",
-      "source": "Search Engine Roundtable",
-      "category": "SEO",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
-      "title": "Google To Pay $1 Billion & Will Allow Schools To Opt Out Of AI Search",
-      "link": "https://www.seroundtable.com/google-ai-search-schools-42785.html",
-      "date": "2026-12-17T12:41:00+00:00",
-      "description": "Several weeks ago, Google announced it would turn off Google Search for K-12 schools unless administrators turn on AI search features, like AI Mode and AI Overviews. Fast forward, and Google agreed to a $1 billion settlement with the Federal Trade Commission and to give schools a way to turn off AI Search without turning off other Search.",
       "image": "",
       "source": "Search Engine Roundtable",
       "category": "SEO",
@@ -2004,20 +2018,6 @@
       "tags": [
         "AI",
         "Technology"
-      ]
-    },
-    {
-      "title": "Don't let infrastructure slow down your agent build",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQUk3TTN1V2RDVnBuM1E2aHlLYS16UU5YMV85a0Ftd3RGbjBHYmVWa1dVemdmNDRHaWNVOXNGOFdhUzE0VTZXSHJ5NTNXV09vQk9LSEhtT0dGaDQxbldiTzNjV282QlRsdHZWTEVYcUM1Vi03WEIzWHpQSUNkQ3FTVEdQLVhmVWZ3a1BOZU9zZ1FiQQ?oc=5",
-      "date": "2026-12-14T14:40:24+00:00",
-      "description": "Don't let infrastructure slow down your agent build &nbsp;&nbsp; claude.com",
-      "image": "",
-      "source": "Anthropic / Claude",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Claude",
-        "Anthropic"
       ]
     },
     {
