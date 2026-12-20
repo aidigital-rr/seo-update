@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-20T08:01:42.492331+00:00",
+  "updatedAt": "2026-12-20T14:28:49.738708+00:00",
   "items": [
+    {
+      "title": "Google Cloud Tells Sites To Publish Markdown & llms.txt For AI Bots via @sejournal, @MattGSouthern",
+      "link": "https://www.searchenginejournal.com/google-cloud-markdown-llms-txt-ai-crawlers/602331/",
+      "date": "2026-12-20T13:04:43+00:00",
+      "description": "Google Cloud recommends Markdown pages and llms.txt for AI crawlers, but says there's no public evidence yet Markdown changes how often AI answers cite pages. The post Google Cloud Tells Sites To Publish Markdown &#038; llms.txt For AI Bots appeared first on Search Engine Journal .",
+      "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/ai-web-crawler.jpg",
+      "source": "Search Engine Journal",
+      "category": "SEO",
+      "tags": [
+        "SEO",
+        "AI Search"
+      ]
+    },
     {
       "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
       "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
@@ -47,7 +60,7 @@
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdXF0N3dOZHpkY3RzWUJxaUVTdVlTVXZXMTQ2Smt4UlVaZ0VkeXQ3LVZZeFVVTHZRRXk4OGNKM2xKSDk1MUxEQ1hCU1ZWVkZHR1ZkcUo0ZW55QWUyU0VfbUN1OXdVT09MXzVXUi1NREc?oc=5",
       "date": "2026-12-19T01:45:19+00:00",
       "description": "Expanding our safeguards on AI research &nbsp;&nbsp; Anthropic",
-      "image": "",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "source": "Anthropic / Claude",
       "category": "AI",
       "tags": [
@@ -483,7 +496,7 @@
     },
     {
       "title": "Google to introduce standalone Commerce Audiences advertising policy",
-      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b278b5b725648df81ce1c19139ba0b8&url=https%3a%2f%2fsearchengineland.com%2fgoogle-to-introduce-standalone-commerce-audiences-advertising-policy-504698&c=7606418095627084990&mkt=en-us",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27e60dbec240acbbc7d521a1d8a6c5&url=https%3a%2f%2fsearchengineland.com%2fgoogle-to-introduce-standalone-commerce-audiences-advertising-policy-504698&c=7606418095627084990&mkt=en-us",
       "date": "2026-12-18T04:13:00+00:00",
       "description": "Google formalizes Commerce Audiences requirements and clarifies advertiser eligibility across Google Ads and Display & Video 360.",
       "image": "",
@@ -690,7 +703,7 @@
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeEFFbzRqb09EWHE3b082SFlrcjJHb3FqVHNkbFlrZHJwZ2RrMzZ6ZE02LVk4SnlqMnQ4a0JxTm40SkVRbHpRU253QndKRW5TM1lmUnVYQXMxU1Q4Zjc2bGh3cTFrRllrT21ScWVoWXp5bGRoc0pMRk51a2ZnQVEteWpVTHJJcXZpX0NRQWo5RGVHdEF5SEdIU0pJUTFxODBO?oc=5",
       "date": "2026-12-17T19:07:53+00:00",
       "description": "Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers &nbsp;&nbsp; claude.com",
-      "image": "",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "source": "Anthropic / Claude",
       "category": "AI",
       "tags": [
@@ -746,7 +759,7 @@
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5VSWRPa21TWW82eUFSaUtlSmtKMmNoajIxUmtIVEU5Z2xDRXBHb3FlaWp6cmtnVGkxTkVBaEYzNlhMUjlFbEppT0YxMHNodXlzRXdBWUxCMGNOZzVZSVhROERKS1ducnRuSEdGZ1UtOA?oc=5",
       "date": "2026-12-17T18:29:33+00:00",
       "description": "How T-Mobile uses Claude to reimagine the customer experience &nbsp;&nbsp; claude.com",
-      "image": "",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "source": "Anthropic / Claude",
       "category": "AI",
       "tags": [
@@ -802,7 +815,7 @@
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE80LUFQNTNuV2phSlk0OTdnYUlGelZrTEFBbGFWdU9GZFV0MU9wdFN2aXNoUWtYNWJYM25JaW9ZcVUzLVh5TWV6NklyQTFiX0lSUXN4cWlsN0w2LUlfc2x5eFd5bjNreElLVWc?oc=5",
       "date": "2026-12-17T18:01:24+00:00",
       "description": "Talk instead of type with Claude in more apps and languages &nbsp;&nbsp; claude.com",
-      "image": "",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "source": "Anthropic / Claude",
       "category": "AI",
       "tags": [
@@ -994,7 +1007,7 @@
       "link": "https://www.searchenginejournal.com/google-now-counts-the-clicks-from-ai-answers-i-said-it-wouldnt/601378/",
       "date": "2026-12-17T16:00:56+00:00",
       "description": "Google now counts three of five steps between an AI answer and revenue. Here is where Search Console's AI click data stops. The post Google Now Counts The Clicks From AI Answers – I Said It Wouldn’t appeared first on Search Engine Journal .",
-      "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/gsc.webp",
+      "image": "",
       "source": "Search Engine Journal",
       "category": "SEO",
       "tags": [
@@ -1419,19 +1432,6 @@
         "AI",
         "Research",
         "News"
-      ]
-    },
-    {
-      "title": "AI SEO Tip: Google AI Search Likes Fresh Evergreen Content via @sejournal, @martinibuster",
-      "link": "https://www.searchenginejournal.com/ai-seo-tip-google-ai-search-likes-fresh-evergreen-content/601771/",
-      "date": "2026-12-16T13:16:20+00:00",
-      "description": "Why evergreen articles can rank in Google's AI Overviews in less than 24 hours. The post AI SEO Tip: Google AI Search Likes Fresh Evergreen Content appeared first on Search Engine Journal .",
-      "image": "",
-      "source": "Search Engine Journal",
-      "category": "SEO",
-      "tags": [
-        "SEO",
-        "AI Search"
       ]
     },
     {
@@ -2558,20 +2558,6 @@
       ]
     },
     {
-      "title": "Bringing QuickBooks Financial Platform into Claude",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1LQXRKazBJRGdFcjM3YklvUXo1dy00UlhlZEpvclFjeEhqeTEwMEZYTTBBNnVJZVJnZXZtMjJ6ZmtNYURwNWZfMEN4OHZXdnIyQXZkN2x2NjdWOHBPeFhkZkI3YjdHV1pFdnVaWHJBSkd1M2c?oc=5",
-      "date": "2026-12-08T13:16:37+00:00",
-      "description": "Bringing QuickBooks Financial Platform into Claude &nbsp;&nbsp; claude.com",
-      "image": "",
-      "source": "Anthropic / Claude",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Claude",
-        "Anthropic"
-      ]
-    },
-    {
       "title": "Perplexity builds and secures AI search with Codex and Daybreak",
       "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
       "date": "2026-12-08T08:00:00+00:00",
@@ -2589,6 +2575,20 @@
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9Td0tpaUF5bm95MXU4Y193d2dTVU9tajZJVnJJWWpCeXoxT0VhNUV3T2stX3ZwZllFamZVbUJrMGVVdThCR3JNQWpiQjhrWWhLRnQ4RWtHQ0hrWks0T0E4VmVtRFJvRGdQVzl1S1hBN0tzYW9z?oc=5",
       "date": "2026-12-08T08:00:00+00:00",
       "description": "Workload Authorization Grant: an open standard for secure agent access &nbsp;&nbsp; claude.com",
+      "image": "",
+      "source": "Anthropic / Claude",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Claude",
+        "Anthropic"
+      ]
+    },
+    {
+      "title": "Bringing QuickBooks Financial Platform into Claude",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1LQXRKazBJRGdFcjM3YklvUXo1dy00UlhlZEpvclFjeEhqeTEwMEZYTTBBNnVJZVJnZXZtMjJ6ZmtNYURwNWZfMEN4OHZXdnIyQXZkN2x2NjdWOHBPeFhkZkI3YjdHV1pFdnVaWHJBSkd1M2c?oc=5",
+      "date": "2026-12-08T08:00:00+00:00",
+      "description": "Bringing QuickBooks Financial Platform into Claude &nbsp;&nbsp; claude.com",
       "image": "",
       "source": "Anthropic / Claude",
       "category": "AI",
@@ -2995,6 +2995,20 @@
       ]
     },
     {
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBpVDM3YUpPdzNMNnQxZEFFZUh6TDN4X254UGZuQUYwLWFiZk9SRUgwTHkxczJKeTh6ZnpKRkhNNmNvWk9xTWdsb0UxTjFNNTVjVVNMcVZnempLR1JiN1JLRzY1M3JtR3VIOUVMZE1ScngwLUpJWEpFOHZuNEY?oc=5",
+      "date": "2026-12-02T08:00:00+00:00",
+      "description": "Joint statement on transition to post-quantum cryptography &nbsp;&nbsp; Anthropic",
+      "image": "",
+      "source": "Anthropic / Claude",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Claude",
+        "Anthropic"
+      ]
+    },
+    {
       "title": "Claude Managed Agents for Amazon Bedrock is now available in public preview",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcFdXcExLVFNvVEhDcU9EYXpVc25mTUxvR21IbS1HYmF4Z0J4ZDlKUnhsQi00dHJBNzlHX2IzajUzNURxOGN2TlFqdThSdEFRT2JDRGlCM3RGbTZ2QzQwaDVHakpOalRHWUxIX0NBcWF5V1NWZ19RYi1BRVBTeXhMNS1JNjA?oc=5",
       "date": "2026-12-02T08:00:00+00:00",
@@ -3027,20 +3041,6 @@
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaUVyb0xMdXdxQTY4cm9tVGFsR3N6QjlZTTM5WTV4ZmVjNmtnYmNqQ3VWT0FGTmRFVzVwcnUzSFFXS2N0bmxSUnFUVUdnc2dsRWRXay1mS0pfWXhKRUxiTU1xc2VBRXBPTlJEbXBQSkt6Zjg4eVpmdDZCSGM4OXcyUi1WMXpQS3pO?oc=5",
       "date": "2026-12-02T08:00:00+00:00",
       "description": "Run Claude on premises via AWS AI Factories &nbsp;&nbsp; claude.com",
-      "image": "",
-      "source": "Anthropic / Claude",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Claude",
-        "Anthropic"
-      ]
-    },
-    {
-      "title": "Joint statement on transition to post-quantum cryptography",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBpVDM3YUpPdzNMNnQxZEFFZUh6TDN4X254UGZuQUYwLWFiZk9SRUgwTHkxczJKeTh6ZnpKRkhNNmNvWk9xTWdsb0UxTjFNNTVjVVNMcVZnempLR1JiN1JLRzY1M3JtR3VIOUVMZE1ScngwLUpJWEpFOHZuNEY?oc=5",
-      "date": "2026-12-02T08:00:00+00:00",
-      "description": "Joint statement on transition to post-quantum cryptography &nbsp;&nbsp; Anthropic",
       "image": "",
       "source": "Anthropic / Claude",
       "category": "AI",
