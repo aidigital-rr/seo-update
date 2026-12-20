@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T01:53:21.237332+00:00",
+  "updatedAt": "2026-12-20T08:01:42.492331+00:00",
   "items": [
     {
       "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
@@ -47,7 +47,7 @@
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdXF0N3dOZHpkY3RzWUJxaUVTdVlTVXZXMTQ2Smt4UlVaZ0VkeXQ3LVZZeFVVTHZRRXk4OGNKM2xKSDk1MUxEQ1hCU1ZWVkZHR1ZkcUo0ZW55QWUyU0VfbUN1OXdVT09MXzVXUi1NREc?oc=5",
       "date": "2026-12-19T01:45:19+00:00",
       "description": "Expanding our safeguards on AI research &nbsp;&nbsp; Anthropic",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "image": "",
       "source": "Anthropic / Claude",
       "category": "AI",
       "tags": [
@@ -165,20 +165,6 @@
       "tags": [
         "SEO",
         "AI Search"
-      ]
-    },
-    {
-      "title": "Salesforce’s Meir Amiel on why safeguards belong in architecture",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRWVOczZVc1dlU0RQZFh0WVdwSWpyOGMxcjRBdnl1RHh6dTRxdTh0b1VDZFdTT2ZUbFZTN2MyZ0VQTUNUd0pSQ1ZsUlk0MDUtV2p5T2dSUlNndTgxVzN4a3pmekUtX0V0bTZudEl4UDZwT1k4RjdnZ3dRdC1ZZW1XV1lEVENVMmZyZERzUUk1RzJuOTZLMGNUNTBkaEZLZWoyRVE?oc=5",
-      "date": "2026-12-18T17:47:46+00:00",
-      "description": "Salesforce’s Meir Amiel on why safeguards belong in architecture &nbsp;&nbsp; claude.com",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "source": "Anthropic / Claude",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Claude",
-        "Anthropic"
       ]
     },
     {
@@ -497,7 +483,7 @@
     },
     {
       "title": "Google to introduce standalone Commerce Audiences advertising policy",
-      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2734ff87ab4402a23e0bda20512358&url=https%3a%2f%2fsearchengineland.com%2fgoogle-to-introduce-standalone-commerce-audiences-advertising-policy-504698&c=7606418095627084990&mkt=en-us",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b278b5b725648df81ce1c19139ba0b8&url=https%3a%2f%2fsearchengineland.com%2fgoogle-to-introduce-standalone-commerce-audiences-advertising-policy-504698&c=7606418095627084990&mkt=en-us",
       "date": "2026-12-18T04:13:00+00:00",
       "description": "Google formalizes Commerce Audiences requirements and clarifies advertiser eligibility across Google Ads and Display & Video 360.",
       "image": "",
@@ -704,7 +690,7 @@
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeEFFbzRqb09EWHE3b082SFlrcjJHb3FqVHNkbFlrZHJwZ2RrMzZ6ZE02LVk4SnlqMnQ4a0JxTm40SkVRbHpRU253QndKRW5TM1lmUnVYQXMxU1Q4Zjc2bGh3cTFrRllrT21ScWVoWXp5bGRoc0pMRk51a2ZnQVEteWpVTHJJcXZpX0NRQWo5RGVHdEF5SEdIU0pJUTFxODBO?oc=5",
       "date": "2026-12-17T19:07:53+00:00",
       "description": "Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers &nbsp;&nbsp; claude.com",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "image": "",
       "source": "Anthropic / Claude",
       "category": "AI",
       "tags": [
@@ -760,7 +746,7 @@
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5VSWRPa21TWW82eUFSaUtlSmtKMmNoajIxUmtIVEU5Z2xDRXBHb3FlaWp6cmtnVGkxTkVBaEYzNlhMUjlFbEppT0YxMHNodXlzRXdBWUxCMGNOZzVZSVhROERKS1ducnRuSEdGZ1UtOA?oc=5",
       "date": "2026-12-17T18:29:33+00:00",
       "description": "How T-Mobile uses Claude to reimagine the customer experience &nbsp;&nbsp; claude.com",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "image": "",
       "source": "Anthropic / Claude",
       "category": "AI",
       "tags": [
@@ -816,7 +802,7 @@
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE80LUFQNTNuV2phSlk0OTdnYUlGelZrTEFBbGFWdU9GZFV0MU9wdFN2aXNoUWtYNWJYM25JaW9ZcVUzLVh5TWV6NklyQTFiX0lSUXN4cWlsN0w2LUlfc2x5eFd5bjNreElLVWc?oc=5",
       "date": "2026-12-17T18:01:24+00:00",
       "description": "Talk instead of type with Claude in more apps and languages &nbsp;&nbsp; claude.com",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "image": "",
       "source": "Anthropic / Claude",
       "category": "AI",
       "tags": [
@@ -1008,7 +994,7 @@
       "link": "https://www.searchenginejournal.com/google-now-counts-the-clicks-from-ai-answers-i-said-it-wouldnt/601378/",
       "date": "2026-12-17T16:00:56+00:00",
       "description": "Google now counts three of five steps between an AI answer and revenue. Here is where Search Console's AI click data stops. The post Google Now Counts The Clicks From AI Answers – I Said It Wouldn’t appeared first on Search Engine Journal .",
-      "image": "",
+      "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/gsc.webp",
       "source": "Search Engine Journal",
       "category": "SEO",
       "tags": [
@@ -3377,6 +3363,20 @@
       "tags": [
         "AI",
         "OpenAI"
+      ]
+    },
+    {
+      "title": "Claude projects are now in beta on Team and Enterprise plans",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRWNkSERWOXBTWVMtanZwZkdjT3lDaXZWZF8yNHR0TllvWDEzQlJQZzBkZTd5S3dFenNqXzhoMXNSZkZVT0o1SENzc0lMeFBSUHpJNHVObTlicmRfRi1wc3JQU1NXeUlLLWtHeDQweGNkWkhZM21vSlF1RUFTT2ZHUUVkRElmLWtw?oc=5",
+      "date": "2026-11-30T08:00:00+00:00",
+      "description": "Claude projects are now in beta on Team and Enterprise plans &nbsp;&nbsp; claude.com",
+      "image": "",
+      "source": "Anthropic / Claude",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Claude",
+        "Anthropic"
       ]
     }
   ],
