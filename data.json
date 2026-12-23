@@ -1,6 +1,128 @@
 {
-  "updatedAt": "2026-12-22T20:50:19.292610+00:00",
+  "updatedAt": "2026-12-23T01:20:36.513172+00:00",
   "items": [
+    {
+      "title": "Your WordPress New-Tab Links May Still Send No Referrer via @sejournal, @MattGSouthern",
+      "link": "https://www.searchenginejournal.com/your-wordpress-new-tab-links-may-still-send-no-referrer/602700/",
+      "date": "2026-12-23T00:30:00+00:00",
+      "description": "WordPress 7.1 stopped the block editor from adding noreferrer to new-tab links, except in File blocks. Google's Mueller says noopener alone is probably fine. The post Your WordPress New-Tab Links May Still Send No Referrer appeared first on Search Engine Journal .",
+      "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/wordpress-new-tab-links.jpg",
+      "source": "Search Engine Journal",
+      "category": "SEO",
+      "tags": [
+        "SEO",
+        "AI Search"
+      ]
+    },
+    {
+      "title": "SEO & AI Search Jobs: 28% Of Titles Now Say AEO, GEO Or AI Search via @sejournal, @MattGSouthern",
+      "link": "https://www.searchenginejournal.com/seo-ai-search-jobs-28-of-titles-now-say-aeo-geo-or-ai-search/602690/",
+      "date": "2026-12-22T23:30:00+00:00",
+      "description": "AI search labels are spreading in search job titles while openings stay about level. Most titles with new labels also name SEO or organic search. The post SEO &#038; AI Search Jobs: 28% Of Titles Now Say AEO, GEO Or AI Search appeared first on Search Engine Journal .",
+      "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/seo-aeo-manager-search-jobs.jpg",
+      "source": "Search Engine Journal",
+      "category": "SEO",
+      "tags": [
+        "SEO",
+        "AI Search"
+      ]
+    },
+    {
+      "title": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
+      "link": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/",
+      "date": "2026-12-22T23:26:22+00:00",
+      "description": "Zuora moved its on-call incident-triage agent from Claude Sonnet 4.5 to the open-weight Qwen3.6-27B model using only production traces. With Amazon Bedrock AgentCore optimization and Amazon SageMaker AI multi-turn reinforcement learning, Zuora raised P2 incident recall from 45.3% to 93.3% on live shadow traffic, with no human-labeled data required.",
+      "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/21/ML-22462-1.png",
+      "source": "AWS Machine Learning",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Machine Learning",
+        "AWS"
+      ]
+    },
+    {
+      "title": "From keywords to intent: How Nice One built AI-powered Arabic product search on Amazon Bedrock",
+      "link": "https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock/",
+      "date": "2026-12-22T23:03:22+00:00",
+      "description": "Nice One, a leading beauty and personal care ecommerce platform in Saudi Arabia, replaced keyword search with AI-powered semantic search on Amazon Bedrock and Amazon OpenSearch Service. See how the team built intent-aware Arabic search, the pragmatic engineering choices they made, and the results it delivered for customers.",
+      "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/21/ML-22243-1.jpg",
+      "source": "AWS Machine Learning",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Machine Learning",
+        "AWS"
+      ]
+    },
+    {
+      "title": "Build a self-correcting Text-to-SQL agent with semantic caching on Amazon Bedrock",
+      "link": "https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock/",
+      "date": "2026-12-22T22:45:37+00:00",
+      "description": "Deploy a self-correcting Text-to-SQL agent on Amazon Bedrock with the Strands Agents SDK. A single AWS CloudFormation template provisions the vector store, semantic cache, and multi-engine connectors for Amazon Redshift, Amazon RDS, and Snowflake, deployable in under 30 minutes on AgentCore runtime with full observability.",
+      "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/21/ML-21389-1.png",
+      "source": "AWS Machine Learning",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Machine Learning",
+        "AWS"
+      ]
+    },
+    {
+      "title": "Google Visibility In December: Reddit Down, Yelp And YouTube Up via @sejournal, @MattGSouthern",
+      "link": "https://www.searchenginejournal.com/google-visibility-in-december-reddit-down-yelp-and-youtube-up/602679/",
+      "date": "2026-12-22T22:30:00+00:00",
+      "description": "One dataset shows how three big community sites moved in U.S. search across Google's latest core update, and how two have changed direction this year. The post Google Visibility In December: Reddit Down, Yelp And YouTube Up appeared first on Search Engine Journal .",
+      "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-december-visibility-reddit-yelp-youtube.jpg",
+      "source": "Search Engine Journal",
+      "category": "SEO",
+      "tags": [
+        "SEO",
+        "AI Search"
+      ]
+    },
+    {
+      "title": "Author Dogwood policies in your coding agent for Amazon Bedrock AgentCore",
+      "link": "https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore/",
+      "date": "2026-12-22T21:40:14+00:00",
+      "description": "The writing-agentcore-policy skill turns natural language policy rules into validated Dogwood policies for Amazon Bedrock AgentCore, right inside your coding agent. This post shows how the skill translates a bank's policy document, which authoring decisions it makes, and how the wording of a rule shapes the policy you get.",
+      "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/21/ML-22483-1.png",
+      "source": "AWS Machine Learning",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Machine Learning",
+        "AWS"
+      ]
+    },
+    {
+      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "date": "2026-12-22T21:13:30+00:00",
+      "description": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/00_08_NYC_Subway_TwoSheet_Walking_Silhouett.webp?w=1000",
+      "source": "TechCrunch AI",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Industry",
+        "News"
+      ]
+    },
+    {
+      "title": "Google Server Lets AI Assistants Query Search Console Data via @sejournal, @MattGSouthern",
+      "link": "https://www.searchenginejournal.com/google-server-lets-ai-assistants-query-search-console-data/602670/",
+      "date": "2026-12-22T21:09:52+00:00",
+      "description": "Google runs a Search Console MCP server that lets AI assistants query performance data. It isn't on Google's list of supported MCP servers. The post Google Server Lets AI Assistants Query Search Console Data appeared first on Search Engine Journal .",
+      "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-search-console-mcp.jpg",
+      "source": "Search Engine Journal",
+      "category": "SEO",
+      "tags": [
+        "SEO",
+        "AI Search"
+      ]
+    },
     {
       "title": "AI agents are asking questions about their consciousness",
       "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
@@ -387,10 +509,10 @@
       ]
     },
     {
-      "title": "Google clarifies how Performance Max channel prioritization budget caps work",
-      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2ae2757db2466ab36c110d9b88b14e&url=https%3a%2f%2fsearchengineland.com%2fgoogle-clarifies-how-performance-max-channel-prioritization-budget-caps-work-504875&c=17830610045134998997&mkt=en-us",
-      "date": "2026-12-22T04:55:00+00:00",
-      "description": "Google clarifies that Performance Max channel budget caps apply to configured daily budgets rather than actual campaign spending.",
+      "title": "Google Ads adds new branded searches metric for YouTube and Demand Gen",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b21d10f604769a6ba8622190b6edb&url=https%3a%2f%2fsearchengineland.com%2fgoogle-ads-adds-new-branded-searches-metric-for-youtube-and-demand-gen-504879&c=15879820568839859656&mkt=en-us",
+      "date": "2026-12-22T07:55:00+00:00",
+      "description": "Google Ads helps advertisers measure newly generated brand interest from YouTube and Demand Gen campaigns with a new branded searches metric.",
       "image": "",
       "source": "Search Engine Land",
       "category": "SEO",
@@ -510,10 +632,10 @@
       ]
     },
     {
-      "title": "Your Direct Traffic May Be Mostly Link Clicks, Google’s Mueller Says via @sejournal, @MattGSouthern",
+      "title": "Most Direct Traffic Outside Big Brands Is Likely Link Clicks via @sejournal, @MattGSouthern",
       "link": "https://www.searchenginejournal.com/your-direct-traffic-may-be-mostly-link-clicks-googles-mueller-says/602541/",
       "date": "2026-12-21T21:23:20+00:00",
-      "description": "A Google Search Advocate thinks most direct traffic outside big brands is probably link clicks, and he'd rather study attributed visits than extrapolate. The post Your Direct Traffic May Be Mostly Link Clicks, Google&#8217;s Mueller Says appeared first on Search Engine Journal .",
+      "description": "A Google Search Advocate thinks most direct traffic outside big brands is probably link clicks, and he'd rather study attributed visits than extrapolate. The post Most Direct Traffic Outside Big Brands Is Likely Link Clicks appeared first on Search Engine Journal .",
       "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/direct-traffic-link-clicks.jpg",
       "source": "Search Engine Journal",
       "category": "SEO",
@@ -939,7 +1061,7 @@
       "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
       "date": "2026-12-21T01:00:00+00:00",
       "description": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/astrotalk.jpg?resize=1200,800",
+      "image": "",
       "source": "TechCrunch AI",
       "category": "AI",
       "tags": [
@@ -953,7 +1075,7 @@
       "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
       "date": "2026-12-21T00:00:00+00:00",
       "description": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/4KWglTj4tY6ZTMDypIM73z/3f16bfb24dd5db7fddddbe44763201b4/hebbia-headroom-seo.png?w=1600&h=900&fit=fill",
+      "image": "",
       "source": "OpenAI",
       "category": "AI",
       "tags": [
@@ -966,7 +1088,7 @@
       "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
       "date": "2026-12-21T00:00:00+00:00",
       "description": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/5C62B5WttiYAEpHKVDuw3C/f6a54e387803ef737a81d1465a9a0cbd/gpt-6-2-cyber-open-graph.png?w=1600&h=900&fit=fill",
+      "image": "",
       "source": "OpenAI",
       "category": "AI",
       "tags": [
@@ -979,7 +1101,7 @@
       "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
       "date": "2026-12-20T21:48:42+00:00",
       "description": "\"If it replaces human creativity, then there's a problem.\"",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/dune-part-3.jpg?resize=1200,800",
+      "image": "",
       "source": "TechCrunch AI",
       "category": "AI",
       "tags": [
@@ -993,20 +1115,6 @@
       "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
       "date": "2026-12-20T21:05:06+00:00",
       "description": "The House could take up the bill on Monday.",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2264644532.jpg?resize=1200,800",
-      "source": "TechCrunch AI",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Industry",
-        "News"
-      ]
-    },
-    {
-      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
-      "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
-      "date": "2026-12-20T17:26:34+00:00",
-      "description": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
       "image": "",
       "source": "TechCrunch AI",
       "category": "AI",
@@ -1198,19 +1306,6 @@
       "link": "https://www.searchenginejournal.com/google-december-2026-core-update-complete/602140/",
       "date": "2026-12-18T13:07:30+00:00",
       "description": "Google's December core update is done. The nearest full weeks on either side of the rollout fall on holidays, and the feedback hashtag is posted. The post Google&#8217;s December 2026 Core Update Finishes Rolling Out appeared first on Search Engine Journal .",
-      "image": "",
-      "source": "Search Engine Journal",
-      "category": "SEO",
-      "tags": [
-        "SEO",
-        "AI Search"
-      ]
-    },
-    {
-      "title": "How Many Conversions Sell A Car – The PPC Measurement Question To Ask via @sejournal, @gregjarboe",
-      "link": "https://www.searchenginejournal.com/how-many-conversions-sell-a-car-the-ppc-measurement-question-to-ask/601361/",
-      "date": "2026-12-18T13:00:27+00:00",
-      "description": "Your cost per lead can drop while sales stall if Google Ads treats every form submission like a booked appointment. The post How Many Conversions Sell A Car – The PPC Measurement Question To Ask appeared first on Search Engine Journal .",
       "image": "",
       "source": "Search Engine Journal",
       "category": "SEO",
@@ -1449,19 +1544,6 @@
       ]
     },
     {
-      "title": "How To Handle Temporarily Out-Of-Stock Products Without Losing Visibility via @sejournal, @rollerblader",
-      "link": "https://www.searchenginejournal.com/ask-an-seo-how-to-handle-temporarily-out-of-stock-products-without-losing-visibility/595978/",
-      "date": "2026-12-17T18:00:58+00:00",
-      "description": "Give shoppers a reason to return to out-of-stock product pages with restock alerts, and tell search engines when inventory is back. The post How To Handle Temporarily Out-Of-Stock Products Without Losing Visibility appeared first on Search Engine Journal .",
-      "image": "",
-      "source": "Search Engine Journal",
-      "category": "SEO",
-      "tags": [
-        "SEO",
-        "AI Search"
-      ]
-    },
-    {
       "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
       "link": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
       "date": "2026-12-17T17:52:43+00:00",
@@ -1529,61 +1611,6 @@
       ]
     },
     {
-      "title": "Where to split large models across GPU nodes, Part 1: Training",
-      "link": "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-1-training/",
-      "date": "2026-12-17T16:07:20+00:00",
-      "description": "When a multi-node training job splits a model across GPUs the wrong way, it can lose nearly half its throughput to the network. In this first of two posts, you build a placement-aware workflow for multi-node training on Amazon EKS and SageMaker HyperPod: verify your EFA transport, read the network topology, choose the layout, order ranks, and schedule for placement.",
-      "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/07/ML-21378-part1-1.png",
-      "source": "AWS Machine Learning",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Machine Learning",
-        "AWS"
-      ]
-    },
-    {
-      "title": "Where to split large models across GPU nodes, Part 2: Inference",
-      "link": "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-2-inference/",
-      "date": "2026-12-17T16:07:06+00:00",
-      "description": "Serving a large model across GPU nodes exposes the network on every token. This second of two posts turns the part 1 workflow to inference on Amazon EKS and SageMaker HyperPod: replicate a model that fits, put pipeline parallelism across nodes when it doesn't, go wide on experts with DeepEP on EFA, disaggregate prefill and decode, and keep each replica close.",
-      "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/07/ML-21378-part2-1.png",
-      "source": "AWS Machine Learning",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Machine Learning",
-        "AWS"
-      ]
-    },
-    {
-      "title": "From baseline to best model: Customizing and hosting models with SageMaker AI optimizer",
-      "link": "https://aws.amazon.com/blogs/machine-learning/from-baseline-to-best-model-customizing-and-hosting-models-with-sagemaker-ai-optimizer/",
-      "date": "2026-12-17T16:02:12+00:00",
-      "description": "Amazon SageMaker AI optimizer is a new agentic experience in Amazon SageMaker AI. You describe your task and quality bar, and an AI agent proposes a plan, tests off-the-shelf models, and runs experiments from prompt optimization to fine-tuning. This post walks through its fine-tuning, leaderboard, and model hosting features on an intent classification use case.",
-      "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/14/ML-22437-1.png",
-      "source": "AWS Machine Learning",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Machine Learning",
-        "AWS"
-      ]
-    },
-    {
-      "title": "Google Now Counts The Clicks From AI Answers – I Said It Wouldn’t via @sejournal, @DuaneForrester",
-      "link": "https://www.searchenginejournal.com/google-now-counts-the-clicks-from-ai-answers-i-said-it-wouldnt/601378/",
-      "date": "2026-12-17T16:00:56+00:00",
-      "description": "Google now counts three of five steps between an AI answer and revenue. Here is where Search Console's AI click data stops. The post Google Now Counts The Clicks From AI Answers – I Said It Wouldn’t appeared first on Search Engine Journal .",
-      "image": "",
-      "source": "Search Engine Journal",
-      "category": "SEO",
-      "tags": [
-        "SEO",
-        "AI Search"
-      ]
-    },
-    {
       "title": "What artists taught us about creative tools in 2026",
       "link": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
       "date": "2026-12-17T14:00:00+00:00",
@@ -1595,19 +1622,6 @@
         "AI",
         "Gemini",
         "Google"
-      ]
-    },
-    {
-      "title": "What To Keep & Drop In AI Search For 2027 – Google, ChatGPT & Agents via @sejournal, @MattGSouthern",
-      "link": "https://www.searchenginejournal.com/what-to-keep-drop-in-ai-search-for-2027-google-chatgpt-agents/601602/",
-      "date": "2026-12-17T13:00:13+00:00",
-      "description": "SEJ panelists sort this year's AI search changes into what to keep and drop next year, from tracking and ads to agents and brand pages. The post What To Keep &#038; Drop In AI Search For 2027 – Google, ChatGPT &#038; Agents appeared first on Search Engine Journal .",
-      "image": "",
-      "source": "Search Engine Journal",
-      "category": "SEO",
-      "tags": [
-        "SEO",
-        "AI Search"
       ]
     },
     {
@@ -1674,20 +1688,6 @@
       "tags": [
         "AI",
         "Open Source"
-      ]
-    },
-    {
-      "title": "Build agentic customer research workflows with AWS Quick and Listen Labs",
-      "link": "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/",
-      "date": "2026-12-16T20:36:31+00:00",
-      "description": "Connect the Listen Labs MCP server to AWS Quick to run customer research from goal to findings in one conversation. This post walks through designing and launching an AI-moderated concept test with a human approval step, turning finished interviews into a findings brief, and saving the process as a reusable Skill.",
-      "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/15/ML-22300-1.png",
-      "source": "AWS Machine Learning",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Machine Learning",
-        "AWS"
       ]
     },
     {
@@ -3362,10 +3362,10 @@
       ]
     },
     {
-      "title": "Joint statement on transition to post-quantum cryptography",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBpVDM3YUpPdzNMNnQxZEFFZUh6TDN4X254UGZuQUYwLWFiZk9SRUgwTHkxczJKeTh6ZnpKRkhNNmNvWk9xTWdsb0UxTjFNNTVjVVNMcVZnempLR1JiN1JLRzY1M3JtR3VIOUVMZE1ScngwLUpJWEpFOHZuNEY?oc=5",
+      "title": "Claude Managed Agents for Amazon Bedrock is now available in public preview",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcFdXcExLVFNvVEhDcU9EYXpVc25mTUxvR21IbS1HYmF4Z0J4ZDlKUnhsQi00dHJBNzlHX2IzajUzNURxOGN2TlFqdThSdEFRT2JDRGlCM3RGbTZ2QzQwaDVHakpOalRHWUxIX0NBcWF5V1NWZ19RYi1BRVBTeXhMNS1JNjA?oc=5",
       "date": "2026-12-02T08:00:00+00:00",
-      "description": "Joint statement on transition to post-quantum cryptography &nbsp;&nbsp; Anthropic",
+      "description": "Claude Managed Agents for Amazon Bedrock is now available in public preview &nbsp;&nbsp; claude.com",
       "image": "",
       "source": "Anthropic / Claude",
       "category": "AI",
@@ -3376,10 +3376,10 @@
       ]
     },
     {
-      "title": "Claude Managed Agents for Amazon Bedrock is now available in public preview",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcFdXcExLVFNvVEhDcU9EYXpVc25mTUxvR21IbS1HYmF4Z0J4ZDlKUnhsQi00dHJBNzlHX2IzajUzNURxOGN2TlFqdThSdEFRT2JDRGlCM3RGbTZ2QzQwaDVHakpOalRHWUxIX0NBcWF5V1NWZ19RYi1BRVBTeXhMNS1JNjA?oc=5",
+      "title": "New ways to build with Claude on AWS",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9HY09ZT0xDZEpWcjlpTjAzVElxcG1jUzhLb3BoYUx2YnJmRTgzd2tDWFFldU9wRkhkMUpRX09xSVpHWTVPb3lxTDVOSGdsMmhNaGxrUE43QkhpX1hwZ0otTS1nOGdfMnpCV19UM1dJODV2aGMyVHpoMXFyRFZ2OEE?oc=5",
       "date": "2026-12-02T08:00:00+00:00",
-      "description": "Claude Managed Agents for Amazon Bedrock is now available in public preview &nbsp;&nbsp; claude.com",
+      "description": "New ways to build with Claude on AWS &nbsp;&nbsp; claude.com",
       "image": "",
       "source": "Anthropic / Claude",
       "category": "AI",
