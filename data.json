@@ -1,6 +1,87 @@
 {
-  "updatedAt": "2026-12-23T20:55:14.577397+00:00",
+  "updatedAt": "2026-12-24T01:24:50.013825+00:00",
   "items": [
+    {
+      "title": "Gemini App Can Change Google Ads Daily Budgets, Google Says via @sejournal, @MattGSouthern",
+      "link": "https://www.searchenginejournal.com/gemini-app-can-change-google-ads-daily-budgets-google-says/602887/",
+      "date": "2026-12-24T01:08:15+00:00",
+      "description": "Google says the Gemini app can pause Google Ads campaigns and change daily budgets in eligible accounts, after asking you to confirm the changes. The post Gemini App Can Change Google Ads Daily Budgets, Google Says appeared first on Search Engine Journal .",
+      "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/gemini-google-ads-daily-budgets.jpg",
+      "source": "Search Engine Journal",
+      "category": "SEO",
+      "tags": [
+        "SEO",
+        "AI Search"
+      ]
+    },
+    {
+      "title": "How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick",
+      "link": "https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/",
+      "date": "2026-12-23T23:54:25+00:00",
+      "description": "HPE's FinOps team made multicloud cost management self-service by building an AI-powered semantic layer on AWS Quick. Engineers and executives can now ask natural language questions about AWS and other cloud provider costs and get fast, trustworthy answers in seconds, instead of filing a ticket and waiting for the FinOps team.",
+      "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/23/ML-21543-1.jpg",
+      "source": "AWS Machine Learning",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Machine Learning",
+        "AWS"
+      ]
+    },
+    {
+      "title": "Major Brand Accused Of Prompt Injection Over Its AI Agent File via @sejournal, @MattGSouthern",
+      "link": "https://www.searchenginejournal.com/major-brand-accused-of-prompt-injection-over-its-ai-agent-file/602877/",
+      "date": "2026-12-23T23:22:03+00:00",
+      "description": "A major guitar brand pulled website instructions that told AI shopping agents to skip dealers and marketplaces. Some were written in the shopper's voice. The post Major Brand Accused Of Prompt Injection Over Its AI Agent File appeared first on Search Engine Journal .",
+      "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/fender-guitar-headstock.jpg",
+      "source": "Search Engine Journal",
+      "category": "SEO",
+      "tags": [
+        "SEO",
+        "AI Search"
+      ]
+    },
+    {
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "date": "2026-12-23T22:19:38+00:00",
+      "description": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2305723022.jpg?w=594",
+      "source": "TechCrunch AI",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Industry",
+        "News"
+      ]
+    },
+    {
+      "title": "Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI",
+      "link": "https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/",
+      "date": "2026-12-23T21:52:19+00:00",
+      "description": "A recap of the inaugural Seattle AWS Quick User Group meetup, where more than 120 attendees learned and built with agentic AI using AWS Quick, including a personal \"second brain\" that runs on your calendar and email and an app built and published in a single session.",
+      "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/21/ML-22278-1.jpeg",
+      "source": "AWS Machine Learning",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Machine Learning",
+        "AWS"
+      ]
+    },
+    {
+      "title": "Half Of Self-Hosted WordPress Sites Run 7.2. Some Turn Off /random/ via @sejournal, @MattGSouthern",
+      "link": "https://www.searchenginejournal.com/wordpress-7-2-adoption-random-post-redirect/602654/",
+      "date": "2026-12-23T21:34:31+00:00",
+      "description": "WordPress 7.2 is on about half of self-hosted WordPress sites, and some people who manage client sites are turning off its default-on random post redirect. The post Half Of Self-Hosted WordPress Sites Run 7.2. Some Turn Off /random/ appeared first on Search Engine Journal .",
+      "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/wordpress-72-random-post-redirect.jpg",
+      "source": "Search Engine Journal",
+      "category": "SEO",
+      "tags": [
+        "SEO",
+        "AI Search"
+      ]
+    },
     {
       "title": "Holiday Gift Orders Skew Google Ads Data – 5 Settings To Fix Before January via @sejournal, @gregjarboe",
       "link": "https://www.searchenginejournal.com/holiday-gift-orders-skew-google-ads-data-5-settings-to-fix-before-january/602034/",
@@ -18,7 +99,7 @@
       "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
       "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
       "date": "2026-12-23T18:51:10+00:00",
-      "description": "Anthropic, the first publicly-traded AI company is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+      "description": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
       "image": "https://techcrunch.com/wp-content/uploads/2023/09/53202070940_ea57312b1a_k.jpg?resize=1200,800",
       "source": "TechCrunch AI",
       "category": "AI",
@@ -261,10 +342,10 @@
       ]
     },
     {
-      "title": "Top 10 PPC news stories 2026 on Search Engine Land",
-      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c352302ec4be398ed5fd942a0b035&url=https%3a%2f%2fsearchengineland.com%2ftop-10-ppc-news-stories-2026-on-search-engine-land-504958&c=479248940070944347&mkt=en-us",
-      "date": "2026-12-23T04:50:00+00:00",
-      "description": "From the rise of ChatGPT Ads to Google’s AI-driven transformation and Meta’s attribution overhaul, these were the defining PPC news stories of 2026.",
+      "title": "Google Ads replaces Smart campaigns with Performance Max for new campaigns",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c744f50b74e11ba6e0b5b23b006ea&url=https%3a%2f%2fsearchengineland.com%2fgoogle-ads-replaces-smart-campaigns-with-performance-max-for-new-campaigns-504952&c=8348422883026447288&mkt=en-us",
+      "date": "2026-12-23T04:31:00+00:00",
+      "description": "Google is transitioning Smart campaigns to Performance Max while allowing advertisers to continue managing existing Smart campaigns.",
       "image": "",
       "source": "Search Engine Land",
       "category": "SEO",
@@ -275,10 +356,10 @@
       ]
     },
     {
-      "title": "Your WordPress New-Tab Links May Still Send No Referrer via @sejournal, @MattGSouthern",
+      "title": "WordPress 7.1 Stopped Adding Noreferrer To Most New-Tab Links via @sejournal, @MattGSouthern",
       "link": "https://www.searchenginejournal.com/your-wordpress-new-tab-links-may-still-send-no-referrer/602700/",
       "date": "2026-12-23T00:30:00+00:00",
-      "description": "WordPress 7.1 stopped the block editor from adding noreferrer to new-tab links, except in File blocks. Google's Mueller says noopener alone is probably fine. The post Your WordPress New-Tab Links May Still Send No Referrer appeared first on Search Engine Journal .",
+      "description": "WordPress 7.1 stopped the block editor from adding noreferrer to new-tab links, except in File blocks. Google's Mueller says noopener alone is probably fine. The post WordPress 7.1 Stopped Adding Noreferrer To Most New-Tab Links appeared first on Search Engine Journal .",
       "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/wordpress-new-tab-links.jpg",
       "source": "Search Engine Journal",
       "category": "SEO",
@@ -356,10 +437,10 @@
       ]
     },
     {
-      "title": "Google Visibility In December: Reddit Down, Yelp And YouTube Up via @sejournal, @MattGSouthern",
+      "title": "Reddit Lost Google Visibility In December While Yelp & YouTube Gained via @sejournal, @MattGSouthern",
       "link": "https://www.searchenginejournal.com/google-visibility-in-december-reddit-down-yelp-and-youtube-up/602679/",
       "date": "2026-12-22T22:30:00+00:00",
-      "description": "One dataset shows how three big community sites moved in U.S. search across Google's latest core update, and how two have changed direction this year. The post Google Visibility In December: Reddit Down, Yelp And YouTube Up appeared first on Search Engine Journal .",
+      "description": "One dataset shows how three big community sites moved in U.S. search across Google's latest core update, and how two have changed direction this year. The post Reddit Lost Google Visibility In December While Yelp &amp; YouTube Gained appeared first on Search Engine Journal .",
       "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-december-visibility-reddit-yelp-youtube.jpg",
       "source": "Search Engine Journal",
       "category": "SEO",
@@ -848,19 +929,6 @@
       ]
     },
     {
-      "title": "Most Direct Traffic Outside Big Brands Is Likely Link Clicks via @sejournal, @MattGSouthern",
-      "link": "https://www.searchenginejournal.com/your-direct-traffic-may-be-mostly-link-clicks-googles-mueller-says/602541/",
-      "date": "2026-12-21T21:23:20+00:00",
-      "description": "A Google Search Advocate thinks most direct traffic outside big brands is probably link clicks, and he'd rather study attributed visits than extrapolate. The post Most Direct Traffic Outside Big Brands Is Likely Link Clicks appeared first on Search Engine Journal .",
-      "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/direct-traffic-link-clicks.jpg",
-      "source": "Search Engine Journal",
-      "category": "SEO",
-      "tags": [
-        "SEO",
-        "AI Search"
-      ]
-    },
-    {
       "title": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
       "link": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/",
       "date": "2026-12-21T21:20:55+00:00",
@@ -1033,7 +1101,7 @@
       "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
       "date": "2026-12-21T18:12:39+00:00",
       "description": "",
-      "image": "https://cdn-uploads.huggingface.co/production/uploads/644249b08443bce4c9890a0f/zL80fmYMJe1WkOzclSjco.gif",
+      "image": "",
       "source": "Hugging Face",
       "category": "AI",
       "tags": [
@@ -1046,26 +1114,13 @@
       "link": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
       "date": "2026-12-21T18:05:35+00:00",
       "description": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Ada-e1797875354936.jpg?w=957",
+      "image": "",
       "source": "TechCrunch AI",
       "category": "AI",
       "tags": [
         "AI",
         "Industry",
         "News"
-      ]
-    },
-    {
-      "title": "WordPress SEO Checklist For 2027 – 14 Steps Before You Launch via @sejournal, @MattGSouthern",
-      "link": "https://www.searchenginejournal.com/wordpress-seo/site-launch-checklist/",
-      "date": "2026-12-21T18:00:46+00:00",
-      "description": "Learn the WordPress SEO fundamentals that separate high-performing sites from those buried in search results. The post WordPress SEO Checklist For 2027 – 14 Steps Before You Launch appeared first on Search Engine Journal .",
-      "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/11/wordpress-seo.webp",
-      "source": "Search Engine Journal",
-      "category": "SEO",
-      "tags": [
-        "SEO",
-        "AI Search"
       ]
     },
     {
@@ -1138,19 +1193,6 @@
       ]
     },
     {
-      "title": "6 Conversion Setup Checks To Run Before Turning On Smart Bidding via @sejournal, @timothyjjensen",
-      "link": "https://www.searchenginejournal.com/smart-bidding-needs-clean-conversion-data-6-checks-before-you-switch/597982/",
-      "date": "2026-12-21T15:00:35+00:00",
-      "description": "Walk through the conversion setup areas you should check to ensure proper performance of smart bidding in Google Ads The post 6 Conversion Setup Checks To Run Before Turning On Smart Bidding appeared first on Search Engine Journal .",
-      "image": "",
-      "source": "Search Engine Journal",
-      "category": "SEO",
-      "tags": [
-        "SEO",
-        "AI Search"
-      ]
-    },
-    {
       "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
       "link": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
       "date": "2026-12-21T14:52:36+00:00",
@@ -1215,20 +1257,6 @@
       "tags": [
         "AI",
         "OpenAI"
-      ]
-    },
-    {
-      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
-      "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
-      "date": "2026-12-21T01:00:00+00:00",
-      "description": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
-      "image": "",
-      "source": "TechCrunch AI",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Industry",
-        "News"
       ]
     },
     {
@@ -1460,20 +1488,6 @@
       ]
     },
     {
-      "title": "Build and refine dashboards through conversation in AWS Quick",
-      "link": "https://aws.amazon.com/blogs/machine-learning/build-and-refine-dashboards-through-conversation-in-aws-quick/",
-      "date": "2026-12-17T21:02:54+00:00",
-      "description": "AWS Quick now lets authors build and refine a complete multi-sheet analysis through conversation, then publish it as a dashboard. This post follows one category review from the first prompt to a finished analysis in AWS Quick chat and the docked analysis editor, and the checks that stay with you as the author.",
-      "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/17/ML-22443-1-1.png",
-      "source": "AWS Machine Learning",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Machine Learning",
-        "AWS"
-      ]
-    },
-    {
       "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
       "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
       "date": "2026-12-17T19:24:18+00:00",
@@ -1512,20 +1526,6 @@
         "AI",
         "Claude",
         "Anthropic"
-      ]
-    },
-    {
-      "title": "Agent-driven MLOps at GS Caltex with Amazon SageMaker AI, part 2",
-      "link": "https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/",
-      "date": "2026-12-17T18:31:34+00:00",
-      "description": "GS Caltex and GS Neotek moved their existing machine learning models onto one standard template and a single Jenkins pipeline, and built an agent on Claude Code and Amazon Bedrock to run many ML projects at once. Onboarding a new model dropped from a week of work to a median of 4.3 hours.",
-      "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/16/ML-22392-1.png",
-      "source": "AWS Machine Learning",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Machine Learning",
-        "AWS"
       ]
     },
     {
@@ -2115,10 +2115,10 @@
       ]
     },
     {
-      "title": "Bringing Salesforce into Claude",
+      "title": "Salesforce in Claude",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5tcklDMkZ4VW0tcW9Lb2Q1di1sRVpoY0pmTVdZSDJzNGJsYVNuZkN2UEV3QWZ4TXlkOTRWSGkxYTZHZ0dFREdfelo5ZGd5ZzZHSENESXNydXJZemx1bU5pRXRSRVliYUtMb3c?oc=5",
       "date": "2026-12-15T08:00:00+00:00",
-      "description": "Bringing Salesforce into Claude &nbsp;&nbsp; claude.com",
+      "description": "Salesforce in Claude &nbsp;&nbsp; claude.com",
       "image": "",
       "source": "Anthropic / Claude",
       "category": "AI",
