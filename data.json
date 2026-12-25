@@ -1,6 +1,47 @@
 {
-  "updatedAt": "2026-12-24T20:52:10.483807+00:00",
+  "updatedAt": "2026-12-25T01:17:32.493501+00:00",
   "items": [
+    {
+      "title": "Mueller’s Worry About A New Affiliate Site: Single-Prompt Pages via @sejournal, @MattGSouthern",
+      "link": "https://www.searchenginejournal.com/asked-about-backlinks-googles-mueller-points-to-page-value-tools/603001/",
+      "date": "2026-12-25T00:52:47+00:00",
+      "description": "A Google Search Advocate worries a new affiliate site contains many single-prompt pages that add little to the web, leaving little reason to index them. The post Mueller&#8217;s Worry About A New Affiliate Site: Single-Prompt Pages appeared first on Search Engine Journal .",
+      "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/ai-prompt-page-value.jpg",
+      "source": "Search Engine Journal",
+      "category": "SEO",
+      "tags": [
+        "SEO",
+        "AI Search"
+      ]
+    },
+    {
+      "title": "Google: The Search Console MCP To Be Taken Down",
+      "link": "https://www.seroundtable.com/google-search-console-mcp-going-away-42854.html",
+      "date": "2026-12-24T22:43:00+00:00",
+      "description": "John Mueller, Search Relations team lead at Google, confirmed this afternoon that the Google Search Console MCP server will be taken down. He said this it is \"not an official MCP server yet,\" and \"it will be taken down again soon.\"",
+      "image": "https://images.seroundtable.com/bluesky-johnmu-mcp-4kPIi0i7.png",
+      "source": "Search Engine Roundtable",
+      "category": "SEO",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "date": "2026-12-24T22:32:42+00:00",
+      "description": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/heart-of-the-lake-two-kisses-at-once.webp?w=860",
+      "source": "TechCrunch AI",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Industry",
+        "News"
+      ]
+    },
     {
       "title": "Google Research Uses Tuples To Evaluate Sources In AI Answers via @sejournal, @martinibuster",
       "link": "https://www.searchenginejournal.com/google-research-uses-tuples-to-evaluate-sources-in-ai-answers/602992/",
@@ -180,6 +221,20 @@
       ]
     },
     {
+      "title": "Google Ads introduces dark mode to its web interface",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2dc41a531441babde3bfed6fd77451&url=https%3a%2f%2fsearchengineland.com%2fgoogle-ads-introduces-dark-mode-to-its-web-interface-504998&c=10853764480257353393&mkt=en-us",
+      "date": "2026-12-24T10:20:00+00:00",
+      "description": "Google Ads rolled out dark mode support for its web advertiser console, six years after introducing the feature to its mobile app. The update also gives advertisers greater control over how campaign ...",
+      "image": "",
+      "source": "Search Engine Land",
+      "category": "SEO",
+      "tags": [
+        "SEO",
+        "Google",
+        "AI Search"
+      ]
+    },
+    {
       "title": "AI is giving people an extreme case of future shock",
       "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
       "date": "2026-12-24T10:00:00+00:00",
@@ -276,10 +331,10 @@
       ]
     },
     {
-      "title": "Half Of Self-Hosted WordPress Sites Run 7.2. Some Turn Off /random/ via @sejournal, @MattGSouthern",
+      "title": "WordPress 7.2’s Random Post URL Can Be Turned Off Without Code via @sejournal, @MattGSouthern",
       "link": "https://www.searchenginejournal.com/wordpress-7-2-adoption-random-post-redirect/602654/",
       "date": "2026-12-23T21:34:31+00:00",
-      "description": "WordPress 7.2 is on about half of self-hosted WordPress sites, and some people who manage client sites are turning off its default-on random post redirect. The post Half Of Self-Hosted WordPress Sites Run 7.2. Some Turn Off /random/ appeared first on Search Engine Journal .",
+      "description": "WordPress 7.2 is on about half of self-hosted WordPress sites, and some people who manage client sites are turning off its default-on random post redirect. The post WordPress 7.2&#8217;s Random Post URL Can Be Turned Off Without Code appeared first on Search Engine Journal .",
       "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/wordpress-72-random-post-redirect.jpg",
       "source": "Search Engine Journal",
       "category": "SEO",
@@ -562,20 +617,6 @@
       ]
     },
     {
-      "title": "Google tests new AI ad formats as Search advertising faces mounting pressure",
-      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2d85e399fa418ab3e9baedafbb8bd0&url=https%3a%2f%2fsearchengineland.com%2fgoogle-tests-new-ai-ad-formats-as-search-advertising-faces-mounting-pressure-504955&c=9685213748822393263&mkt=en-us",
-      "date": "2026-12-23T04:39:00+00:00",
-      "description": "Google is exploring new AI ad formats and reporting capabilities as declining click-through rates challenge its Search advertising business.",
-      "image": "",
-      "source": "Search Engine Land",
-      "category": "SEO",
-      "tags": [
-        "SEO",
-        "Google",
-        "AI Search"
-      ]
-    },
-    {
       "title": "WordPress 7.1 Stopped Adding Noreferrer To Most New-Tab Links via @sejournal, @MattGSouthern",
       "link": "https://www.searchenginejournal.com/your-wordpress-new-tab-links-may-still-send-no-referrer/602700/",
       "date": "2026-12-23T00:30:00+00:00",
@@ -792,33 +833,6 @@
       ]
     },
     {
-      "title": "Google Search Console MCP Leaked",
-      "link": "https://www.seroundtable.com/google-search-console-mcp-42834.html",
-      "date": "2026-12-22T18:40:00+00:00",
-      "description": "Google seems to have a Google Search Console MCP, this is different but complementary to the Google Search Console API that Google officially added AI click data to recently. In summary, APIs (application programming interfaces) are built for human developers to write rigid, predictable code, while MCP (Model Context Protocol) is built for AI models to dynamically discover and use tools on their own.",
-      "image": "https://images.seroundtable.com/google-search-console-mcp-ByKKDAyQ.jpg",
-      "source": "Search Engine Roundtable",
-      "category": "SEO",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
-      "title": "1 PMax Campaign, 3 ROAS Numbers – How We Use Each One",
-      "link": "https://www.searchenginejournal.com/1-pmax-campaign-3-roas-numbers-how-we-use-each-one/600917/",
-      "date": "2026-12-22T18:00:38+00:00",
-      "description": "A geographic holdout test gave one advertiser reason to halve PMax spend and raise bidding targets after the ads appeared to fall short of break-even. The post 1 PMax Campaign, 3 ROAS Numbers – How We Use Each One appeared first on Search Engine Journal .",
-      "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/pmax.webp",
-      "source": "Search Engine Journal",
-      "category": "SEO",
-      "tags": [
-        "SEO",
-        "AI Search"
-      ]
-    },
-    {
       "title": "Introducing migrating-evaluators-to-agentcore skill: Automated migration of custom evaluators to Amazon Bedrock AgentCore",
       "link": "https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore/",
       "date": "2026-12-22T16:48:34+00:00",
@@ -1030,7 +1044,7 @@
       "link": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
       "date": "2026-12-21T20:14:47+00:00",
       "description": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
-      "image": "https://techcrunch.com/wp-content/uploads/2024/05/Sundar-AI-Overviews-IO-2024.png?resize=1200,698",
+      "image": "",
       "source": "TechCrunch AI",
       "category": "AI",
       "tags": [
@@ -1231,20 +1245,6 @@
       "tags": [
         "AI",
         "Open Source"
-      ]
-    },
-    {
-      "title": "Earendil releases Pi Roam, an open source agentic operating system",
-      "link": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
-      "date": "2026-12-21T17:00:00+00:00",
-      "description": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
-      "image": "",
-      "source": "TechCrunch AI",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Industry",
-        "News"
       ]
     },
     {
@@ -2786,10 +2786,10 @@
       ]
     },
     {
-      "title": "Keep agents working while they wait for tools",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBiMEYwaDhveWtQSDNtZnJtTXhRNVBmU3gxeThXby02NGFYR05TbFhNOUlUTWVYZ1ZZUjBKQ05YcU9TeTUyTFdHNnp6TTlNalB4WkItQm5CdC1xUXZJYWc?oc=5",
+      "title": "Find and build on artifacts your coworkers share",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Pcm1Tc29Fb1dZdjhQbE91TUR1bzBxM3pGdkpaSTlOak9oVC1TRE5IQUU3MVlCVmxMOS1xeXhDU0xELW5XcWdaRzYzR3R3Tm1JeTdPODRwM2hDekFTUWN1VzZLLWxCUQ?oc=5",
       "date": "2026-12-09T08:00:00+00:00",
-      "description": "Keep agents working while they wait for tools &nbsp;&nbsp; claude.com",
+      "description": "Find and build on artifacts your coworkers share &nbsp;&nbsp; claude.com",
       "image": "",
       "source": "Anthropic / Claude",
       "category": "AI",
@@ -2800,10 +2800,10 @@
       ]
     },
     {
-      "title": "Find and build on artifacts your coworkers share",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Pcm1Tc29Fb1dZdjhQbE91TUR1bzBxM3pGdkpaSTlOak9oVC1TRE5IQUU3MVlCVmxMOS1xeXhDU0xELW5XcWdaRzYzR3R3Tm1JeTdPODRwM2hDekFTUWN1VzZLLWxCUQ?oc=5",
+      "title": "Keep agents working while they wait for tools",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBiMEYwaDhveWtQSDNtZnJtTXhRNVBmU3gxeThXby02NGFYR05TbFhNOUlUTWVYZ1ZZUjBKQ05YcU9TeTUyTFdHNnp6TTlNalB4WkItQm5CdC1xUXZJYWc?oc=5",
       "date": "2026-12-09T08:00:00+00:00",
-      "description": "Find and build on artifacts your coworkers share &nbsp;&nbsp; claude.com",
+      "description": "Keep agents working while they wait for tools &nbsp;&nbsp; claude.com",
       "image": "",
       "source": "Anthropic / Claude",
       "category": "AI",
