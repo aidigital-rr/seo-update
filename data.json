@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T01:54:44.311786+00:00",
+  "updatedAt": "2026-12-27T08:45:56.622397+00:00",
   "items": [
     {
       "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
@@ -388,7 +388,7 @@
     },
     {
       "title": "Google Ads introduces dark mode to its web interface",
-      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b306fcd2f9342659b2bc9521948dee0&url=https%3a%2f%2fsearchengineland.com%2fgoogle-ads-introduces-dark-mode-to-its-web-interface-504998&c=10853764480257353393&mkt=en-us",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b30d03275fa42b3a99714a3422103c2&url=https%3a%2f%2fsearchengineland.com%2fgoogle-ads-introduces-dark-mode-to-its-web-interface-504998&c=10853764480257353393&mkt=en-us",
       "date": "2026-12-24T10:20:00+00:00",
       "description": "Google Ads rolled out dark mode support for its web advertiser console, six years after introducing the feature to its mobile app. The update also gives advertisers greater control over how campaign ...",
       "image": "",
@@ -2100,6 +2100,20 @@
       ]
     },
     {
+      "title": "Salesforce in Claude",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5tcklDMkZ4VW0tcW9Lb2Q1di1sRVpoY0pmTVdZSDJzNGJsYVNuZkN2UEV3QWZ4TXlkOTRWSGkxYTZHZ0dFREdfelo5ZGd5ZzZHSENESXNydXJZemx1bU5pRXRSRVliYUtMb3c?oc=5",
+      "date": "2026-12-15T08:00:00+00:00",
+      "description": "Salesforce in Claude &nbsp;&nbsp; claude.com",
+      "image": "",
+      "source": "Anthropic / Claude",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Claude",
+        "Anthropic"
+      ]
+    },
+    {
       "title": "Making Claude Science easier to use and share",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONEVza0NaaXZZWndxWVdBSlFpUEc1TTJHNEJpaVJVM00zZXVnZUNJaXNGazg4bmQyLUhKb09lVGZrNmE2MllYRm9rdGZrQlNxMUY2aDJBakJXWU5Bem5TYWZNTjVBM1RkZHJYN04yTDhnWC1ZS0drd1pMZmYyNElWQm9n?oc=5",
       "date": "2026-12-15T08:00:00+00:00",
@@ -3364,20 +3378,6 @@
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9HY09ZT0xDZEpWcjlpTjAzVElxcG1jUzhLb3BoYUx2YnJmRTgzd2tDWFFldU9wRkhkMUpRX09xSVpHWTVPb3lxTDVOSGdsMmhNaGxrUE43QkhpX1hwZ0otTS1nOGdfMnpCV19UM1dJODV2aGMyVHpoMXFyRFZ2OEE?oc=5",
       "date": "2026-12-02T08:00:00+00:00",
       "description": "New ways to build with Claude on AWS &nbsp;&nbsp; claude.com",
-      "image": "",
-      "source": "Anthropic / Claude",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Claude",
-        "Anthropic"
-      ]
-    },
-    {
-      "title": "Run Claude on premises via AWS AI Factories",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaUVyb0xMdXdxQTY4cm9tVGFsR3N6QjlZTTM5WTV4ZmVjNmtnYmNqQ3VWT0FGTmRFVzVwcnUzSFFXS2N0bmxSUnFUVUdnc2dsRWRXay1mS0pfWXhKRUxiTU1xc2VBRXBPTlJEbXBQSkt6Zjg4eVpmdDZCSGM4OXcyUi1WMXpQS3pO?oc=5",
-      "date": "2026-12-02T08:00:00+00:00",
-      "description": "Run Claude on premises via AWS AI Factories &nbsp;&nbsp; claude.com",
       "image": "",
       "source": "Anthropic / Claude",
       "category": "AI",
