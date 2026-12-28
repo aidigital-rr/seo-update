@@ -1,6 +1,198 @@
 {
-  "updatedAt": "2026-12-28T06:15:28.169494+00:00",
+  "updatedAt": "2026-12-28T16:39:21.732105+00:00",
   "items": [
+    {
+      "title": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
+      "link": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/",
+      "date": "2026-12-28T16:30:45+00:00",
+      "description": "Foundation models on Amazon Bedrock follow a published Active, Legacy, and End-of-Life lifecycle, yet many teams treat it as permanent and scramble when the Legacy notice lands. This post shows how to build model-lifecycle readiness at design time: a model-by-Region inventory, model ID as configuration, a standing evaluation harness, and a pre-qualified fallback.",
+      "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/09/ML-22267-1.png",
+      "source": "AWS Machine Learning",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Machine Learning",
+        "AWS"
+      ]
+    },
+    {
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "link": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "date": "2026-12-28T16:00:00+00:00",
+      "description": "",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/2027_hero.max-600x600.format-webp.webp",
+      "source": "Google Gemini",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Gemini",
+        "Google"
+      ]
+    },
+    {
+      "title": "Google Ads Guide: How To Set Up, Run, And Optimize Campaigns via @sejournal, @brookeosmundson",
+      "link": "https://www.searchenginejournal.com/google-ads-guide-how-to-set-up-run-and-optimize-campaigns/568028/",
+      "date": "2026-12-28T15:00:13+00:00",
+      "description": "Google Ads looks very different in 2027. Learn how the auction works, when to use each campaign type, and how to set budgets and bids. The post Google Ads Guide: How To Set Up, Run, And Optimize Campaigns appeared first on Search Engine Journal .",
+      "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-ads.webp",
+      "source": "Search Engine Journal",
+      "category": "SEO",
+      "tags": [
+        "SEO",
+        "AI Search"
+      ]
+    },
+    {
+      "title": "Daily Search Forum Recap: December 28, 2026",
+      "link": "https://www.seroundtable.com/recap-12-28-2026-42866.html",
+      "date": "2026-12-28T15:00:00+00:00",
+      "description": "Here is a recap of what happened in the search forums today...",
+      "image": "https://www.seroundtable.com/images/ser-feature-graphic-recap.png",
+      "source": "Search Engine Roundtable",
+      "category": "SEO",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "I Fact-Checked 6 Think With Google Articles – Here’s What PPC Pros Can Trust via @sejournal, @gregjarboe",
+      "link": "https://www.searchenginejournal.com/i-fact-checked-6-think-with-google-articles/602296/",
+      "date": "2026-12-28T13:00:34+00:00",
+      "description": "Think with Google offers a clear view of Google's ad priorities, but just 21 models underpin its claim of 53% higher Demand Gen ROAS. The post I Fact-Checked 6 Think With Google Articles – Here’s What PPC Pros Can Trust appeared first on Search Engine Journal .",
+      "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/fact-check-ppc.webp",
+      "source": "Search Engine Journal",
+      "category": "SEO",
+      "tags": [
+        "SEO",
+        "AI Search"
+      ]
+    },
+    {
+      "title": "Google Algorithm Updates 2026 Infographic",
+      "link": "https://www.seroundtable.com/google-2026-algorithm-updates-infographic-42801.html",
+      "date": "2026-12-28T12:51:00+00:00",
+      "description": "In 2026, Google rolled out 10 confirmed search ranking updates - four core updates, 5 spam updates, and a Discover core update. In comparison, last year we only had four confirmed updates; before that, seven in 2024, nine in 2023, and ten in 2022 and 2021.",
+      "image": "https://images.seroundtable.com/google-search-updates-2026-infographic-9Elvc4Gd.png",
+      "source": "Search Engine Roundtable",
+      "category": "SEO",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "Google: Tools Are A Great Way To Get Ahead Of The Affiliate-Content-Problem",
+      "link": "https://www.seroundtable.com/tools-affiliate-content-problem-42856.html",
+      "date": "2026-12-28T12:41:00+00:00",
+      "description": "John Mueller from Google said that building and offering tools that people find useful and want to share is a \"great way to get ahead of the affiliate-content-problem.\" He said this on Reddit, as I noted this Friday, but I wanted to pull this quote out as its own story.",
+      "image": "https://images.seroundtable.com/google-web-app-pencil-ydUeyCba.jpg",
+      "source": "Search Engine Roundtable",
+      "category": "SEO",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "Google Ads Goat Slips Unicode Into Ad Headline",
+      "link": "https://www.seroundtable.com/google-ads-unicode-42857.html",
+      "date": "2026-12-28T12:31:00+00:00",
+      "description": "Google has disallowed unicode, emojis and other special characters from being displayed and used in the headlines and titles of Google Ads. But one PPC goat was able to slide a goat unicode into his ad headline, where it says his firm is The Goats ð\"µ Of Legal PPC.",
+      "image": "https://images.seroundtable.com/google-ads-unicode-goat-title-desktop-YJIxNgjk.png",
+      "source": "Search Engine Roundtable",
+      "category": "SEO",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "A Site Loses All Image Traffic, Google Says Focus On Overall Site Quality",
+      "link": "https://www.seroundtable.com/google-image-traffic-drop-site-quality-42861.html",
+      "date": "2026-12-28T12:21:00+00:00",
+      "description": "A website documented how it, along with others, lost all its Google Image Search traffic on February 24, 2026, and that several months later, the traffic has not returned. Google's John Mueller replied to the post with many recommendations, starting with a recommendation that the site focus on overall site quality.",
+      "image": "https://images.seroundtable.com/screenshote-di-google-search-console-google-immagini-ULtC6zpq.png",
+      "source": "Search Engine Roundtable",
+      "category": "SEO",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "Google Adds Autocomplete To AI Overviews & AI Mode",
+      "link": "https://www.seroundtable.com/google-ai-overviews-and-ai-mode-autocomplete-42860.html",
+      "date": "2026-12-28T12:11:00+00:00",
+      "description": "Google seems to have rolled out autocomplete search suggestions as you type in the AI Overview and AI Mode follow-up search box, the Ask Anything box. This seemed to have started rolling out more widely on Christmas Day, December 25th, which is a weird day for Google to roll out search features.",
+      "image": "https://images.seroundtable.com/google-ai-overview-ai-mode-autocomplete-etmcegpB.png",
+      "source": "Search Engine Roundtable",
+      "category": "SEO",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "Google New Years 2027 Fireworks Are Live",
+      "link": "https://www.seroundtable.com/google-new-years-2027-fireworks-42867.html",
+      "date": "2026-12-28T11:02:00+00:00",
+      "description": "Google has launched its 2027 New Year's fireworks ahead of the New Year. We already saw the New Year's poppers feature, but it has now been replaced with fireworks when you search for [New Year's] related queries.",
+      "image": "https://images.seroundtable.com/google-new-years-fireworks-2027-tWOzU8NE.png",
+      "source": "Search Engine Roundtable",
+      "category": "SEO",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "Google’s New Topic Discovery Algorithm For Classifying Shopping Queries via @sejournal, @martinibuster",
+      "link": "https://www.searchenginejournal.com/googles-new-topic-discovery-algorithm-for-classifying-shopping-queries/603110/",
+      "date": "2026-12-28T10:17:44+00:00",
+      "description": "Google developed a new way to categorize shopping queries that offers insights into how AI search understands user intent. The post Google&#8217;s New Topic Discovery Algorithm For Classifying Shopping Queries appeared first on Search Engine Journal .",
+      "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-topic-classsificatio-459.jpg",
+      "source": "Search Engine Journal",
+      "category": "SEO",
+      "tags": [
+        "SEO",
+        "AI Search"
+      ]
+    },
+    {
+      "title": "Anthropic Confirms Claude Desktop Spying Was A Test via @sejournal, @martinibuster",
+      "link": "https://www.searchenginejournal.com/anthropic-confirms-claude-desktop-spying-was-a-test/603119/",
+      "date": "2026-12-28T09:59:49+00:00",
+      "description": "Claude Desktop reportedly reviewed 153 types of system information. Anthropic says it was looking for people sharing accounts. The post Anthropic Confirms Claude Desktop Spying Was A Test appeared first on Search Engine Journal .",
+      "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/anthropic-59.jpg",
+      "source": "Search Engine Journal",
+      "category": "SEO",
+      "tags": [
+        "SEO",
+        "AI Search"
+      ]
+    },
+    {
+      "title": "Top 10 SEO and AI search expert columns of 2026",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3290a858cd499f85b48f6bd43acdd6&url=https%3a%2f%2fsearchengineland.com%2ftop-10-seo-expert-columns-2026-504655&c=8029564059229922765&mkt=en-us",
+      "date": "2026-12-28T00:00:00+00:00",
+      "description": "Claude Code workflows, LLM traffic and conversions, YouTube optimization, and more. See which topics captured our readers’ attention.",
+      "image": "",
+      "source": "Search Engine Land",
+      "category": "SEO",
+      "tags": [
+        "SEO",
+        "Google",
+        "AI Search"
+      ]
+    },
     {
       "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
       "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
@@ -251,20 +443,6 @@
       ]
     },
     {
-      "title": "Google: The Search Console MCP To Be Taken Down",
-      "link": "https://www.seroundtable.com/google-search-console-mcp-going-away-42854.html",
-      "date": "2026-12-24T22:43:00+00:00",
-      "description": "John Mueller, Search Relations team lead at Google, confirmed this afternoon that the Google Search Console MCP server will be taken down. He said this it is \"not an official MCP server yet,\" and \"it will be taken down again soon.\"",
-      "image": "https://images.seroundtable.com/bluesky-johnmu-mcp-4kPIi0i7.png",
-      "source": "Search Engine Roundtable",
-      "category": "SEO",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
       "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
       "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
       "date": "2026-12-24T22:32:42+00:00",
@@ -332,20 +510,6 @@
       ]
     },
     {
-      "title": "Daily Search Forum Recap: December 24, 2026",
-      "link": "https://www.seroundtable.com/recap-12-24-2026-42846.html",
-      "date": "2026-12-24T15:00:00+00:00",
-      "description": "Here is a recap of what happened in the search forums today, through the eyes of the Search Engine Roundtable and other search forums on the web. OpenAI documents how ChatGPT Search ranks web results...",
-      "image": "https://www.seroundtable.com/images/ser-feature-graphic-recap.png",
-      "source": "Search Engine Roundtable",
-      "category": "SEO",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
       "title": "Popular to-do app Things now works with ChatGPT and Claude",
       "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
       "date": "2026-12-24T15:00:00+00:00",
@@ -370,76 +534,6 @@
       "tags": [
         "SEO",
         "AI Search"
-      ]
-    },
-    {
-      "title": "OpenAI On How ChatGPT Search Ranks Web Results With Personalization",
-      "link": "https://www.seroundtable.com/openai-chatgpt-search-ranks-web-results-42844.html",
-      "date": "2026-12-24T12:51:00+00:00",
-      "description": "OpenAI published a new document explaining how ChatGPT search ranks web results, how memory can affect search, and how to personalize your experience. The document, titled ChatGPT search recommendation, ranking, and personalization, was posted last night.",
-      "image": "https://images.seroundtable.com/floating-ai-chat-cards-IrU353bK.jpg",
-      "source": "Search Engine Roundtable",
-      "category": "SEO",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
-      "title": "Google Ads Web Advertiser Console Now Supports Dark Mode",
-      "link": "https://www.seroundtable.com/google-ads-dark-mode-42845.html",
-      "date": "2026-12-24T12:41:00+00:00",
-      "description": "Google Ads has rolled out dark mode support within the Google Ads web interface. It has supported dark mode in the Google Ads mobile app since 2020. But now the Google Ads web advertiser console supports it as well; it only took 6 years.",
-      "image": "https://images.seroundtable.com/google-ads-dark-mode-interface-V8SO9V38.png",
-      "source": "Search Engine Roundtable",
-      "category": "SEO",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
-      "title": "Bing Christmas Snow Globe On Home Page & Search Results",
-      "link": "https://www.seroundtable.com/bing-christmas-snow-globe-42848.html",
-      "date": "2026-12-24T12:36:00+00:00",
-      "description": "Microsoft has added more holiday spirit to Bing Search, including a snow globe on the home page and interactive features. It also adds a snow globe feature in Bing search results that you can shake and light up.",
-      "image": "https://images.seroundtable.com/bing-snow-globe-home-page-uB3Jkl3U.jpg",
-      "source": "Search Engine Roundtable",
-      "category": "SEO",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
-      "title": "Google Ads In AI Overviews With More Detailed Ad Descriptions",
-      "link": "https://www.seroundtable.com/google-ai-overviews-detailed-ad-descriptions-42843.html",
-      "date": "2026-12-24T12:31:00+00:00",
-      "description": "Google Ads is testing adding more detailed ad descriptions and summaries above the ads within the AI Overviews. Google is writing an introductory line and then listing bullet-point summaries for the ads it shows directly below'\"it seems redundant, but maybe this is part of the test for the \"Intentional Discovery\" ads we covered earlier this week?",
-      "image": "https://images.seroundtable.com/google-ad-summary-descriptions-top-of-ads-zXUk5Z7H.png",
-      "source": "Search Engine Roundtable",
-      "category": "SEO",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
-      "title": "Google Business Profile Adds Faster Phone & Email Verification",
-      "link": "https://www.seroundtable.com/google-business-profile-faster-phone-email-verification-42839.html",
-      "date": "2026-12-24T12:21:00+00:00",
-      "description": "Google added new \"Faster\" options to verify your phone number and email address within Google Business Profiles. If you see a \"Faster\" label on a specific phone number or email address when verifying your business and you select it, the verification process should be expedited.",
-      "image": "https://images.seroundtable.com/google-business-profiles-email-phone-verification-faster-ylWlYeMU.png",
-      "source": "Search Engine Roundtable",
-      "category": "SEO",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
       ]
     },
     {
@@ -714,46 +808,6 @@
       ]
     },
     {
-      "title": "Reddit Still Ranks On B2B Buying Terms – Google’s AI Overviews Cite It Too",
-      "link": "https://www.searchenginejournal.com/why-reddit-still-matters-for-organic-discovery-even-with-ai-in-the-mix/600948/",
-      "date": "2026-12-23T13:00:43+00:00",
-      "description": "B2B subreddits still rank on the search terms buyers use, and Google's AI Overviews cite them too. Here is the data and how to compete. The post Reddit Still Ranks On B2B Buying Terms – Google&#8217;s AI Overviews Cite It Too appeared first on Search Engine Journal .",
-      "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/reddit-discovery.webp",
-      "source": "Search Engine Journal",
-      "category": "SEO",
-      "tags": [
-        "SEO",
-        "AI Search"
-      ]
-    },
-    {
-      "title": "Google Ads replaces Smart campaigns with Performance Max for new campaigns",
-      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31fe670bfb453ca8e3f41426487b65&url=https%3a%2f%2fsearchengineland.com%2fgoogle-ads-replaces-smart-campaigns-with-performance-max-for-new-campaigns-504952&c=8348422883026447288&mkt=en-us",
-      "date": "2026-12-23T04:31:00+00:00",
-      "description": "Google is transitioning Smart campaigns to Performance Max while allowing advertisers to continue managing existing Smart campaigns.",
-      "image": "",
-      "source": "Search Engine Land",
-      "category": "SEO",
-      "tags": [
-        "SEO",
-        "Google",
-        "AI Search"
-      ]
-    },
-    {
-      "title": "WordPress 7.1 Stopped Adding Noreferrer To Most New-Tab Links via @sejournal, @MattGSouthern",
-      "link": "https://www.searchenginejournal.com/your-wordpress-new-tab-links-may-still-send-no-referrer/602700/",
-      "date": "2026-12-23T00:30:00+00:00",
-      "description": "WordPress 7.1 stopped the block editor from adding noreferrer to new-tab links, except in File blocks. Google's Mueller says noopener alone is probably fine. The post WordPress 7.1 Stopped Adding Noreferrer To Most New-Tab Links appeared first on Search Engine Journal .",
-      "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/wordpress-new-tab-links.jpg",
-      "source": "Search Engine Journal",
-      "category": "SEO",
-      "tags": [
-        "SEO",
-        "AI Search"
-      ]
-    },
-    {
       "title": "Animating worlds",
       "link": "https://openai.com/index/animating-worlds",
       "date": "2026-12-23T00:00:00+00:00",
@@ -777,19 +831,6 @@
       "tags": [
         "AI",
         "OpenAI"
-      ]
-    },
-    {
-      "title": "28% Of Search Job Titles Now Say AEO, GEO Or AI Search via @sejournal, @MattGSouthern",
-      "link": "https://www.searchenginejournal.com/seo-ai-search-jobs-28-of-titles-now-say-aeo-geo-or-ai-search/602690/",
-      "date": "2026-12-22T23:30:00+00:00",
-      "description": "AI search labels are spreading in search job titles while openings stay about level. Most titles with new labels also name SEO or organic search. The post 28% Of Search Job Titles Now Say AEO, GEO Or AI Search appeared first on Search Engine Journal .",
-      "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/seo-aeo-manager-search-jobs.jpg",
-      "source": "Search Engine Journal",
-      "category": "SEO",
-      "tags": [
-        "SEO",
-        "AI Search"
       ]
     },
     {
@@ -832,19 +873,6 @@
         "AI",
         "Machine Learning",
         "AWS"
-      ]
-    },
-    {
-      "title": "Reddit Lost Google Visibility In December While Yelp & YouTube Gained via @sejournal, @MattGSouthern",
-      "link": "https://www.searchenginejournal.com/google-visibility-in-december-reddit-down-yelp-and-youtube-up/602679/",
-      "date": "2026-12-22T22:30:00+00:00",
-      "description": "One dataset shows how three big community sites moved in U.S. search across Google's latest core update, and how two have changed direction this year. The post Reddit Lost Google Visibility In December While Yelp &amp; YouTube Gained appeared first on Search Engine Journal .",
-      "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-december-visibility-reddit-yelp-youtube.jpg",
-      "source": "Search Engine Journal",
-      "category": "SEO",
-      "tags": [
-        "SEO",
-        "AI Search"
       ]
     },
     {
@@ -1346,20 +1374,6 @@
       "date": "2026-12-18T19:10:24+00:00",
       "description": "GLM 5.4, the latest flagship model from Z.ai, is now available on Amazon Bedrock. In this post, we show you how to try it on the Amazon Bedrock console, call it through APIs from Python, and connect it to OpenCode for AI-assisted coding.",
       "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/16/ML-22504-1.png",
-      "source": "AWS Machine Learning",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Machine Learning",
-        "AWS"
-      ]
-    },
-    {
-      "title": "Set numeric targets in Amazon SageMaker AI inference recommendations",
-      "link": "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/",
-      "date": "2026-12-18T18:44:55+00:00",
-      "description": "Amazon SageMaker AI inference recommendations now support numeric performance targets. Instead of optimizing toward a direction such as lowest cost or lowest latency, you set the exact latency, throughput, or cost number your application needs, and get ranked, deployment-ready recommendations marked MET or NOT_MET against it.",
-      "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/17/ML-22415-1-1.png",
       "source": "AWS Machine Learning",
       "category": "AI",
       "tags": [
@@ -2114,10 +2128,10 @@
       ]
     },
     {
-      "title": "Disrupting a deceptive recruitment operation",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1BRDZHb0E4X2VLY1lYM0RIRlZpYmtJV1VFeVJNcnRZdHlZV3AyWWRjWTFSeWFnWDFHSFlnbENNbzFnZ2ZYTjNIUzF0am40U0hIMmJmby1JN19yb1p1b1J3aFNzYmNVLTc4T2UtLVprV0xLZ1lzQnBweVRn?oc=5",
+      "title": "Making Claude Science easier to use and share",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONEVza0NaaXZZWndxWVdBSlFpUEc1TTJHNEJpaVJVM00zZXVnZUNJaXNGazg4bmQyLUhKb09lVGZrNmE2MllYRm9rdGZrQlNxMUY2aDJBakJXWU5Bem5TYWZNTjVBM1RkZHJYN04yTDhnWC1ZS0drd1pMZmYyNElWQm9n?oc=5",
       "date": "2026-12-15T08:00:00+00:00",
-      "description": "Disrupting a deceptive recruitment operation &nbsp;&nbsp; Anthropic",
+      "description": "Making Claude Science easier to use and share &nbsp;&nbsp; claude.com",
       "image": "",
       "source": "Anthropic / Claude",
       "category": "AI",
@@ -2128,10 +2142,10 @@
       ]
     },
     {
-      "title": "Making Claude Science easier to use and share",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONEVza0NaaXZZWndxWVdBSlFpUEc1TTJHNEJpaVJVM00zZXVnZUNJaXNGazg4bmQyLUhKb09lVGZrNmE2MllYRm9rdGZrQlNxMUY2aDJBakJXWU5Bem5TYWZNTjVBM1RkZHJYN04yTDhnWC1ZS0drd1pMZmYyNElWQm9n?oc=5",
+      "title": "Disrupting a deceptive recruitment operation",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1BRDZHb0E4X2VLY1lYM0RIRlZpYmtJV1VFeVJNcnRZdHlZV3AyWWRjWTFSeWFnWDFHSFlnbENNbzFnZ2ZYTjNIUzF0am40U0hIMmJmby1JN19yb1p1b1J3aFNzYmNVLTc4T2UtLVprV0xLZ1lzQnBweVRn?oc=5",
       "date": "2026-12-15T08:00:00+00:00",
-      "description": "Making Claude Science easier to use and share &nbsp;&nbsp; claude.com",
+      "description": "Disrupting a deceptive recruitment operation &nbsp;&nbsp; Anthropic",
       "image": "",
       "source": "Anthropic / Claude",
       "category": "AI",
@@ -2288,10 +2302,10 @@
       ]
     },
     {
-      "title": "Don't let infrastructure slow down your agent build",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQUk3TTN1V2RDVnBuM1E2aHlLYS16UU5YMV85a0Ftd3RGbjBHYmVWa1dVemdmNDRHaWNVOXNGOFdhUzE0VTZXSHJ5NTNXV09vQk9LSEhtT0dGaDQxbldiTzNjV282QlRsdHZWTEVYcUM1Vi03WEIzWHpQSUNkQ3FTVEdQLVhmVWZ3a1BOZU9zZ1FiQQ?oc=5",
+      "title": "Introducing the reseller program for the Claude Partner Network",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB0OGlZT0hfQkk4ZEtRV3JMcFRsWHlLWHRBZEVPR2hTMDJscEZkOGwzd2puZW5PWVVqTzlkd3BnY0c5UjFTOXVsd0xZNDRKOHQxWVU2M0xmS0hIWUM2YzJseHkyanFmVFdqTlRXSWtDVkM5TF9s?oc=5",
       "date": "2026-12-14T08:00:00+00:00",
-      "description": "Don't let infrastructure slow down your agent build &nbsp;&nbsp; claude.com",
+      "description": "Introducing the reseller program for the Claude Partner Network &nbsp;&nbsp; claude.com",
       "image": "",
       "source": "Anthropic / Claude",
       "category": "AI",
@@ -2302,10 +2316,10 @@
       ]
     },
     {
-      "title": "Introducing the reseller program for the Claude Partner Network",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB0OGlZT0hfQkk4ZEtRV3JMcFRsWHlLWHRBZEVPR2hTMDJscEZkOGwzd2puZW5PWVVqTzlkd3BnY0c5UjFTOXVsd0xZNDRKOHQxWVU2M0xmS0hIWUM2YzJseHkyanFmVFdqTlRXSWtDVkM5TF9s?oc=5",
+      "title": "Don't let infrastructure slow down your agent build",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQUk3TTN1V2RDVnBuM1E2aHlLYS16UU5YMV85a0Ftd3RGbjBHYmVWa1dVemdmNDRHaWNVOXNGOFdhUzE0VTZXSHJ5NTNXV09vQk9LSEhtT0dGaDQxbldiTzNjV282QlRsdHZWTEVYcUM1Vi03WEIzWHpQSUNkQ3FTVEdQLVhmVWZ3a1BOZU9zZ1FiQQ?oc=5",
       "date": "2026-12-14T08:00:00+00:00",
-      "description": "Introducing the reseller program for the Claude Partner Network &nbsp;&nbsp; claude.com",
+      "description": "Don't let infrastructure slow down your agent build &nbsp;&nbsp; claude.com",
       "image": "",
       "source": "Anthropic / Claude",
       "category": "AI",
@@ -2922,6 +2936,20 @@
       ]
     },
     {
+      "title": "Workload Authorization Grant: an open standard for secure agent access",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9Td0tpaUF5bm95MXU4Y193d2dTVU9tajZJVnJJWWpCeXoxT0VhNUV3T2stX3ZwZllFamZVbUJrMGVVdThCR3JNQWpiQjhrWWhLRnQ4RWtHQ0hrWks0T0E4VmVtRFJvRGdQVzl1S1hBN0tzYW9z?oc=5",
+      "date": "2026-12-08T08:00:00+00:00",
+      "description": "Workload Authorization Grant: an open standard for secure agent access &nbsp;&nbsp; claude.com",
+      "image": "",
+      "source": "Anthropic / Claude",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Claude",
+        "Anthropic"
+      ]
+    },
+    {
       "title": "Bringing QuickBooks Financial Platform into Claude",
       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1LQXRKazBJRGdFcjM3YklvUXo1dy00UlhlZEpvclFjeEhqeTEwMEZYTTBBNnVJZVJnZXZtMjJ6ZmtNYURwNWZfMEN4OHZXdnIyQXZkN2x2NjdWOHBPeFhkZkI3YjdHV1pFdnVaWHJBSkd1M2c?oc=5",
       "date": "2026-12-08T08:00:00+00:00",
@@ -2940,20 +2968,6 @@
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPYUZRTnlNS2RmTWMwUGFHZ3RBVGQzdjhFNDlsV29oc0I3TS1YZGNvVXBKNWNtbnItZVV6S0RNODhpbkpELUFYWHlpZ2ZPajVJYkUwb3FYeTNENUxKdkxvOEtfdDk4c1dJXzhjTmEwQWRTTDZ4TExPRWRuZ2I3ZThwdDFRaw?oc=5",
       "date": "2026-12-08T08:00:00+00:00",
       "description": "Claude Tag is now generally available in Slack &nbsp;&nbsp; claude.com",
-      "image": "",
-      "source": "Anthropic / Claude",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Claude",
-        "Anthropic"
-      ]
-    },
-    {
-      "title": "Workload Authorization Grant: an open standard for secure agent access",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9Td0tpaUF5bm95MXU4Y193d2dTVU9tajZJVnJJWWpCeXoxT0VhNUV3T2stX3ZwZllFamZVbUJrMGVVdThCR3JNQWpiQjhrWWhLRnQ4RWtHQ0hrWks0T0E4VmVtRFJvRGdQVzl1S1hBN0tzYW9z?oc=5",
-      "date": "2026-12-08T08:00:00+00:00",
-      "description": "Workload Authorization Grant: an open standard for secure agent access &nbsp;&nbsp; claude.com",
       "image": "",
       "source": "Anthropic / Claude",
       "category": "AI",
@@ -3146,20 +3160,6 @@
       "tags": [
         "AI",
         "Technology"
-      ]
-    },
-    {
-      "title": "Introducing mid-conversation instructions in the Gemini API",
-      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-      "date": "2026-12-03T18:00:00+00:00",
-      "description": "",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.max-600x600.format-webp.webp",
-      "source": "Google Gemini",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Gemini",
-        "Google"
       ]
     },
     {
