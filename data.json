@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T23:47:57.355577+00:00",
+  "updatedAt": "2026-12-28T06:15:28.169494+00:00",
   "items": [
     {
       "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
@@ -728,7 +728,7 @@
     },
     {
       "title": "Google Ads replaces Smart campaigns with Performance Max for new campaigns",
-      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31a39ebdfb47ce97c35f5c75940de6&url=https%3a%2f%2fsearchengineland.com%2fgoogle-ads-replaces-smart-campaigns-with-performance-max-for-new-campaigns-504952&c=8348422883026447288&mkt=en-us",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31fe670bfb453ca8e3f41426487b65&url=https%3a%2f%2fsearchengineland.com%2fgoogle-ads-replaces-smart-campaigns-with-performance-max-for-new-campaigns-504952&c=8348422883026447288&mkt=en-us",
       "date": "2026-12-23T04:31:00+00:00",
       "description": "Google is transitioning Smart campaigns to Performance Max while allowing advertisers to continue managing existing Smart campaigns.",
       "image": "",
@@ -1369,20 +1369,6 @@
       ]
     },
     {
-      "title": "Seven security projects for defenders to start now",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQazJwM2ZNVlVJR1RMSkU4cjZuZGUxbFFVZzMwT29NQmd2WGNUZUVtaWN4cUdZRWN0U3BCYzR5NkZBMTZmOWFSNHVhUkdMV1doVEM0R1g2T0Z3Yy1YcXpaOWgzU1IwOW13MG9vQ09RVEptMEsxb0w0OXZXN0RLbjZZQVI5RVhCVExx?oc=5",
-      "date": "2026-12-18T18:15:59+00:00",
-      "description": "Seven security projects for defenders to start now &nbsp;&nbsp; claude.com",
-      "image": "",
-      "source": "Anthropic / Claude",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Claude",
-        "Anthropic"
-      ]
-    },
-    {
       "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
       "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
       "date": "2026-12-18T16:00:00+00:00",
@@ -1454,6 +1440,20 @@
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdXF0N3dOZHpkY3RzWUJxaUVTdVlTVXZXMTQ2Smt4UlVaZ0VkeXQ3LVZZeFVVTHZRRXk4OGNKM2xKSDk1MUxEQ1hCU1ZWVkZHR1ZkcUo0ZW55QWUyU0VfbUN1OXdVT09MXzVXUi1NREc?oc=5",
       "date": "2026-12-18T08:00:00+00:00",
       "description": "Expanding our safeguards on AI research &nbsp;&nbsp; Anthropic",
+      "image": "",
+      "source": "Anthropic / Claude",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Claude",
+        "Anthropic"
+      ]
+    },
+    {
+      "title": "Seven security projects for defenders to start now",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQazJwM2ZNVlVJR1RMSkU4cjZuZGUxbFFVZzMwT29NQmd2WGNUZUVtaWN4cUdZRWN0U3BCYzR5NkZBMTZmOWFSNHVhUkdMV1doVEM0R1g2T0Z3Yy1YcXpaOWgzU1IwOW13MG9vQ09RVEptMEsxb0w0OXZXN0RLbjZZQVI5RVhCVExx?oc=5",
+      "date": "2026-12-18T08:00:00+00:00",
+      "description": "Seven security projects for defenders to start now &nbsp;&nbsp; claude.com",
       "image": "",
       "source": "Anthropic / Claude",
       "category": "AI",
