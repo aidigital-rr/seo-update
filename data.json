@@ -1,6 +1,88 @@
 {
-  "updatedAt": "2026-12-29T16:47:51.123036+00:00",
+  "updatedAt": "2026-12-29T22:27:03.784564+00:00",
   "items": [
+    {
+      "title": "Google Confirms Gemini Code Theft And Anti-Distillation Sampling via @sejournal, @martinibuster",
+      "link": "https://www.searchenginejournal.com/google-confirms-gemini-code-theft-and-anti-distillation-sampling/603156/",
+      "date": "2026-12-29T21:25:48+00:00",
+      "description": "Google confirms the theft of AI model code and describes measures it takes to prevent the unauthorized replication of its AI capabilities. The post Google Confirms Gemini Code Theft And Anti-Distillation Sampling appeared first on Search Engine Journal .",
+      "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-code-theft-702.jpg",
+      "source": "Search Engine Journal",
+      "category": "SEO",
+      "tags": [
+        "SEO",
+        "AI Search"
+      ]
+    },
+    {
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "date": "2026-12-29T20:15:00+00:00",
+      "description": "XPeng founder and CEO Xiaopeng He told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/XPeng-images.jpeg?resize=1200,800",
+      "source": "TechCrunch AI",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Industry",
+        "News"
+      ]
+    },
+    {
+      "title": "Google: A Lot Of Weird / Questionable Stuff Is Hosted On Github Domain",
+      "link": "https://www.seroundtable.com/google-weird-questionable-github-42871.html",
+      "date": "2026-12-29T18:03:00+00:00",
+      "description": "Google's John Mueller wrote on a Reddit thread that it probably isn't best to host your content on a Github domain because, as he wrote, \"there's a lot of weird / questionable stuff hosted on a Github domain.\" John explained that this \"means that Google will end up being a bit more cautious about what it finds there (and your sitemap file might not be used or even read).\"",
+      "image": "https://images.seroundtable.com/reddit-google-fire-Enj6ZuSE.jpg",
+      "source": "Search Engine Roundtable",
+      "category": "SEO",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "The Top 10 Social Media Sites & Platforms via @sejournal, @theshelleywalsh",
+      "link": "https://www.searchenginejournal.com/social-media/the-top-10-social-media-sites-platforms/",
+      "date": "2026-12-29T18:00:03+00:00",
+      "description": "Compare the biggest social media networks by user reach, monetization power, and opportunities for brand growth. The post The Top 10 Social Media Sites &#038; Platforms appeared first on Search Engine Journal .",
+      "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/top-social-media-sites-platforms-glass-icons-sej.png",
+      "source": "Search Engine Journal",
+      "category": "SEO",
+      "tags": [
+        "SEO",
+        "AI Search"
+      ]
+    },
+    {
+      "title": "Reuse Layer: What compounds when AI engineers leave the room",
+      "link": "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/",
+      "date": "2026-12-29T16:52:04+00:00",
+      "description": "When forward-deployed AI engineers rotate off, the prompts, pipelines, and reviews they tuned leave with them. This post lays out the architecture of a Reuse Layer, a governed catalog that ingests, enriches, and surfaces validated building blocks by intent, so both engineers and AI agents can find, trust, and reuse what already exists.",
+      "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/16/ML-22059-1-1.png",
+      "source": "AWS Machine Learning",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Machine Learning",
+        "AWS"
+      ]
+    },
+    {
+      "title": "No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore",
+      "link": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/",
+      "date": "2026-12-29T16:50:05+00:00",
+      "description": "Coding agents increasingly run unattended, with no human present to complete a browser sign-in. This post shows how to give each agent its own short-lived, revocable machine identity and governed access to models through Amazon Bedrock AgentCore gateway inference targets, using the OAuth 2.0 client credentials grant.",
+      "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/24/ML-21862-figure1.png",
+      "source": "AWS Machine Learning",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Machine Learning",
+        "AWS"
+      ]
+    },
     {
       "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
       "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
@@ -41,6 +123,34 @@
         "Google",
         "SEO",
         "Technical"
+      ]
+    },
+    {
+      "title": "60 of our biggest announcements in 2026",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "date": "2026-12-29T15:00:00+00:00",
+      "description": "",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/00-hero-2026-static-no-months.max-600x600.format-webp.webp",
+      "source": "Google Gemini",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Gemini",
+        "Google"
+      ]
+    },
+    {
+      "title": "The latest AI news we announced in December 2026",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "date": "2026-12-29T15:00:00+00:00",
+      "description": "",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/dec-2026-ai-recap-hero-alt-mode.max-600x600.format-webp.webp",
+      "source": "Google Gemini",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Gemini",
+        "Google"
       ]
     },
     {
@@ -127,10 +237,10 @@
       ]
     },
     {
-      "title": "WordPress Ecosystem In 2027 Will Be Shaped By These 5 Trends via @sejournal, @martinibuster",
+      "title": "WordPress Ecosystem In 2027 Will Be Shaped By These AI Trends via @sejournal, @martinibuster",
       "link": "https://www.searchenginejournal.com/wordpress-ecosystem-in-2027-will-be-shaped-by-these-5-trends/603146/",
       "date": "2026-12-29T11:30:16+00:00",
-      "description": "The WordPress ecosystem is facing five trends in 2027, including declining market share, shrinking plugin sales, and AI-generated websites. The post WordPress Ecosystem In 2027 Will Be Shaped By These 5 Trends appeared first on Search Engine Journal .",
+      "description": "The WordPress ecosystem is facing five trends in 2027, including declining market share, shrinking plugin sales, and AI-generated websites. The post WordPress Ecosystem In 2027 Will Be Shaped By These AI Trends appeared first on Search Engine Journal .",
       "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/wordpress-320.jpg",
       "source": "Search Engine Journal",
       "category": "SEO",
@@ -151,6 +261,20 @@
         "Google",
         "SEO",
         "Technical"
+      ]
+    },
+    {
+      "title": "Top 10 PPC expert columns of 2026",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3433a3f07d48b7bd3bf494305ad881&url=https%3a%2f%2fsearchengineland.com%2ftop-ppc-expert-columns-2026-504654&c=15906003129997797030&mkt=en-us",
+      "date": "2026-12-29T00:00:00+00:00",
+      "description": "ChatGPT ads, Google AI Max, Claude Skills, and more. Discover which paid media strategies and insights attracted the most readers.",
+      "image": "",
+      "source": "Search Engine Land",
+      "category": "SEO",
+      "tags": [
+        "SEO",
+        "Google",
+        "AI Search"
       ]
     },
     {
@@ -454,20 +578,6 @@
         "AI",
         "Industry",
         "News"
-      ]
-    },
-    {
-      "title": "Reports Of Spike In Google Business Profile Suspensions Over Christmas",
-      "link": "https://www.seroundtable.com/reports-google-business-profile-suspensions-42863.html",
-      "date": "2026-12-27T18:24:00+00:00",
-      "description": "I am hearing reports of a large spike in the number of businesses receiving suspension notices for their Google Business Profiles. This seems to have started around December 23rd and continued through the Christmas holiday.",
-      "image": "https://images.seroundtable.com/google-suspensions-chart-L4Pf9PVE.png",
-      "source": "Search Engine Roundtable",
-      "category": "SEO",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
       ]
     },
     {
@@ -810,19 +920,6 @@
       ]
     },
     {
-      "title": "Marketing Problem Or Product Problem – 5 Signals That Show Who Owns The Fix",
-      "link": "https://www.searchenginejournal.com/marketing-problem-or-product-problem-we-paused-ads-in-12-states-to-find-out/599679/",
-      "date": "2026-12-23T18:00:42+00:00",
-      "description": "Before buying more traffic, check five signals to see whether stalled growth comes from marketing, the product, or a gap between what customers expect. The post Marketing Problem Or Product Problem – 5 Signals That Show Who Owns The Fix appeared first on Search Engine Journal .",
-      "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/marketing-problem.webp",
-      "source": "Search Engine Journal",
-      "category": "SEO",
-      "tags": [
-        "SEO",
-        "AI Search"
-      ]
-    },
-    {
       "title": "See the data behind our investigation of deaths at the border",
       "link": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
       "date": "2026-12-23T17:00:00+00:00",
@@ -862,19 +959,6 @@
         "AI",
         "Industry",
         "News"
-      ]
-    },
-    {
-      "title": "Your Google Ads Headline Could Be A Callout You Didn’t Pick via @sejournal, @MattGSouthern",
-      "link": "https://www.searchenginejournal.com/dynamic-callouts-can-now-run-as-google-ads-headlines/602821/",
-      "date": "2026-12-23T16:30:00+00:00",
-      "description": "Google Ads can use dynamic callouts as Search ad headlines. Here's how to keep them out, and what each option costs you. The post Your Google Ads Headline Could Be A Callout You Didn&#8217;t Pick appeared first on Search Engine Journal .",
-      "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-ads-dynamic-callouts-headlines.jpg",
-      "source": "Search Engine Journal",
-      "category": "SEO",
-      "tags": [
-        "SEO",
-        "AI Search"
       ]
     },
     {
@@ -988,20 +1072,6 @@
       ]
     },
     {
-      "title": "AI agents are asking questions about their consciousness",
-      "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-      "date": "2026-12-22T20:43:51+00:00",
-      "description": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-1404749040.jpg?resize=1200,675",
-      "source": "TechCrunch AI",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Industry",
-        "News"
-      ]
-    },
-    {
       "title": "How SAP post-trained Amazon Nova for ABAP and proprietary enterprise code with Amazon Nova Forge",
       "link": "https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge/",
       "date": "2026-12-22T19:42:53+00:00",
@@ -1061,7 +1131,7 @@
       "link": "https://mistral.ai/news/mistral-discovery/",
       "date": "2026-12-22T12:00:42+00:00",
       "description": "Mistral Discovery is our new research team for science. Open models, datasets and tools built with scientists in physics, chemistry and mathematics.",
-      "image": "https://mistral.ai/cms-media/api/media/file/Social%20post.png",
+      "image": "",
       "source": "Mistral AI",
       "category": "AI",
       "tags": [
@@ -1171,34 +1241,6 @@
       "date": "2026-12-21T19:01:49+00:00",
       "description": "EFAv5 is the fifth generation of the AWS Elastic Fabric Adapter, built on the AWS Nitro System and available on Amazon EC2 P7n UltraServers along with Trn3SR, Trn4, and C9gn instances. It delivers up to a 10x message rate improvement, 4x more throughput, and a step change in latency over EFAv4. We look back at the principles that got us here.",
       "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/17/ML-20859-1.gif",
-      "source": "AWS Machine Learning",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Machine Learning",
-        "AWS"
-      ]
-    },
-    {
-      "title": "Encoding AI-discovered document linkage rules with Amazon Bedrock and Amazon Redshift",
-      "link": "https://aws.amazon.com/blogs/machine-learning/encoding-ai-discovered-document-linkage-rules-with-amazon-bedrock-and-amazon-redshift/",
-      "date": "2026-12-21T19:00:09+00:00",
-      "description": "To defend every financial transaction during an audit, businesses must link documents that share no common identifier. This post shows a pattern that uses generative AI once to discover linkage rules from sample document bundles, then runs them as deterministic SQL in Amazon Redshift, keeping each linkage decision traceable and cheap to repeat at scale.",
-      "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/15/ML-21570-1.png",
-      "source": "AWS Machine Learning",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Machine Learning",
-        "AWS"
-      ]
-    },
-    {
-      "title": "Cyber security LLM training and long-context inference at TrendAI",
-      "link": "https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai/",
-      "date": "2026-12-21T18:57:41+00:00",
-      "description": "Learn how TrendAI and the AWS Forward Deployed Engineering improved reasoning quality and long-context inference efficiency for a production cyber security LLM, cutting P95 latency in us-east-1 from 214 seconds to 25 seconds while improving detection across every evaluated task.",
-      "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/17/ML-22019-1-1.png",
       "source": "AWS Machine Learning",
       "category": "AI",
       "tags": [
@@ -1800,10 +1842,10 @@
       ]
     },
     {
-      "title": "Let users sign up and connect to your plugin with their Claude account",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBfOU8tMmcxMUZVLUIyVEptQ2F3MVpPZ2xEanF0ck5vekVudW5sUkhqTmRodUp3N0NmZ3JpM2wtN1dDeTFmcng3YVV3X0FNSXdrd0U5c2hQa2Y4ZU9UaTEyM2k3eEYwVnhncUNrMDc3eklJR1pBcVc1djNKUW1mQQ?oc=5",
+      "title": "How the Claude Code team uses Artifacts",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNXIzZ0dIcFRjdFd3TVJELWppOVN1a1ZPQlRSY19NTy1ubjZFd3JRVGhZTzJsOFctOExERUFoLXRUQ3FGOW95dlNDZHJCTUFtMGxHbzVEZUU5eTBzOE1Sd1FCNy1BX016dXFQUGkxX0I1QkdJUDFWRlNWTzh4ejBnWV8yUQ?oc=5",
       "date": "2026-12-16T08:00:00+00:00",
-      "description": "Let users sign up and connect to your plugin with their Claude account &nbsp;&nbsp; claude.com",
+      "description": "How the Claude Code team uses Artifacts &nbsp;&nbsp; claude.com",
       "image": "",
       "source": "Anthropic / Claude",
       "category": "AI",
@@ -1814,10 +1856,10 @@
       ]
     },
     {
-      "title": "How the Claude Code team uses Artifacts",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNXIzZ0dIcFRjdFd3TVJELWppOVN1a1ZPQlRSY19NTy1ubjZFd3JRVGhZTzJsOFctOExERUFoLXRUQ3FGOW95dlNDZHJCTUFtMGxHbzVEZUU5eTBzOE1Sd1FCNy1BX016dXFQUGkxX0I1QkdJUDFWRlNWTzh4ejBnWV8yUQ?oc=5",
+      "title": "Let users sign up and connect to your plugin with their Claude account",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBfOU8tMmcxMUZVLUIyVEptQ2F3MVpPZ2xEanF0ck5vekVudW5sUkhqTmRodUp3N0NmZ3JpM2wtN1dDeTFmcng3YVV3X0FNSXdrd0U5c2hQa2Y4ZU9UaTEyM2k3eEYwVnhncUNrMDc3eklJR1pBcVc1djNKUW1mQQ?oc=5",
       "date": "2026-12-16T08:00:00+00:00",
-      "description": "How the Claude Code team uses Artifacts &nbsp;&nbsp; claude.com",
+      "description": "Let users sign up and connect to your plugin with their Claude account &nbsp;&nbsp; claude.com",
       "image": "",
       "source": "Anthropic / Claude",
       "category": "AI",
@@ -2700,20 +2742,6 @@
       ]
     },
     {
-      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-      "link": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-      "date": "2026-12-08T17:00:00+00:00",
-      "description": "",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/1920x1080_Holiday_Sweaters.max-600x600.format-webp.webp",
-      "source": "Google Gemini",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Gemini",
-        "Google"
-      ]
-    },
-    {
       "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
       "link": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
       "date": "2026-12-08T16:12:03+00:00",
@@ -2831,20 +2859,6 @@
       "tags": [
         "AI",
         "Technology"
-      ]
-    },
-    {
-      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
-      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
-      "date": "2026-12-07T18:00:00+00:00",
-      "description": "",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Kaggle_Technical-Overlay_Benchm.max-600x600.format-webp.webp",
-      "source": "Google Gemini",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Gemini",
-        "Google"
       ]
     },
     {
@@ -3360,19 +3374,6 @@
         "AI",
         "OpenAI"
       ]
-    },
-    {
-      "title": "Voxtral Transcribe 3: Under the hood.",
-      "link": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/",
-      "date": "2026-12-01T12:00:23+00:00",
-      "description": "Voxtral Transcribe 3 achieves state-of-the-art transcription and diarization with support for more than 50 languages. It provides fast, accurate and realtime transcriptions to a global audience.",
-      "image": "",
-      "source": "Mistral AI",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Models"
-      ]
     }
   ],
   "sources": [
@@ -3400,10 +3401,10 @@
     {
       "name": "Search Engine Land",
       "category": "SEO",
-      "ok": false,
-      "count": 0,
-      "method": "RSS/fallback",
-      "error": "RSS: HTTP Error 403: Forbidden | Legacy RSS: <urlopen error [Errno -2] Name or service not known> | Google News: no articles parsed | Bing News: not well-formed (invalid token): line 1, column 41",
+      "ok": true,
+      "count": 12,
+      "method": "Bing News",
+      "fallback": true,
       "limited_to": 20
     },
     {
@@ -3495,7 +3496,7 @@
     }
   ],
   "summary": {
-    "SEO": 37,
-    "AI": 213
+    "SEO": 38,
+    "AI": 212
   }
 }
