@@ -1,6 +1,103 @@
 {
-  "updatedAt": "2026-12-28T16:39:21.732105+00:00",
+  "updatedAt": "2026-12-29T00:47:57.067187+00:00",
   "items": [
+    {
+      "title": "LinkedIn Company Page Rankings Hit In Google Search",
+      "link": "https://www.seroundtable.com/linkedin-company-pages-hit-google-42868.html",
+      "date": "2026-12-28T23:50:00+00:00",
+      "description": "Recent Google updates, including the November 2026 core update, the December 2026 core update, and the December 2026 spam update, seem to have taken a toll on LinkedIn's ranking in Google Search. Reports say that LinkedIn company pages took the biggest hit.",
+      "image": "https://images.seroundtable.com/chart1-yuSwwH51.jpg",
+      "source": "Search Engine Roundtable",
+      "category": "SEO",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "date": "2026-12-28T22:30:28+00:00",
+      "description": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+      "image": "https://techcrunch.com/wp-content/uploads/2023/07/yellow-padlock-cyber-rating-getty.jpg?resize=1200,801",
+      "source": "TechCrunch AI",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Industry",
+        "News"
+      ]
+    },
+    {
+      "title": "Can a word-guessing game keep AI under control?",
+      "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "date": "2026-12-28T21:27:00+00:00",
+      "description": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/10/getty-perplexity.jpg?resize=1200,800",
+      "source": "TechCrunch AI",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Industry",
+        "News"
+      ]
+    },
+    {
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "date": "2026-12-28T20:33:01+00:00",
+      "description": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/when-openai-ships-roadmap-disrupt.jpg?resize=1200,800",
+      "source": "TechCrunch AI",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Industry",
+        "News"
+      ]
+    },
+    {
+      "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
+      "link": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
+      "date": "2026-12-28T18:05:17+00:00",
+      "description": "How WEX and AWS Professional Services built a shared, identity-aware Model Context Protocol (MCP) gateway on Amazon Bedrock AgentCore. It gives nearly 6,500 people and a growing number of AI agents governed, Okta-authenticated access to enterprise systems like Jira, GitHub, and Splunk, with every action attributable to a named identity.",
+      "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/24/ML-20428-1-1.png",
+      "source": "AWS Machine Learning",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Machine Learning",
+        "AWS"
+      ]
+    },
+    {
+      "title": "Essential WordPress Plugins Worth Installing In 2027 via @sejournal, @martinibuster",
+      "link": "https://www.searchenginejournal.com/essential-wordpress-plugins-worth-installing-in-2027/599502/",
+      "date": "2026-12-28T18:00:16+00:00",
+      "description": "These are plugins worth installing in 2027 across nine categories, selected on features, reliability, and 2026 vulnerability records. The post Essential WordPress Plugins Worth Installing In 2027 appeared first on Search Engine Journal .",
+      "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/wordpress-plugins-377.jpeg",
+      "source": "Search Engine Journal",
+      "category": "SEO",
+      "tags": [
+        "SEO",
+        "AI Search"
+      ]
+    },
+    {
+      "title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
+      "link": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+      "date": "2026-12-28T17:08:11+00:00",
+      "description": "Amazon Bedrock Managed Agents for OpenAI (BMA) runs OpenAI's Codex agent loop as a managed capability on Amazon Bedrock, so you can build and run stateful, long-running agents while keeping inference and session state on Amazon Bedrock and tool execution on compute you control. Learn what an agent is and create your first agent and session.",
+      "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/23/ML-22647-1.png",
+      "source": "AWS Machine Learning",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Machine Learning",
+        "AWS"
+      ]
+    },
     {
       "title": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
       "link": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/",
@@ -167,11 +264,11 @@
       ]
     },
     {
-      "title": "Anthropic Confirms Claude Desktop Spying Was A Test via @sejournal, @martinibuster",
+      "title": "Anthropic Faces Backlash After Confirming Claude Desktop Spying via @sejournal, @martinibuster",
       "link": "https://www.searchenginejournal.com/anthropic-confirms-claude-desktop-spying-was-a-test/603119/",
       "date": "2026-12-28T09:59:49+00:00",
-      "description": "Claude Desktop reportedly reviewed 153 types of system information. Anthropic says it was looking for people sharing accounts. The post Anthropic Confirms Claude Desktop Spying Was A Test appeared first on Search Engine Journal .",
-      "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/anthropic-59.jpg",
+      "description": "Claude Desktop reportedly reviewed 153 types of system information. Anthropic says it was looking for people sharing accounts. The post Anthropic Faces Backlash After Confirming Claude Desktop Spying appeared first on Search Engine Journal .",
+      "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/anthropic-surveillance-502.jpg",
       "source": "Search Engine Journal",
       "category": "SEO",
       "tags": [
@@ -181,7 +278,7 @@
     },
     {
       "title": "Top 10 SEO and AI search expert columns of 2026",
-      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3290a858cd499f85b48f6bd43acdd6&url=https%3a%2f%2fsearchengineland.com%2ftop-10-seo-expert-columns-2026-504655&c=8029564059229922765&mkt=en-us",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b330332e9d74e84aa09db8db4f003f2&url=https%3a%2f%2fsearchengineland.com%2ftop-10-seo-expert-columns-2026-504655&c=8029564059229922765&mkt=en-us",
       "date": "2026-12-28T00:00:00+00:00",
       "description": "Claude Code workflows, LLM traffic and conversions, YouTube optimization, and more. See which topics captured our readers’ attention.",
       "image": "",
@@ -250,24 +347,10 @@
       ]
     },
     {
-      "title": "Dedicated cryptanalysis safeguards for Gemini",
-      "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-      "date": "2026-12-27T14:50:31+00:00",
-      "description": "",
-      "image": "https://lh3.googleusercontent.com/_nRi1Tr2FTHrOZxsCUoUH1NBvNd4-6ph8apqgWi0tMMhOOdam5LFB5M3mCwf_mcaZg_iLcKGE79BsKkPjDstGhu0rYjLgY9AWw3sTykZ1sRMLczYPFA=w528-h297-n-nu-rw-lo",
-      "source": "Google DeepMind",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Research",
-        "Google"
-      ]
-    },
-    {
       "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
       "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
       "date": "2026-12-26T21:30:32+00:00",
-      "description": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+      "description": "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
       "image": "https://techcrunch.com/wp-content/uploads/2023/09/crypto-hack-mixin.jpg?resize=1200,800",
       "source": "TechCrunch AI",
       "category": "AI",
@@ -394,20 +477,6 @@
       "date": "2026-12-25T12:21:00+00:00",
       "description": "Microsoft is testing a new box on the Bing Search home page that says \"Continue exploring.\" The box appears to show previous searches and queries the searcher has entered, prompting them to return to those searches to continue exploring those topics.",
       "image": "https://images.seroundtable.com/bing-continue-exploring-home-yrVLKLzF.jpg",
-      "source": "Search Engine Roundtable",
-      "category": "SEO",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
-      "title": "Bing Tests Underlined Search Descriptions",
-      "link": "https://www.seroundtable.com/bing-testing-underlined-search-descriptions-41579.html",
-      "date": "2026-12-25T12:11:00+00:00",
-      "description": "Microsoft Bing is testing underlining the search descriptions when you hover your mouse cursor over the Bing Search result snippets. I don't think we've seen Bing test this with the description, we have with the title in the snippet but not the description.",
-      "image": "https://images.seroundtable.com/bing-underline-descriptions-fJz3ZFCH.gif",
       "source": "Search Engine Roundtable",
       "category": "SEO",
       "tags": [
@@ -795,19 +864,6 @@
       ]
     },
     {
-      "title": "Your AI Agent May Need Google’s OK In Search Ads 360 via @sejournal, @MattGSouthern",
-      "link": "https://www.searchenginejournal.com/google-to-require-permission-for-ai-agents-in-display-video-360/602807/",
-      "date": "2026-12-23T13:04:55+00:00",
-      "description": "Google plans to require permission for AI agents in Display & Video 360. The policies also cover Search Ads 360, but don't list Google Ads. The post Your AI Agent May Need Google&#8217;s OK In Search Ads 360 appeared first on Search Engine Journal .",
-      "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-dv360-ai-agent-access.jpg",
-      "source": "Search Engine Journal",
-      "category": "SEO",
-      "tags": [
-        "SEO",
-        "AI Search"
-      ]
-    },
-    {
       "title": "Animating worlds",
       "link": "https://openai.com/index/animating-worlds",
       "date": "2026-12-23T00:00:00+00:00",
@@ -1001,53 +1057,11 @@
       ]
     },
     {
-      "title": "Are we in the middle of the next crypto war?",
-      "link": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
-      "date": "2026-12-22T15:00:00+00:00",
-      "description": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/04/nsa-surveillance-525618310.jpg?resize=1200,800",
-      "source": "TechCrunch AI",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Industry",
-        "News"
-      ]
-    },
-    {
-      "title": "Bringing real-time security oversight to AI agents",
-      "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "date": "2026-12-22T14:02:46+00:00",
-      "description": "An early assessment of Google DeepMind’s built-in security oversight agent.",
-      "image": "https://lh3.googleusercontent.com/ZhM8IQLqznSEvNgPz5cIS2Y8XdnM8v8VvXVpNyuyVQPm0uEnw4t1nJL6CN2Z2lkL4lRbnvCu7PaHQ789CKLIU87IINwXApI9c25vTQCgracm9nPIrw=w528-h297-n-nu-rw-lo",
-      "source": "Google DeepMind",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Research",
-        "Google"
-      ]
-    },
-    {
-      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
-      "link": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
-      "date": "2026-12-22T13:33:18+00:00",
-      "description": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/11/muse-calls.jpg?w=1104",
-      "source": "TechCrunch AI",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Industry",
-        "News"
-      ]
-    },
-    {
       "title": "Mistral Discovery: Frontier AI in the hands of scientists",
       "link": "https://mistral.ai/news/mistral-discovery/",
       "date": "2026-12-22T12:00:42+00:00",
       "description": "Mistral Discovery is our new research team for science. Open models, datasets and tools built with scientists in physics, chemistry and mathematics.",
-      "image": "https://mistral.ai/cms-media/api/media/file/Social%20post.png",
+      "image": "",
       "source": "Mistral AI",
       "category": "AI",
       "tags": [
@@ -1121,20 +1135,6 @@
         "AI",
         "Claude",
         "Anthropic"
-      ]
-    },
-    {
-      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-      "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-      "date": "2026-12-21T21:55:48+00:00",
-      "description": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
-      "image": "",
-      "source": "TechCrunch AI",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Industry",
-        "News"
       ]
     },
     {
@@ -1250,20 +1250,6 @@
       ]
     },
     {
-      "title": "Open source local AI for text, speech, and LLMs with memory on macOS",
-      "link": "https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos/",
-      "date": "2026-12-21T18:55:13+00:00",
-      "description": "cross-app-local-ai is an open source native macOS app that brings text generation, speech-to-text, and text-to-speech to any application through a single hotkey. All three AI capabilities can run entirely on-device, with optional Amazon Bedrock cloud inference. A per-app memory system learns your writing preferences over time.",
-      "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/14/ML-21155-1.png",
-      "source": "AWS Machine Learning",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Machine Learning",
-        "AWS"
-      ]
-    },
-    {
       "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
       "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
       "date": "2026-12-21T18:12:39+00:00",
@@ -1366,20 +1352,6 @@
       "tags": [
         "AI",
         "OpenAI"
-      ]
-    },
-    {
-      "title": "Introducing GLM 5.4 on Amazon Bedrock",
-      "link": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/",
-      "date": "2026-12-18T19:10:24+00:00",
-      "description": "GLM 5.4, the latest flagship model from Z.ai, is now available on Amazon Bedrock. In this post, we show you how to try it on the Amazon Bedrock console, call it through APIs from Python, and connect it to OpenCode for AI-assisted coding.",
-      "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/16/ML-22504-1.png",
-      "source": "AWS Machine Learning",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Machine Learning",
-        "AWS"
       ]
     },
     {
@@ -1745,34 +1717,6 @@
       ]
     },
     {
-      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-      "date": "2026-12-16T20:03:38+00:00",
-      "description": "",
-      "image": "",
-      "source": "Google DeepMind",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Research",
-        "Google"
-      ]
-    },
-    {
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-      "date": "2026-12-16T16:00:35+00:00",
-      "description": "",
-      "image": "",
-      "source": "Google DeepMind",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Research",
-        "Google"
-      ]
-    },
-    {
       "title": "Advancing frontier cyber defense with Gemini Titanium",
       "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
       "date": "2026-12-16T16:00:00+00:00",
@@ -1937,20 +1881,6 @@
       ]
     },
     {
-      "title": "Lyria 4: Evolving music generation into co-production",
-      "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
-      "date": "2026-12-15T18:01:30+00:00",
-      "description": "",
-      "image": "",
-      "source": "Google DeepMind",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Research",
-        "Google"
-      ]
-    },
-    {
       "title": "The judgement bubble",
       "link": "https://openai.com/index/the-judgement-bubble",
       "date": "2026-12-15T18:00:00+00:00",
@@ -1987,20 +1917,6 @@
       "tags": [
         "AI",
         "Gemini",
-        "Google"
-      ]
-    },
-    {
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-      "date": "2026-12-15T17:53:30+00:00",
-      "description": "",
-      "image": "",
-      "source": "Google DeepMind",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Research",
         "Google"
       ]
     },
@@ -2069,20 +1985,6 @@
       "tags": [
         "AI",
         "Gemini",
-        "Google"
-      ]
-    },
-    {
-      "title": "Gemini Decision 2: A frontier decision model",
-      "link": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-      "date": "2026-12-15T09:55:26+00:00",
-      "description": "",
-      "image": "",
-      "source": "Google DeepMind",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Research",
         "Google"
       ]
     },
@@ -2302,10 +2204,10 @@
       ]
     },
     {
-      "title": "Introducing the reseller program for the Claude Partner Network",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB0OGlZT0hfQkk4ZEtRV3JMcFRsWHlLWHRBZEVPR2hTMDJscEZkOGwzd2puZW5PWVVqTzlkd3BnY0c5UjFTOXVsd0xZNDRKOHQxWVU2M0xmS0hIWUM2YzJseHkyanFmVFdqTlRXSWtDVkM5TF9s?oc=5",
+      "title": "Don't let infrastructure slow down your agent build",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQUk3TTN1V2RDVnBuM1E2aHlLYS16UU5YMV85a0Ftd3RGbjBHYmVWa1dVemdmNDRHaWNVOXNGOFdhUzE0VTZXSHJ5NTNXV09vQk9LSEhtT0dGaDQxbldiTzNjV282QlRsdHZWTEVYcUM1Vi03WEIzWHpQSUNkQ3FTVEdQLVhmVWZ3a1BOZU9zZ1FiQQ?oc=5",
       "date": "2026-12-14T08:00:00+00:00",
-      "description": "Introducing the reseller program for the Claude Partner Network &nbsp;&nbsp; claude.com",
+      "description": "Don't let infrastructure slow down your agent build &nbsp;&nbsp; claude.com",
       "image": "",
       "source": "Anthropic / Claude",
       "category": "AI",
@@ -2316,10 +2218,10 @@
       ]
     },
     {
-      "title": "Don't let infrastructure slow down your agent build",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQUk3TTN1V2RDVnBuM1E2aHlLYS16UU5YMV85a0Ftd3RGbjBHYmVWa1dVemdmNDRHaWNVOXNGOFdhUzE0VTZXSHJ5NTNXV09vQk9LSEhtT0dGaDQxbldiTzNjV282QlRsdHZWTEVYcUM1Vi03WEIzWHpQSUNkQ3FTVEdQLVhmVWZ3a1BOZU9zZ1FiQQ?oc=5",
+      "title": "Introducing the reseller program for the Claude Partner Network",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB0OGlZT0hfQkk4ZEtRV3JMcFRsWHlLWHRBZEVPR2hTMDJscEZkOGwzd2puZW5PWVVqTzlkd3BnY0c5UjFTOXVsd0xZNDRKOHQxWVU2M0xmS0hIWUM2YzJseHkyanFmVFdqTlRXSWtDVkM5TF9s?oc=5",
       "date": "2026-12-14T08:00:00+00:00",
-      "description": "Don't let infrastructure slow down your agent build &nbsp;&nbsp; claude.com",
+      "description": "Introducing the reseller program for the Claude Partner Network &nbsp;&nbsp; claude.com",
       "image": "",
       "source": "Anthropic / Claude",
       "category": "AI",
@@ -2379,20 +2281,6 @@
       "tags": [
         "AI",
         "OpenAI"
-      ]
-    },
-    {
-      "title": "Easing power grid congestion",
-      "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-      "date": "2026-12-11T14:59:34+00:00",
-      "description": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
-      "image": "https://lh3.googleusercontent.com/l4xAyNdFqTvf7Gq0-vFFb9rOxZsT83EKtwMwrEHPJZ6lWW6tN64FrGiY75EouIScIGGzc34TLs6oUc65zE5BBb4uKSbocqsRCK16hE8mypUIeQlK2w=w528-h297-n-nu-rw-lo",
-      "source": "Google DeepMind",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Research",
-        "Google"
       ]
     },
     {
@@ -2460,20 +2348,6 @@
       "tags": [
         "AI",
         "Open Source"
-      ]
-    },
-    {
-      "title": "Accurate, robust transcription for real-world audio",
-      "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-      "date": "2026-12-10T17:06:40+00:00",
-      "description": "",
-      "image": "",
-      "source": "Google DeepMind",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Research",
-        "Google"
       ]
     },
     {
@@ -2556,20 +2430,6 @@
       "tags": [
         "AI",
         "OpenAI"
-      ]
-    },
-    {
-      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-      "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-      "date": "2026-12-10T13:59:25+00:00",
-      "description": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
-      "image": "https://lh3.googleusercontent.com/LRLxiEEuPLUDi2M9RN3Q4FlHLiiT5Fkopb62MESMICuaWPtGDEUdUjohML21wO36hzHdNdfTA8vxArYGFdCyhapMLVnrc-hiOB4Eu9Xzs0WsHeIdOaE=w528-h297-n-nu-rw-lo",
-      "source": "Google DeepMind",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Research",
-        "Google"
       ]
     },
     {
@@ -2895,34 +2755,6 @@
       ]
     },
     {
-      "title": "Introducing Gemini Helium",
-      "link": "https://deepmind.google/blog/introducing-gemini-helium/",
-      "date": "2026-12-08T14:20:38+00:00",
-      "description": "",
-      "image": "",
-      "source": "Google DeepMind",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Research",
-        "Google"
-      ]
-    },
-    {
-      "title": "Nano Banana 3 brings precise creative control to your images",
-      "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
-      "date": "2026-12-08T14:20:38+00:00",
-      "description": "",
-      "image": "",
-      "source": "Google DeepMind",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Research",
-        "Google"
-      ]
-    },
-    {
       "title": "Perplexity builds and secures AI search with Codex and Daybreak",
       "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
       "date": "2026-12-08T08:00:00+00:00",
@@ -2933,20 +2765,6 @@
       "tags": [
         "AI",
         "OpenAI"
-      ]
-    },
-    {
-      "title": "Workload Authorization Grant: an open standard for secure agent access",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9Td0tpaUF5bm95MXU4Y193d2dTVU9tajZJVnJJWWpCeXoxT0VhNUV3T2stX3ZwZllFamZVbUJrMGVVdThCR3JNQWpiQjhrWWhLRnQ4RWtHQ0hrWks0T0E4VmVtRFJvRGdQVzl1S1hBN0tzYW9z?oc=5",
-      "date": "2026-12-08T08:00:00+00:00",
-      "description": "Workload Authorization Grant: an open standard for secure agent access &nbsp;&nbsp; claude.com",
-      "image": "",
-      "source": "Anthropic / Claude",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Claude",
-        "Anthropic"
       ]
     },
     {
@@ -2968,6 +2786,20 @@
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPYUZRTnlNS2RmTWMwUGFHZ3RBVGQzdjhFNDlsV29oc0I3TS1YZGNvVXBKNWNtbnItZVV6S0RNODhpbkpELUFYWHlpZ2ZPajVJYkUwb3FYeTNENUxKdkxvOEtfdDk4c1dJXzhjTmEwQWRTTDZ4TExPRWRuZ2I3ZThwdDFRaw?oc=5",
       "date": "2026-12-08T08:00:00+00:00",
       "description": "Claude Tag is now generally available in Slack &nbsp;&nbsp; claude.com",
+      "image": "",
+      "source": "Anthropic / Claude",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Claude",
+        "Anthropic"
+      ]
+    },
+    {
+      "title": "Workload Authorization Grant: an open standard for secure agent access",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9Td0tpaUF5bm95MXU4Y193d2dTVU9tajZJVnJJWWpCeXoxT0VhNUV3T2stX3ZwZllFamZVbUJrMGVVdThCR3JNQWpiQjhrWWhLRnQ4RWtHQ0hrWks0T0E4VmVtRFJvRGdQVzl1S1hBN0tzYW9z?oc=5",
+      "date": "2026-12-08T08:00:00+00:00",
+      "description": "Workload Authorization Grant: an open standard for secure agent access &nbsp;&nbsp; claude.com",
       "image": "",
       "source": "Anthropic / Claude",
       "category": "AI",
@@ -3386,6 +3218,163 @@
         "Claude",
         "Anthropic"
       ]
+    },
+    {
+      "title": "Run Claude on premises via AWS AI Factories",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaUVyb0xMdXdxQTY4cm9tVGFsR3N6QjlZTTM5WTV4ZmVjNmtnYmNqQ3VWT0FGTmRFVzVwcnUzSFFXS2N0bmxSUnFUVUdnc2dsRWRXay1mS0pfWXhKRUxiTU1xc2VBRXBPTlJEbXBQSkt6Zjg4eVpmdDZCSGM4OXcyUi1WMXpQS3pO?oc=5",
+      "date": "2026-12-02T08:00:00+00:00",
+      "description": "Run Claude on premises via AWS AI Factories &nbsp;&nbsp; claude.com",
+      "image": "",
+      "source": "Anthropic / Claude",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Claude",
+        "Anthropic"
+      ]
+    },
+    {
+      "title": "GLM-5.4 is now available on Mistral Cloud, on day zero.",
+      "link": "https://mistral.ai/news/glm-5-4/",
+      "date": "2026-12-02T05:19:19+00:00",
+      "description": "Mistral Cloud now offers GLM-5.4 featuring advanced reasoning, image input support, and a 1M-token context window.",
+      "image": "",
+      "source": "Mistral AI",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Models"
+      ]
+    },
+    {
+      "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+      "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
+      "date": "2026-12-02T01:19:00+00:00",
+      "description": "The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C., where he announced new open models for humanoid robots and navigation, a safety-certified robot chip and a research humanoid built with Agile Robots. “We have to actually [&#8230;]",
+      "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/GTC-DC-Lebaredian-1-1-scaled.jpg",
+      "source": "NVIDIA",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Technology"
+      ]
+    },
+    {
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "link": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "date": "2026-12-02T01:05:00+00:00",
+      "description": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+      "image": "",
+      "source": "OpenAI",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "OpenAI"
+      ]
+    },
+    {
+      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+      "link": "https://openai.com/business/customer-stories/godaddy",
+      "date": "2026-12-02T00:00:00+00:00",
+      "description": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
+      "image": "",
+      "source": "OpenAI",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "OpenAI"
+      ]
+    },
+    {
+      "title": "Momentic builds software tests that adapt as products change",
+      "link": "https://openai.com/business/customer-stories/momentic",
+      "date": "2026-12-02T00:00:00+00:00",
+      "description": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+      "image": "",
+      "source": "OpenAI",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "OpenAI"
+      ]
+    },
+    {
+      "title": "Bringing dots to more people in ChatGPT",
+      "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "date": "2026-12-02T00:00:00+00:00",
+      "description": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+      "image": "",
+      "source": "OpenAI",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "OpenAI"
+      ]
+    },
+    {
+      "title": "Voice Code Bench joins the Open ASR Leaderboard",
+      "link": "https://huggingface.co/blog/voice-code-bench",
+      "date": "2026-12-02T00:00:00+00:00",
+      "description": "",
+      "image": "",
+      "source": "Hugging Face",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Open Source"
+      ]
+    },
+    {
+      "title": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
+      "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
+      "date": "2026-12-01T23:13:57+00:00",
+      "description": "“We’re going through a fundamental shift in developing and building software,” said Kari Briski, vice president of open models and software at NVIDIA, opening her spotlight session today at GTC Washington, D.C. For almost 30 years now, “developers were programming logic and instructions into computers,” she said, “and now we have software that reasons and [&#8230;]",
+      "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/kari-briski-spotlight-1920x1080-1.jpg",
+      "source": "NVIDIA",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Technology"
+      ]
+    },
+    {
+      "title": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
+      "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
+      "date": "2026-12-01T22:23:50+00:00",
+      "description": "Putting agents to work requires secure, trusted infrastructure — and NVIDIA and its partners are collaborating to build these systems for every industry, shared Justin Boitano, the company’s vice president of enterprise, Tuesday at NVIDIA GTC Washington, D.C. “Agents are the new applications putting tokens to work. Trust requires infrastructure controls built specifically for agents,” [&#8230;]",
+      "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtc-dc-dc61123-rrb-Building-Trust-in-the-Age-of-Agents-DEB36404-scaled.jpg",
+      "source": "NVIDIA",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Technology"
+      ]
+    },
+    {
+      "title": "NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit",
+      "link": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
+      "date": "2026-12-01T22:12:59+00:00",
+      "description": "NVIDIA will send its Vera Rubin supercomputer into orbit next year, NVIDIA’s Ian Buck said Tuesday at GTC Washington, D.C. Buck unveiled NVIDIA Kyber Galaxy, a full Vera Rubin NVL72 system redesigned with SpaceX for orbital computing, launching in 2027. Buck, vice president of hyperscale and high-performance computing, spoke at a livestreamed spotlight session in [&#8230;]",
+      "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtc-dc-dc61119-rrb-nvidias-full-stack-platform-accelerating-us-DEB36307-scaled.jpg",
+      "source": "NVIDIA",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Technology"
+      ]
+    },
+    {
+      "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+      "link": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+      "date": "2026-12-01T18:00:22+00:00",
+      "description": "Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers’ access to accelerated computing for model training, inference and agentic AI. The new EC2 P7 UltraServers and instances give customers access to NVIDIA’s latest infrastructure through the AWS services and [&#8230;]",
+      "image": "https://blogs.nvidia.com/wp-content/uploads/2026/11/logo-lockup-press-aws-1920x1080-1.jpg",
+      "source": "NVIDIA",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Technology"
+      ]
     }
   ],
   "sources": [
@@ -3444,9 +3433,10 @@
     {
       "name": "Google DeepMind",
       "category": "AI",
-      "ok": true,
-      "count": 100,
-      "method": "RSS"
+      "ok": false,
+      "count": 0,
+      "method": "RSS/fallback",
+      "error": "RSS: not well-formed (invalid token): line 1, column 0"
     },
     {
       "name": "Hugging Face",
