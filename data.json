@@ -1,6 +1,88 @@
 {
-  "updatedAt": "2026-12-30T18:02:00.758484+00:00",
+  "updatedAt": "2026-12-30T23:34:50.943922+00:00",
   "items": [
+    {
+      "title": "Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters",
+      "link": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/",
+      "date": "2026-12-30T23:30:18+00:00",
+      "description": "Amazon SageMaker AI inference recommendations now run on your Amazon SageMaker HyperPod clusters. A recommendation job benchmarks candidate serving configurations on a node it adds to your cluster, against your own traffic, and returns a ranked, deployment-ready Kubernetes manifest for each one.",
+      "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/30/ML-22347-1.png",
+      "source": "AWS Machine Learning",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Machine Learning",
+        "AWS"
+      ]
+    },
+    {
+      "title": "Google Ads To Pause Restricted Ads Accounts Without Certification",
+      "link": "https://www.seroundtable.com/google-ads-pause-without-cert-42879.html",
+      "date": "2026-12-30T22:27:00+00:00",
+      "description": "Google is updating its account-pausing policy to include accounts serving ads for restricted content without the required certification. These Google Ads accounts will remain paused until Google receives the required certification.",
+      "image": "https://images.seroundtable.com/google-ads-pause-announcement-4nA15sMj.png",
+      "source": "Search Engine Roundtable",
+      "category": "SEO",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "Google New Year's Eve 2026 Doodle Is Live",
+      "link": "https://www.seroundtable.com/google-new-years-eve-2026-doodle-42878.html",
+      "date": "2026-12-30T22:15:00+00:00",
+      "description": "The Google New Year's Eve 2026 Doodle is now live in regions where it is already December 31st. So if you access Google.com in Australia, you will see it early. You can also check it out on the Google Doodle's page over here.",
+      "image": "https://images.seroundtable.com/new-years-eve-2026-67536518371110262-2xa-nZJXNFaD.gif",
+      "source": "Search Engine Roundtable",
+      "category": "SEO",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "Google Explains Two Factors That Can Help Boost SEO via @sejournal, @martinibuster",
+      "link": "https://www.searchenginejournal.com/google-explains-two-factors-that-can-help-boost-seo/603222/",
+      "date": "2026-12-30T21:09:25+00:00",
+      "description": "Google's response to an SEO question offers insights into what it takes to compete for competitive keyword phrases. The post Google Explains Two Factors That Can Help Boost SEO appeared first on Search Engine Journal .",
+      "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-seo-675.jpg",
+      "source": "Search Engine Journal",
+      "category": "SEO",
+      "tags": [
+        "SEO",
+        "AI Search"
+      ]
+    },
+    {
+      "title": "How Senpex built a logistics MCP server on Amazon Bedrock AgentCore",
+      "link": "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/",
+      "date": "2026-12-30T19:26:23+00:00",
+      "description": "Senpex, a last-mile delivery platform across the US and Canada, built a self-serve logistics agent on Amazon Bedrock AgentCore. Dispatchers now query live operational data in plain language, often in under 60 seconds, and driver performance reports generate automatically. See how New Math Data built the MCP server.",
+      "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/17/ML-22316-1.png",
+      "source": "AWS Machine Learning",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Machine Learning",
+        "AWS"
+      ]
+    },
+    {
+      "title": "Google Ads Expands Account Pauses For Missing Certification via @sejournal, @brookeosmundson",
+      "link": "https://www.searchenginejournal.com/google-ads-expands-account-pausing-certification/603175/",
+      "date": "2026-12-30T18:36:23+00:00",
+      "description": "Google Ads is expanding its account pausing policy in January 2027. Learn which advertisers are affected and how to avoid an account pause. The post Google Ads Expands Account Pauses For Missing Certification appeared first on Search Engine Journal .",
+      "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/shutterstock_2425586877_1600x840-1-202.png",
+      "source": "Search Engine Journal",
+      "category": "SEO",
+      "tags": [
+        "SEO",
+        "AI Search"
+      ]
+    },
     {
       "title": "Catch Google Ads Automation Drift Before It Wastes Your Budget",
       "link": "https://www.searchenginejournal.com/catch-google-ads-automation-drift-before-it-wastes-your-budget/598638/",
@@ -430,20 +512,6 @@
       ]
     },
     {
-      "title": "Google Ads Not A Government Website Sponsored Result Label",
-      "link": "https://www.seroundtable.com/google-ads-not-a-government-website-label-42865.html",
-      "date": "2026-12-29T12:11:00+00:00",
-      "description": "Google Ads introduced the Not a government website policy and a new label back in September of this year, but we haven't seen it on any actual Google Ads sponsored result listings until this week. Here is a screenshot of the \"Not a government website\" label on a Google-sponsored listing.",
-      "image": "https://images.seroundtable.com/google-ads-not-a-government-website-label-v1a8NsD0.jpg",
-      "source": "Search Engine Roundtable",
-      "category": "SEO",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
       "title": "WordPress Ecosystem In 2027 Will Be Shaped By These AI Trends via @sejournal, @martinibuster",
       "link": "https://www.searchenginejournal.com/wordpress-ecosystem-in-2027-will-be-shaped-by-these-5-trends/603146/",
       "date": "2026-12-29T11:30:16+00:00",
@@ -472,7 +540,7 @@
     },
     {
       "title": "Top 10 PPC expert columns of 2026",
-      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35470f75dd44dca80f53673fdd6461&url=https%3a%2f%2fsearchengineland.com%2ftop-ppc-expert-columns-2026-504654&c=15906003129997797030&mkt=en-us",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b359509777b43a28c3e67a68d3d9a8c&url=https%3a%2f%2fsearchengineland.com%2ftop-ppc-expert-columns-2026-504654&c=15906003129997797030&mkt=en-us",
       "date": "2026-12-29T00:00:00+00:00",
       "description": "ChatGPT ads, Google AI Max, Claude Skills, and more. Discover which paid media strategies and insights attracted the most readers.",
       "image": "",
@@ -482,20 +550,6 @@
         "SEO",
         "Google",
         "AI Search"
-      ]
-    },
-    {
-      "title": "LinkedIn Company Page Rankings Hit In Google Search",
-      "link": "https://www.seroundtable.com/linkedin-company-pages-hit-google-42868.html",
-      "date": "2026-12-28T23:50:00+00:00",
-      "description": "Recent Google updates, including the November 2026 core update, the December 2026 core update, and the December 2026 spam update, seem to have taken a toll on LinkedIn's ranking in Google Search. Reports say that LinkedIn company pages took the biggest hit.",
-      "image": "https://images.seroundtable.com/chart1-yuSwwH51.jpg",
-      "source": "Search Engine Roundtable",
-      "category": "SEO",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
       ]
     },
     {
@@ -704,20 +758,6 @@
       ]
     },
     {
-      "title": "Dedicated cryptanalysis safeguards for Gemini",
-      "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-      "date": "2026-12-27T14:50:31+00:00",
-      "description": "",
-      "image": "https://lh3.googleusercontent.com/_nRi1Tr2FTHrOZxsCUoUH1NBvNd4-6ph8apqgWi0tMMhOOdam5LFB5M3mCwf_mcaZg_iLcKGE79BsKkPjDstGhu0rYjLgY9AWw3sTykZ1sRMLczYPFA=w528-h297-n-nu-rw-lo",
-      "source": "Google DeepMind",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Research",
-        "Google"
-      ]
-    },
-    {
       "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
       "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
       "date": "2026-12-26T21:30:32+00:00",
@@ -880,19 +920,6 @@
       ]
     },
     {
-      "title": "AI Visibility Scores Hide Critical Brand Sentiment – Findings From 46,621 Datapoints",
-      "link": "https://www.searchenginejournal.com/ai-visibility-without-sentiment-is-missing-the-critical-metric/600083/",
-      "date": "2026-12-24T13:00:44+00:00",
-      "description": "A study of 46,621 brand assessments across four AI engines found that brands with near-identical AI visibility can differ in sentiment, caveats, and recommendation rates. The post AI Visibility Scores Hide Critical Brand Sentiment – Findings From 46,621 Datapoints appeared first on Search Engine Journal .",
-      "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/missing-metric.webp",
-      "source": "Search Engine Journal",
-      "category": "SEO",
-      "tags": [
-        "SEO",
-        "AI Search"
-      ]
-    },
-    {
       "title": "AI is giving people an extreme case of future shock",
       "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
       "date": "2026-12-24T10:00:00+00:00",
@@ -918,19 +945,6 @@
         "AI",
         "Machine Learning",
         "AWS"
-      ]
-    },
-    {
-      "title": "Gemini App Can Change Google Ads Daily Budgets, Google Says via @sejournal, @MattGSouthern",
-      "link": "https://www.searchenginejournal.com/gemini-app-can-change-google-ads-daily-budgets-google-says/602887/",
-      "date": "2026-12-24T01:08:15+00:00",
-      "description": "Google says the Gemini app can pause Google Ads campaigns and change daily budgets in eligible accounts, after asking you to confirm the changes. The post Gemini App Can Change Google Ads Daily Budgets, Google Says appeared first on Search Engine Journal .",
-      "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/gemini-google-ads-daily-budgets.jpg",
-      "source": "Search Engine Journal",
-      "category": "SEO",
-      "tags": [
-        "SEO",
-        "AI Search"
       ]
     },
     {
@@ -1169,20 +1183,6 @@
       ]
     },
     {
-      "title": "Bringing real-time security oversight to AI agents",
-      "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "date": "2026-12-22T14:02:46+00:00",
-      "description": "An early assessment of Google DeepMind’s built-in security oversight agent.",
-      "image": "https://lh3.googleusercontent.com/ZhM8IQLqznSEvNgPz5cIS2Y8XdnM8v8VvXVpNyuyVQPm0uEnw4t1nJL6CN2Z2lkL4lRbnvCu7PaHQ789CKLIU87IINwXApI9c25vTQCgracm9nPIrw=w528-h297-n-nu-rw-lo",
-      "source": "Google DeepMind",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Research",
-        "Google"
-      ]
-    },
-    {
       "title": "Mistral Discovery: Frontier AI in the hands of scientists",
       "link": "https://mistral.ai/news/mistral-discovery/",
       "date": "2026-12-22T12:00:42+00:00",
@@ -1233,34 +1233,6 @@
       "tags": [
         "AI",
         "OpenAI"
-      ]
-    },
-    {
-      "title": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
-      "link": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/",
-      "date": "2026-12-21T21:20:55+00:00",
-      "description": "Align an LLM-as-a-judge evaluator with human expert ratings using dataset generation in Amazon Bedrock AgentCore. Build a calibration set from stored sessions, capture SME ground truth and scores, compare candidate judges against that reference, and version the judge and dataset so future agent changes are measured against the same standard.",
-      "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/21/ML-21844-1.png",
-      "source": "AWS Machine Learning",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Machine Learning",
-        "AWS"
-      ]
-    },
-    {
-      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS",
-      "link": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/",
-      "date": "2026-12-21T19:58:28+00:00",
-      "description": "Claude Opus 5.6 and Claude Sonnet 5.6 are now available on Amazon Bedrock and Claude Platform on AWS. Learn what's new in each model, how the two work together, and how to start building with them on Amazon Bedrock.",
-      "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/22/5.6.png",
-      "source": "AWS Machine Learning",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Machine Learning",
-        "AWS"
       ]
     },
     {
@@ -1331,6 +1303,48 @@
       ]
     },
     {
+      "title": "Turn ideas into physical objects with Claude 3D Builds",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBZWktOS2RMc1dPNnVxOFltTU1uWUtydllmR2hjUFRYMU10Ylp1T0RZanctYUZYM0RtUklEbkx2bTVwcmRSRXFuTU53YUZ5b0wwR05JOWt0MzFkRnJWb21QS256RF8?oc=5",
+      "date": "2026-12-21T08:00:00+00:00",
+      "description": "Turn ideas into physical objects with Claude 3D Builds &nbsp;&nbsp; claude.com",
+      "image": "",
+      "source": "Anthropic / Claude",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Claude",
+        "Anthropic"
+      ]
+    },
+    {
+      "title": "Piloting a speed limit on AI self-improvement",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1SNW1VUEtSbmtvR2FpUk5KZUpXOFRvSnBINmNPRHF3NmhSU2xQSXlUU1k0LWtvWTVaTnRYZ0NPUThWeHRiczRqbm5BeFl3eGNBWWpPZ3FpVmhwN2k3UFNkY281bw?oc=5",
+      "date": "2026-12-21T08:00:00+00:00",
+      "description": "Piloting a speed limit on AI self-improvement &nbsp;&nbsp; Anthropic",
+      "image": "",
+      "source": "Anthropic / Claude",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Claude",
+        "Anthropic"
+      ]
+    },
+    {
+      "title": "Updating Claude’s constitution",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QUVhfcElRSmdMZkk2Y05pTDVCZVYwT2RlS3lzelpIbjVrVWhIUUo5SzlzMGctR3hBMDh5T0Y1dzFDcHNPMjdsek1XNk5IcW1GVkVSSWdNTGt0U010b1I0Skw3LWFHM2tkVXN2Nw?oc=5",
+      "date": "2026-12-21T08:00:00+00:00",
+      "description": "Updating Claude’s constitution &nbsp;&nbsp; Anthropic",
+      "image": "",
+      "source": "Anthropic / Claude",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Claude",
+        "Anthropic"
+      ]
+    },
+    {
       "title": "GPT-Ada helps physicists make progress on decades-old problems",
       "link": "https://openai.com/index/gpt-ada-physics",
       "date": "2026-12-21T06:00:00+00:00",
@@ -1397,6 +1411,20 @@
       ]
     },
     {
+      "title": "Morgan Stanley works with Claude to investigate financial differences and help fund administration",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBhUkFxQkRUeVBLQThnQkxBaE1xMkd0dU1lMTRndFZ4eEk4M3dDOTlBZFcxaXpLSEZ1YUVQUV93VjhzNThqRUxGS1JVcDhrUDF4aHE3MGplZWRPOWduRjQ0azIxalZyYlhvQ0FwWjcxNWZvMW84eTItQURn?oc=5",
+      "date": "2026-12-18T15:19:30+00:00",
+      "description": "Morgan Stanley works with Claude to investigate financial differences and help fund administration &nbsp;&nbsp; claude.com",
+      "image": "",
+      "source": "Anthropic / Claude",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Claude",
+        "Anthropic"
+      ]
+    },
+    {
       "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
       "link": "https://openai.com/index/human-oversight-of-ai-research",
       "date": "2026-12-18T11:30:00+00:00",
@@ -1433,6 +1461,34 @@
       "tags": [
         "AI",
         "OpenAI"
+      ]
+    },
+    {
+      "title": "Expanding our safeguards on AI research",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdXF0N3dOZHpkY3RzWUJxaUVTdVlTVXZXMTQ2Smt4UlVaZ0VkeXQ3LVZZeFVVTHZRRXk4OGNKM2xKSDk1MUxEQ1hCU1ZWVkZHR1ZkcUo0ZW55QWUyU0VfbUN1OXdVT09MXzVXUi1NREc?oc=5",
+      "date": "2026-12-18T08:00:00+00:00",
+      "description": "Expanding our safeguards on AI research &nbsp;&nbsp; Anthropic",
+      "image": "",
+      "source": "Anthropic / Claude",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Claude",
+        "Anthropic"
+      ]
+    },
+    {
+      "title": "Seven security projects for defenders to start now",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQazJwM2ZNVlVJR1RMSkU4cjZuZGUxbFFVZzMwT29NQmd2WGNUZUVtaWN4cUdZRWN0U3BCYzR5NkZBMTZmOWFSNHVhUkdMV1doVEM0R1g2T0Z3Yy1YcXpaOWgzU1IwOW13MG9vQ09RVEptMEsxb0w0OXZXN0RLbjZZQVI5RVhCVExx?oc=5",
+      "date": "2026-12-18T08:00:00+00:00",
+      "description": "Seven security projects for defenders to start now &nbsp;&nbsp; claude.com",
+      "image": "",
+      "source": "Anthropic / Claude",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Claude",
+        "Anthropic"
       ]
     },
     {
@@ -1622,6 +1678,48 @@
       ]
     },
     {
+      "title": "The path to an AI-native SDLC: where and how to start",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYVVYcDE2RHNFLUNObm9NdlVpbkhNS0F2cFVOS2xsRzZFSmplMG9pOE5MZ3RaWC1aZzVwYkg2NFNrQXNVckJuQ3JyMWRSMXd6bzgtMXhYbC1SbVI1c01uSkJ5NG5DcUlydVoxVU1IZHdoNHBZdVh1T1BqRXItSzd3SDVlVUhHRDJnSXZNdFVVU1BrZkhD?oc=5",
+      "date": "2026-12-17T08:00:00+00:00",
+      "description": "The path to an AI-native SDLC: where and how to start &nbsp;&nbsp; claude.com",
+      "image": "",
+      "source": "Anthropic / Claude",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Claude",
+        "Anthropic"
+      ]
+    },
+    {
+      "title": "Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeEFFbzRqb09EWHE3b082SFlrcjJHb3FqVHNkbFlrZHJwZ2RrMzZ6ZE02LVk4SnlqMnQ4a0JxTm40SkVRbHpRU253QndKRW5TM1lmUnVYQXMxU1Q4Zjc2bGh3cTFrRllrT21ScWVoWXp5bGRoc0pMRk51a2ZnQVEteWpVTHJJcXZpX0NRQWo5RGVHdEF5SEdIU0pJUTFxODBO?oc=5",
+      "date": "2026-12-17T08:00:00+00:00",
+      "description": "Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers &nbsp;&nbsp; claude.com",
+      "image": "",
+      "source": "Anthropic / Claude",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Claude",
+        "Anthropic"
+      ]
+    },
+    {
+      "title": "Talk instead of type with Claude in more apps and languages",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE80LUFQNTNuV2phSlk0OTdnYUlGelZrTEFBbGFWdU9GZFV0MU9wdFN2aXNoUWtYNWJYM25JaW9ZcVUzLVh5TWV6NklyQTFiX0lSUXN4cWlsN0w2LUlfc2x5eFd5bjNreElLVWc?oc=5",
+      "date": "2026-12-17T08:00:00+00:00",
+      "description": "Talk instead of type with Claude in more apps and languages &nbsp;&nbsp; claude.com",
+      "image": "",
+      "source": "Anthropic / Claude",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Claude",
+        "Anthropic"
+      ]
+    },
+    {
       "title": "PerfectTed is making AI everyone’s advantage",
       "link": "https://openai.com/business/customer-stories/perfectted",
       "date": "2026-12-17T00:00:00+00:00",
@@ -1658,34 +1756,6 @@
       "tags": [
         "AI",
         "Open Source"
-      ]
-    },
-    {
-      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-      "date": "2026-12-16T20:03:38+00:00",
-      "description": "",
-      "image": "",
-      "source": "Google DeepMind",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Research",
-        "Google"
-      ]
-    },
-    {
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-      "date": "2026-12-16T16:00:35+00:00",
-      "description": "",
-      "image": "",
-      "source": "Google DeepMind",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Research",
-        "Google"
       ]
     },
     {
@@ -1758,6 +1828,48 @@
       ]
     },
     {
+      "title": "How the Claude Code team uses Artifacts",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNXIzZ0dIcFRjdFd3TVJELWppOVN1a1ZPQlRSY19NTy1ubjZFd3JRVGhZTzJsOFctOExERUFoLXRUQ3FGOW95dlNDZHJCTUFtMGxHbzVEZUU5eTBzOE1Sd1FCNy1BX016dXFQUGkxX0I1QkdJUDFWRlNWTzh4ejBnWV8yUQ?oc=5",
+      "date": "2026-12-16T08:00:00+00:00",
+      "description": "How the Claude Code team uses Artifacts &nbsp;&nbsp; claude.com",
+      "image": "",
+      "source": "Anthropic / Claude",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Claude",
+        "Anthropic"
+      ]
+    },
+    {
+      "title": "Let users sign up and connect to your plugin with their Claude account",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBfOU8tMmcxMUZVLUIyVEptQ2F3MVpPZ2xEanF0ck5vekVudW5sUkhqTmRodUp3N0NmZ3JpM2wtN1dDeTFmcng3YVV3X0FNSXdrd0U5c2hQa2Y4ZU9UaTEyM2k3eEYwVnhncUNrMDc3eklJR1pBcVc1djNKUW1mQQ?oc=5",
+      "date": "2026-12-16T08:00:00+00:00",
+      "description": "Let users sign up and connect to your plugin with their Claude account &nbsp;&nbsp; claude.com",
+      "image": "",
+      "source": "Anthropic / Claude",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Claude",
+        "Anthropic"
+      ]
+    },
+    {
+      "title": "Advancing Claude for Microsoft 365",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9uX25icU5MQWdKZFNpR1dSMS1wajNyUExHRVhnOGRZdnFCYkxJaHlOdmVTVW1NSWQ5WU1OSGc2TnJRSlNqLU1yU29FdXRWbHUycDZfTDdZUF9rd0Qxb0Vfb3BPcUxSZ2Y0eURDX0U0Vm9qaExqQVZNaDBTeUxRUQ?oc=5",
+      "date": "2026-12-16T08:00:00+00:00",
+      "description": "Advancing Claude for Microsoft 365 &nbsp;&nbsp; claude.com",
+      "image": "",
+      "source": "Anthropic / Claude",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Claude",
+        "Anthropic"
+      ]
+    },
+    {
       "title": "How Deutsche Telekom turns conversation into connection",
       "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
       "date": "2026-12-16T00:00:00+00:00",
@@ -1797,20 +1909,6 @@
       ]
     },
     {
-      "title": "Lyria 4: Evolving music generation into co-production",
-      "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
-      "date": "2026-12-15T18:01:30+00:00",
-      "description": "",
-      "image": "",
-      "source": "Google DeepMind",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Research",
-        "Google"
-      ]
-    },
-    {
       "title": "The judgement bubble",
       "link": "https://openai.com/index/the-judgement-bubble",
       "date": "2026-12-15T18:00:00+00:00",
@@ -1847,20 +1945,6 @@
       "tags": [
         "AI",
         "Gemini",
-        "Google"
-      ]
-    },
-    {
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-      "date": "2026-12-15T17:53:30+00:00",
-      "description": "",
-      "image": "",
-      "source": "Google DeepMind",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Research",
         "Google"
       ]
     },
@@ -1933,20 +2017,6 @@
       ]
     },
     {
-      "title": "Gemini Decision 2: A frontier decision model",
-      "link": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-      "date": "2026-12-15T09:55:26+00:00",
-      "description": "",
-      "image": "",
-      "source": "Google DeepMind",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Research",
-        "Google"
-      ]
-    },
-    {
       "title": "AI taught robots to think. Now they need to learn to move.",
       "link": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
       "date": "2026-12-15T08:24:23+00:00",
@@ -1971,6 +2041,34 @@
       "tags": [
         "AI",
         "OpenAI"
+      ]
+    },
+    {
+      "title": "Disrupting a deceptive recruitment operation",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1BRDZHb0E4X2VLY1lYM0RIRlZpYmtJV1VFeVJNcnRZdHlZV3AyWWRjWTFSeWFnWDFHSFlnbENNbzFnZ2ZYTjNIUzF0am40U0hIMmJmby1JN19yb1p1b1J3aFNzYmNVLTc4T2UtLVprV0xLZ1lzQnBweVRn?oc=5",
+      "date": "2026-12-15T08:00:00+00:00",
+      "description": "Disrupting a deceptive recruitment operation &nbsp;&nbsp; Anthropic",
+      "image": "",
+      "source": "Anthropic / Claude",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Claude",
+        "Anthropic"
+      ]
+    },
+    {
+      "title": "Making Claude Science easier to use and share",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONEVza0NaaXZZWndxWVdBSlFpUEc1TTJHNEJpaVJVM00zZXVnZUNJaXNGazg4bmQyLUhKb09lVGZrNmE2MllYRm9rdGZrQlNxMUY2aDJBakJXWU5Bem5TYWZNTjVBM1RkZHJYN04yTDhnWC1ZS0drd1pMZmYyNElWQm9n?oc=5",
+      "date": "2026-12-15T08:00:00+00:00",
+      "description": "Making Claude Science easier to use and share &nbsp;&nbsp; claude.com",
+      "image": "",
+      "source": "Anthropic / Claude",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Claude",
+        "Anthropic"
       ]
     },
     {
@@ -2052,6 +2150,20 @@
       ]
     },
     {
+      "title": "Introducing a model router for Claude Enterprise",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9naHBBNkF6TDJwMTBVRGtyN000U1FIZks0VklkUVpxcFNubkgyNTVLVm92SkhMcXBuQ1hjbkhRbV9QU1pSWTIxLVJ0RGpwbG8xdXZ6QkVDbllONmc5NEVNb2dXcnp6UQ?oc=5",
+      "date": "2026-12-14T17:04:48+00:00",
+      "description": "Introducing a model router for Claude Enterprise &nbsp;&nbsp; claude.com",
+      "image": "",
+      "source": "Anthropic / Claude",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Claude",
+        "Anthropic"
+      ]
+    },
+    {
       "title": "Small model edits can remove AI refusal behavior, but a training-based defense persists",
       "link": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
       "date": "2026-12-14T17:01:03+00:00",
@@ -2089,6 +2201,48 @@
       "tags": [
         "AI",
         "OpenAI"
+      ]
+    },
+    {
+      "title": "Make your own phone widgets with Claude",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9CWGhseTJRVlNwLTBrbDRNUGVfbFZqeG5nTkNjSlE0TGJGM2RxZU9DX2NyOGpTaUVzcnNXV1VKMzJKel8wWHBDV2pRWXp3cnJBcXdoZ2tITzZPMVBXNUVN?oc=5",
+      "date": "2026-12-14T08:00:00+00:00",
+      "description": "Make your own phone widgets with Claude &nbsp;&nbsp; claude.com",
+      "image": "",
+      "source": "Anthropic / Claude",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Claude",
+        "Anthropic"
+      ]
+    },
+    {
+      "title": "Don't let infrastructure slow down your agent build",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQUk3TTN1V2RDVnBuM1E2aHlLYS16UU5YMV85a0Ftd3RGbjBHYmVWa1dVemdmNDRHaWNVOXNGOFdhUzE0VTZXSHJ5NTNXV09vQk9LSEhtT0dGaDQxbldiTzNjV282QlRsdHZWTEVYcUM1Vi03WEIzWHpQSUNkQ3FTVEdQLVhmVWZ3a1BOZU9zZ1FiQQ?oc=5",
+      "date": "2026-12-14T08:00:00+00:00",
+      "description": "Don't let infrastructure slow down your agent build &nbsp;&nbsp; claude.com",
+      "image": "",
+      "source": "Anthropic / Claude",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Claude",
+        "Anthropic"
+      ]
+    },
+    {
+      "title": "Introducing the reseller program for the Claude Partner Network",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB0OGlZT0hfQkk4ZEtRV3JMcFRsWHlLWHRBZEVPR2hTMDJscEZkOGwzd2puZW5PWVVqTzlkd3BnY0c5UjFTOXVsd0xZNDRKOHQxWVU2M0xmS0hIWUM2YzJseHkyanFmVFdqTlRXSWtDVkM5TF9s?oc=5",
+      "date": "2026-12-14T08:00:00+00:00",
+      "description": "Introducing the reseller program for the Claude Partner Network &nbsp;&nbsp; claude.com",
+      "image": "",
+      "source": "Anthropic / Claude",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Claude",
+        "Anthropic"
       ]
     },
     {
@@ -2144,17 +2298,17 @@
       ]
     },
     {
-      "title": "Easing power grid congestion",
-      "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-      "date": "2026-12-11T14:59:34+00:00",
-      "description": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
-      "image": "https://lh3.googleusercontent.com/l4xAyNdFqTvf7Gq0-vFFb9rOxZsT83EKtwMwrEHPJZ6lWW6tN64FrGiY75EouIScIGGzc34TLs6oUc65zE5BBb4uKSbocqsRCK16hE8mypUIeQlK2w=w528-h297-n-nu-rw-lo",
-      "source": "Google DeepMind",
+      "title": "Giving defenders the advantage in the AI transition",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVmxCaXd5NzRZMnRpZnk4UUxub3cxakMwUWtsVzBoYTlURlpYWTJ0X0FiWEV4UkJMckh6blQ5R1BuRnMxWlNhYkREWmlfSHlyU2J2OVU2d0FEUUMxNjBWUVhsbHFLZHlVYjhnTnZPbjFoNngtYWxEcjRyM24wUVFvdVN4dDNIRDNuZDRUZm0tV1VhSUU?oc=5",
+      "date": "2026-12-11T08:00:00+00:00",
+      "description": "Giving defenders the advantage in the AI transition &nbsp;&nbsp; claude.com",
+      "image": "",
+      "source": "Anthropic / Claude",
       "category": "AI",
       "tags": [
         "AI",
-        "Research",
-        "Google"
+        "Claude",
+        "Anthropic"
       ]
     },
     {
@@ -2208,20 +2362,6 @@
       "tags": [
         "AI",
         "Open Source"
-      ]
-    },
-    {
-      "title": "Accurate, robust transcription for real-world audio",
-      "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-      "date": "2026-12-10T17:06:40+00:00",
-      "description": "",
-      "image": "",
-      "source": "Google DeepMind",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Research",
-        "Google"
       ]
     },
     {
@@ -2307,20 +2447,6 @@
       ]
     },
     {
-      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-      "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-      "date": "2026-12-10T13:59:25+00:00",
-      "description": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
-      "image": "https://lh3.googleusercontent.com/LRLxiEEuPLUDi2M9RN3Q4FlHLiiT5Fkopb62MESMICuaWPtGDEUdUjohML21wO36hzHdNdfTA8vxArYGFdCyhapMLVnrc-hiOB4Eu9Xzs0WsHeIdOaE=w528-h297-n-nu-rw-lo",
-      "source": "Google DeepMind",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Research",
-        "Google"
-      ]
-    },
-    {
       "title": "Additional privacy information for Australian users",
       "link": "https://openai.com/policies/au-privacy-information",
       "date": "2026-12-10T12:00:00+00:00",
@@ -2357,6 +2483,34 @@
       "tags": [
         "AI",
         "OpenAI"
+      ]
+    },
+    {
+      "title": "Work has a new rhythm with Claude Duet",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5jeTF5NDdZZEZPYlBoZnNKeFk2X3pGSGdJamFnb3JIOXlHWjRyZGVub3F1YmplN1FFRlBDZDB3X1NxT2hURTV3ZVBwMnU1WDRDRTg3OW9qX2pLUHZBZWVLNVVPU1RadGdWdVdfODlXbHQyeDQ?oc=5",
+      "date": "2026-12-10T08:00:00+00:00",
+      "description": "Work has a new rhythm with Claude Duet &nbsp;&nbsp; claude.com",
+      "image": "",
+      "source": "Anthropic / Claude",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Claude",
+        "Anthropic"
+      ]
+    },
+    {
+      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOdEdsZW1BSXl4bmx1UDQzN3NLUzJMNDN0TElXdkIxUXRIczFSM1daSmhKOGw5U2JxZEZJNW0tM2Vxb2xNd0hPbXAxWTdZLUYzS0VON1p3aUpVUWRHWE0w?oc=5",
+      "date": "2026-12-10T08:00:00+00:00",
+      "description": "Updating the alignment and AI R&D risk assessments from our August Risk Report &nbsp;&nbsp; Anthropic",
+      "image": "",
+      "source": "Anthropic / Claude",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Claude",
+        "Anthropic"
       ]
     },
     {
@@ -2452,6 +2606,20 @@
       ]
     },
     {
+      "title": "Claude Enterprise supports Microsoft Purview sensitivity labels (MIP)",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1mb1BQT1dYWXpSaHF6NExiR2JsemxzT2ZrY0dKNU10ejd0Y01WRFFNU3IzZGpXMmlyRGVYbjFHR0Q3SU16RU9OUGF3bEFGT1NPOENrX3k5S0loend6bTNDRHhsRzBOZnhRQnRLYUhDeGhMdnVoRU96ZjhsczRybVU?oc=5",
+      "date": "2026-12-09T17:12:32+00:00",
+      "description": "Claude Enterprise supports Microsoft Purview sensitivity labels (MIP) &nbsp;&nbsp; claude.com",
+      "image": "",
+      "source": "Anthropic / Claude",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Claude",
+        "Anthropic"
+      ]
+    },
+    {
       "title": "We’re co-designing an AI research assistant for policymakers.",
       "link": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
       "date": "2026-12-09T17:00:00+00:00",
@@ -2489,6 +2657,34 @@
       "tags": [
         "AI",
         "OpenAI"
+      ]
+    },
+    {
+      "title": "Find and build on artifacts your coworkers share",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Pcm1Tc29Fb1dZdjhQbE91TUR1bzBxM3pGdkpaSTlOak9oVC1TRE5IQUU3MVlCVmxMOS1xeXhDU0xELW5XcWdaRzYzR3R3Tm1JeTdPODRwM2hDekFTUWN1VzZLLWxCUQ?oc=5",
+      "date": "2026-12-09T08:00:00+00:00",
+      "description": "Find and build on artifacts your coworkers share &nbsp;&nbsp; claude.com",
+      "image": "",
+      "source": "Anthropic / Claude",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Claude",
+        "Anthropic"
+      ]
+    },
+    {
+      "title": "Keep agents working while they wait for tools",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBiMEYwaDhveWtQSDNtZnJtTXhRNVBmU3gxeThXby02NGFYR05TbFhNOUlUTWVYZ1ZZUjBKQ05YcU9TeTUyTFdHNnp6TTlNalB4WkItQm5CdC1xUXZJYWc?oc=5",
+      "date": "2026-12-09T08:00:00+00:00",
+      "description": "Keep agents working while they wait for tools &nbsp;&nbsp; claude.com",
+      "image": "",
+      "source": "Anthropic / Claude",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Claude",
+        "Anthropic"
       ]
     },
     {
@@ -2559,34 +2755,6 @@
       ]
     },
     {
-      "title": "Introducing Gemini Helium",
-      "link": "https://deepmind.google/blog/introducing-gemini-helium/",
-      "date": "2026-12-08T14:20:38+00:00",
-      "description": "",
-      "image": "",
-      "source": "Google DeepMind",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Research",
-        "Google"
-      ]
-    },
-    {
-      "title": "Nano Banana 3 brings precise creative control to your images",
-      "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
-      "date": "2026-12-08T14:20:38+00:00",
-      "description": "",
-      "image": "",
-      "source": "Google DeepMind",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Research",
-        "Google"
-      ]
-    },
-    {
       "title": "Perplexity builds and secures AI search with Codex and Daybreak",
       "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
       "date": "2026-12-08T08:00:00+00:00",
@@ -2597,6 +2765,48 @@
       "tags": [
         "AI",
         "OpenAI"
+      ]
+    },
+    {
+      "title": "Bringing QuickBooks Financial Platform into Claude",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1LQXRKazBJRGdFcjM3YklvUXo1dy00UlhlZEpvclFjeEhqeTEwMEZYTTBBNnVJZVJnZXZtMjJ6ZmtNYURwNWZfMEN4OHZXdnIyQXZkN2x2NjdWOHBPeFhkZkI3YjdHV1pFdnVaWHJBSkd1M2c?oc=5",
+      "date": "2026-12-08T08:00:00+00:00",
+      "description": "Bringing QuickBooks Financial Platform into Claude &nbsp;&nbsp; claude.com",
+      "image": "",
+      "source": "Anthropic / Claude",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Claude",
+        "Anthropic"
+      ]
+    },
+    {
+      "title": "Claude Tag is now generally available in Slack",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPYUZRTnlNS2RmTWMwUGFHZ3RBVGQzdjhFNDlsV29oc0I3TS1YZGNvVXBKNWNtbnItZVV6S0RNODhpbkpELUFYWHlpZ2ZPajVJYkUwb3FYeTNENUxKdkxvOEtfdDk4c1dJXzhjTmEwQWRTTDZ4TExPRWRuZ2I3ZThwdDFRaw?oc=5",
+      "date": "2026-12-08T08:00:00+00:00",
+      "description": "Claude Tag is now generally available in Slack &nbsp;&nbsp; claude.com",
+      "image": "",
+      "source": "Anthropic / Claude",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Claude",
+        "Anthropic"
+      ]
+    },
+    {
+      "title": "Workload Authorization Grant: an open standard for secure agent access",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9Td0tpaUF5bm95MXU4Y193d2dTVU9tajZJVnJJWWpCeXoxT0VhNUV3T2stX3ZwZllFamZVbUJrMGVVdThCR3JNQWpiQjhrWWhLRnQ4RWtHQ0hrWks0T0E4VmVtRFJvRGdQVzl1S1hBN0tzYW9z?oc=5",
+      "date": "2026-12-08T08:00:00+00:00",
+      "description": "Workload Authorization Grant: an open standard for secure agent access &nbsp;&nbsp; claude.com",
+      "image": "",
+      "source": "Anthropic / Claude",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Claude",
+        "Anthropic"
       ]
     },
     {
@@ -2652,6 +2862,20 @@
       ]
     },
     {
+      "title": "How Anthropic's engineers turn ideas into AI agents",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWTU4VDRjMzlrM1BZaS1XampKQWw0UHN1enM5b2pURl9RN01kREFwaVhteGE2NG4tM08wMERhQ0pPbXJuTWg2TnJDZlFXVVJJbkZzcGtQWnU4Nk84YkxpS1lBX2VMV1JGclRhY0U4djh4bzNucm81YzdMZjFsNThrTHNZNUZDcWJqRWF6UDRpVmtHQQ?oc=5",
+      "date": "2026-12-07T08:00:00+00:00",
+      "description": "How Anthropic's engineers turn ideas into AI agents &nbsp;&nbsp; claude.com",
+      "image": "",
+      "source": "Anthropic / Claude",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Claude",
+        "Anthropic"
+      ]
+    },
+    {
       "title": "Harness Adapters for All, Now!",
       "link": "https://huggingface.co/blog/harness-adapters-for-all",
       "date": "2026-12-07T00:00:00+00:00",
@@ -2675,6 +2899,20 @@
       "tags": [
         "AI",
         "OpenAI"
+      ]
+    },
+    {
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE90X09tUXlQQnU2emdNdXcycE5xWHVBTDV3aWdtZ1o2VWcxWTVGSk4tTnphU2ltTVVBZmZWbnlraGdSRTdyelNvTEd0M0ZhelpONmVRaHl3alkxUmpmS3p2WUNYQlB5VGZhVkFB?oc=5",
+      "date": "2026-12-05T08:00:00+00:00",
+      "description": "Joint statement from Anthropic and OpenAI on recent advances in cryptography &nbsp;&nbsp; Anthropic",
+      "image": "",
+      "source": "Anthropic / Claude",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Claude",
+        "Anthropic"
       ]
     },
     {
@@ -2821,6 +3059,20 @@
       ]
     },
     {
+      "title": "Understanding the business value of Claude Code",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVDZBcUJXdEppQ3dad19SZUhjRU1ZNDVZMWdhbllCX2pYaVhyUXJ4ZnBWYU1leVU5MnBaOXQtenc1WmxhRXhURWxRbG8xbFdyVVRKM0pQWkhGSUNZSjJEdlVMVzVqRXJtNjlwdnRRNmtFUWFNZm9VZkpDUE1KNjhWMTBGalRYa0tlbFNZQU5R?oc=5",
+      "date": "2026-12-03T08:00:00+00:00",
+      "description": "Understanding the business value of Claude Code &nbsp;&nbsp; claude.com",
+      "image": "",
+      "source": "Anthropic / Claude",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Claude",
+        "Anthropic"
+      ]
+    },
+    {
       "title": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
       "link": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
       "date": "2026-12-02T21:58:18+00:00",
@@ -2909,6 +3161,62 @@
       "tags": [
         "AI",
         "OpenAI"
+      ]
+    },
+    {
+      "title": "Claude Managed Agents for Amazon Bedrock is now available in public preview",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcFdXcExLVFNvVEhDcU9EYXpVc25mTUxvR21IbS1HYmF4Z0J4ZDlKUnhsQi00dHJBNzlHX2IzajUzNURxOGN2TlFqdThSdEFRT2JDRGlCM3RGbTZ2QzQwaDVHakpOalRHWUxIX0NBcWF5V1NWZ19RYi1BRVBTeXhMNS1JNjA?oc=5",
+      "date": "2026-12-02T08:00:00+00:00",
+      "description": "Claude Managed Agents for Amazon Bedrock is now available in public preview &nbsp;&nbsp; claude.com",
+      "image": "",
+      "source": "Anthropic / Claude",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Claude",
+        "Anthropic"
+      ]
+    },
+    {
+      "title": "New ways to build with Claude on AWS",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9HY09ZT0xDZEpWcjlpTjAzVElxcG1jUzhLb3BoYUx2YnJmRTgzd2tDWFFldU9wRkhkMUpRX09xSVpHWTVPb3lxTDVOSGdsMmhNaGxrUE43QkhpX1hwZ0otTS1nOGdfMnpCV19UM1dJODV2aGMyVHpoMXFyRFZ2OEE?oc=5",
+      "date": "2026-12-02T08:00:00+00:00",
+      "description": "New ways to build with Claude on AWS &nbsp;&nbsp; claude.com",
+      "image": "",
+      "source": "Anthropic / Claude",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Claude",
+        "Anthropic"
+      ]
+    },
+    {
+      "title": "Run Claude on premises via AWS AI Factories",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaUVyb0xMdXdxQTY4cm9tVGFsR3N6QjlZTTM5WTV4ZmVjNmtnYmNqQ3VWT0FGTmRFVzVwcnUzSFFXS2N0bmxSUnFUVUdnc2dsRWRXay1mS0pfWXhKRUxiTU1xc2VBRXBPTlJEbXBQSkt6Zjg4eVpmdDZCSGM4OXcyUi1WMXpQS3pO?oc=5",
+      "date": "2026-12-02T08:00:00+00:00",
+      "description": "Run Claude on premises via AWS AI Factories &nbsp;&nbsp; claude.com",
+      "image": "",
+      "source": "Anthropic / Claude",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Claude",
+        "Anthropic"
+      ]
+    },
+    {
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBpVDM3YUpPdzNMNnQxZEFFZUh6TDN4X254UGZuQUYwLWFiZk9SRUgwTHkxczJKeTh6ZnpKRkhNNmNvWk9xTWdsb0UxTjFNNTVjVVNMcVZnempLR1JiN1JLRzY1M3JtR3VIOUVMZE1ScngwLUpJWEpFOHZuNEY?oc=5",
+      "date": "2026-12-02T08:00:00+00:00",
+      "description": "Joint statement on transition to post-quantum cryptography &nbsp;&nbsp; Anthropic",
+      "image": "",
+      "source": "Anthropic / Claude",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Claude",
+        "Anthropic"
       ]
     },
     {
@@ -3055,34 +3363,6 @@
       ]
     },
     {
-      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-      "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-      "date": "2026-12-01T17:01:46+00:00",
-      "description": "",
-      "image": "",
-      "source": "Google DeepMind",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Research",
-        "Google"
-      ]
-    },
-    {
-      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
-      "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-      "date": "2026-12-01T16:58:29+00:00",
-      "description": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
-      "image": "https://lh3.googleusercontent.com/ekkQ6Btl85pQ3igeIjWSa4QxXw_zZDmP_UCzT1wPNQvevAb7eyrgl2BEeUK31HvN0ElX1H8kiDADcz26CslS_kvoa3t30JLB9fGhxL3eOk5wQ7pV3g=w528-h297-n-nu-rw-lo",
-      "source": "Google DeepMind",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Research",
-        "Google"
-      ]
-    },
-    {
       "title": "OpenAI and AWS expand partnership at re:Invent",
       "link": "https://openai.com/index/openai-aws-reinvent-2026",
       "date": "2026-12-01T16:30:00+00:00",
@@ -3093,270 +3373,6 @@
       "tags": [
         "AI",
         "OpenAI"
-      ]
-    },
-    {
-      "title": "Voxtral Transcribe 3: Under the hood.",
-      "link": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/",
-      "date": "2026-12-01T12:00:23+00:00",
-      "description": "Voxtral Transcribe 3 achieves state-of-the-art transcription and diarization with support for more than 50 languages. It provides fast, accurate and realtime transcriptions to a global audience.",
-      "image": "",
-      "source": "Mistral AI",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Models"
-      ]
-    },
-    {
-      "title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
-      "link": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
-      "date": "2026-12-01T10:00:52+00:00",
-      "description": "Wireless networks are built to connect devices, but the same signals can also help them understand the physical world. NVIDIA Aerial Sense, a new open source portfolio announced today, extracts information from 5G and in future 6G signals to detect, track and locate objects without dedicated radar hardware. Aerial Sense includes software, developer tools, datasets [&#8230;]",
-      "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/NVIDIA-Wireless-Networks-Physical-AI.jpg",
-      "source": "NVIDIA",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Technology"
-      ]
-    },
-    {
-      "title": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
-      "link": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
-      "date": "2026-12-01T10:00:47+00:00",
-      "description": "Satellite data helps communities detect wildfires, monitor crops and respond to disasters, but turning observations into actionable insights can take hours or days, delaying response and potentially putting lives at risk. NVIDIA GeoNeMo is a new open toolkit that helps developers build geospatial foundation models and agents to speed satellite data analysis across ground and [&#8230;]",
-      "image": "https://blogs.nvidia.com/wp-content/uploads/2026/11/gtc-dc-geonemo.jpeg",
-      "source": "NVIDIA",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Technology"
-      ]
-    },
-    {
-      "title": "NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources",
-      "link": "https://blogs.nvidia.com/blog/genesis-mission-fusion-research/",
-      "date": "2026-12-01T10:00:31+00:00",
-      "description": "Fusion could become a new source of abundant energy, but harnessing it requires scientists to understand and control some of the most extreme conditions on Earth. To accelerate the calculations behind fusion research, NVIDIA is introducing cuPlasma, a new NVIDIA CUDA-X library for simulating how plasma responds to magnetic fields and radiation. It’s being developed [&#8230;]",
-      "image": "https://blogs.nvidia.com/wp-content/uploads/2026/11/ai-for-science-blog-fusion-corp-blog-1920x1080-6002173.jpg",
-      "source": "NVIDIA",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Technology"
-      ]
-    },
-    {
-      "title": "How to be heard within the AI search conversation",
-      "link": "https://developers.google.com/search/blog/2026/12/the-ai-search-conversation",
-      "date": "2026-12-01T00:00:00+00:00",
-      "description": "As the way people are searching changes, we know website owners, businesses, creators and others are wondering what new things they should be doing to succeed in Google Search and its AI features. Our generative AI search features (such as AI Overviews and AI Mode) are built on our core Search ranking and quality systems, so the SEO guidance we&#39;ve given over the years remains valid.",
-      "image": "",
-      "source": "Google Search Central",
-      "category": "SEO",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
-      "title": "Deeper insights into your Search generative AI and property group performance in Search Console",
-      "link": "https://developers.google.com/search/blog/2026/12/search-generative-ai-insights",
-      "date": "2026-12-01T00:00:00+00:00",
-      "description": "With AI in Search, people are bringing more nuanced and specific questions to Google, while increasingly seeking out content across a range of media formats and from sources they trust. To help publishers, brands, and creators get discovered, we have been building new reporting tools in Search Console that provide clearer visibility into how people find their content on Google Search.",
-      "image": "https://developers.google.com/search/blog/images/query-groups-closeup.png",
-      "source": "Google Search Central",
-      "category": "SEO",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
-      "title": "State of Open Source on Hugging Face: Fall 2026",
-      "link": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-      "date": "2026-11-30T22:15:02+00:00",
-      "description": "",
-      "image": "",
-      "source": "Hugging Face",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Open Source"
-      ]
-    },
-    {
-      "title": "Forgotten, or just hidden? Stress testing how AI models unlearn",
-      "link": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/",
-      "date": "2026-11-30T17:00:54+00:00",
-      "description": "When AI “forgets,” is the information really gone? Standard tests can suggest an AI model has successfully forgotten specific information. A controlled Microsoft Research study found a different picture when researchers changed the questions and used strategic prompts. The findings point to a gap between looking like information is forgotten and making it resistant to recovery. The post Forgotten, or just hidden? Stress testing how AI models unlearn appeared first on Microsoft Research .",
-      "image": "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/11/ForgottenHidden-BlogHeroFeature-1400x788-1-1024x576.png",
-      "source": "Microsoft Research",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Research",
-        "Microsoft"
-      ]
-    },
-    {
-      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-      "link": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-      "date": "2026-11-30T15:10:01+00:00",
-      "description": "",
-      "image": "",
-      "source": "Hugging Face",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Open Source"
-      ]
-    },
-    {
-      "title": "Introducing Mistral Multimodal Embed",
-      "link": "https://mistral.ai/news/mistral-multimodal-embed/",
-      "date": "2026-11-30T12:00:18+00:00",
-      "description": "Clipstral is Mistral's 1.2B open-weight multimodal embedding model unifying images, videos and multilingual text, with fast, flexible deployment.",
-      "image": "",
-      "source": "Mistral AI",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Models"
-      ]
-    },
-    {
-      "title": "Edge AI in wonderland",
-      "link": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
-      "date": "2026-11-30T11:16:32+00:00",
-      "description": "",
-      "image": "",
-      "source": "Hugging Face",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Open Source"
-      ]
-    },
-    {
-      "title": "Netomi unlocks the agentic web for the enterprise",
-      "link": "https://openai.com/business/customer-stories/netomi-2026",
-      "date": "2026-11-30T08:00:00+00:00",
-      "description": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
-      "image": "",
-      "source": "OpenAI",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "OpenAI"
-      ]
-    },
-    {
-      "title": "People must remain in control of the future",
-      "link": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-      "date": "2026-11-30T00:00:00+00:00",
-      "description": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
-      "image": "",
-      "source": "OpenAI",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "OpenAI"
-      ]
-    },
-    {
-      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
-      "link": "https://openai.com/business/customer-stories/smart-biz-it-dots",
-      "date": "2026-11-30T00:00:00+00:00",
-      "description": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
-      "image": "",
-      "source": "OpenAI",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "OpenAI"
-      ]
-    },
-    {
-      "title": "Evaluating agents entirely on the Hub",
-      "link": "https://huggingface.co/blog/agent-evals-on-the-hub",
-      "date": "2026-11-28T00:00:00+00:00",
-      "description": "",
-      "image": "",
-      "source": "Hugging Face",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Open Source"
-      ]
-    },
-    {
-      "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-      "link": "https://huggingface.co/blog/video-trainium3",
-      "date": "2026-11-27T00:00:00+00:00",
-      "description": "",
-      "image": "",
-      "source": "Hugging Face",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Open Source"
-      ]
-    },
-    {
-      "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-      "link": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-      "date": "2026-11-26T11:37:17+00:00",
-      "description": "",
-      "image": "",
-      "source": "Hugging Face",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Open Source"
-      ]
-    },
-    {
-      "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
-      "link": "https://huggingface.co/blog/training-swarms",
-      "date": "2026-11-26T00:00:00+00:00",
-      "description": "",
-      "image": "",
-      "source": "Hugging Face",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Open Source"
-      ]
-    },
-    {
-      "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
-      "link": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
-      "date": "2026-11-25T00:00:00+00:00",
-      "description": "",
-      "image": "",
-      "source": "Hugging Face",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Open Source"
-      ]
-    },
-    {
-      "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
-      "link": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
-      "date": "2026-11-24T13:07:53+00:00",
-      "description": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
-      "image": "https://lh3.googleusercontent.com/CtAfS_JWygw2R9cuDNty3xd0S4WFRzVew1vtNDiPaN1ZOGa88hCwTiCLxtgCtpSFER2t3jFO-moRkPnQYPjXziNgMvKHVc0wkOkzBTdGRoOYL3Ld=w528-h297-n-nu-rw-lo",
-      "source": "Google DeepMind",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Research",
-        "Google"
       ]
     }
   ],
@@ -3408,17 +3424,18 @@
     {
       "name": "Anthropic / Claude",
       "category": "AI",
-      "ok": false,
-      "count": 0,
-      "method": "RSS/fallback",
-      "error": "RSS: HTTP Error 404: Not Found | Google News: HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "count": 100,
+      "method": "Google News",
+      "fallback": true
     },
     {
       "name": "Google DeepMind",
       "category": "AI",
-      "ok": true,
-      "count": 100,
-      "method": "RSS"
+      "ok": false,
+      "count": 0,
+      "method": "RSS/fallback",
+      "error": "RSS: not well-formed (invalid token): line 1, column 0"
     },
     {
       "name": "Hugging Face",
@@ -3479,7 +3496,7 @@
     }
   ],
   "summary": {
-    "SEO": 40,
-    "AI": 210
+    "SEO": 38,
+    "AI": 212
   }
 }
