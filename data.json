@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T03:00:31.648662+00:00",
+  "updatedAt": "2026-12-30T10:39:17.235295+00:00",
   "items": [
     {
       "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
@@ -293,7 +293,7 @@
     },
     {
       "title": "Top 10 PPC expert columns of 2026",
-      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3473ba142d42f48c6a5ef5ca5d3263&url=https%3a%2f%2fsearchengineland.com%2ftop-ppc-expert-columns-2026-504654&c=15906003129997797030&mkt=en-us",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b34df41a3cb4eefbebf00de88467174&url=https%3a%2f%2fsearchengineland.com%2ftop-ppc-expert-columns-2026-504654&c=15906003129997797030&mkt=en-us",
       "date": "2026-12-29T00:00:00+00:00",
       "description": "ChatGPT ads, Google AI Max, Claude Skills, and more. Discover which paid media strategies and insights attracted the most readers.",
       "image": "",
@@ -2142,10 +2142,10 @@
       ]
     },
     {
-      "title": "Making Claude Science easier to use and share",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONEVza0NaaXZZWndxWVdBSlFpUEc1TTJHNEJpaVJVM00zZXVnZUNJaXNGazg4bmQyLUhKb09lVGZrNmE2MllYRm9rdGZrQlNxMUY2aDJBakJXWU5Bem5TYWZNTjVBM1RkZHJYN04yTDhnWC1ZS0drd1pMZmYyNElWQm9n?oc=5",
+      "title": "Disrupting a deceptive recruitment operation",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1BRDZHb0E4X2VLY1lYM0RIRlZpYmtJV1VFeVJNcnRZdHlZV3AyWWRjWTFSeWFnWDFHSFlnbENNbzFnZ2ZYTjNIUzF0am40U0hIMmJmby1JN19yb1p1b1J3aFNzYmNVLTc4T2UtLVprV0xLZ1lzQnBweVRn?oc=5",
       "date": "2026-12-15T08:00:00+00:00",
-      "description": "Making Claude Science easier to use and share &nbsp;&nbsp; claude.com",
+      "description": "Disrupting a deceptive recruitment operation &nbsp;&nbsp; Anthropic",
       "image": "",
       "source": "Anthropic / Claude",
       "category": "AI",
@@ -2156,10 +2156,10 @@
       ]
     },
     {
-      "title": "Disrupting a deceptive recruitment operation",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1BRDZHb0E4X2VLY1lYM0RIRlZpYmtJV1VFeVJNcnRZdHlZV3AyWWRjWTFSeWFnWDFHSFlnbENNbzFnZ2ZYTjNIUzF0am40U0hIMmJmby1JN19yb1p1b1J3aFNzYmNVLTc4T2UtLVprV0xLZ1lzQnBweVRn?oc=5",
+      "title": "Making Claude Science easier to use and share",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONEVza0NaaXZZWndxWVdBSlFpUEc1TTJHNEJpaVJVM00zZXVnZUNJaXNGazg4bmQyLUhKb09lVGZrNmE2MllYRm9rdGZrQlNxMUY2aDJBakJXWU5Bem5TYWZNTjVBM1RkZHJYN04yTDhnWC1ZS0drd1pMZmYyNElWQm9n?oc=5",
       "date": "2026-12-15T08:00:00+00:00",
-      "description": "Disrupting a deceptive recruitment operation &nbsp;&nbsp; Anthropic",
+      "description": "Making Claude Science easier to use and share &nbsp;&nbsp; claude.com",
       "image": "",
       "source": "Anthropic / Claude",
       "category": "AI",
@@ -3332,20 +3332,6 @@
       ]
     },
     {
-      "title": "Joint statement on transition to post-quantum cryptography",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBpVDM3YUpPdzNMNnQxZEFFZUh6TDN4X254UGZuQUYwLWFiZk9SRUgwTHkxczJKeTh6ZnpKRkhNNmNvWk9xTWdsb0UxTjFNNTVjVVNMcVZnempLR1JiN1JLRzY1M3JtR3VIOUVMZE1ScngwLUpJWEpFOHZuNEY?oc=5",
-      "date": "2026-12-02T08:00:00+00:00",
-      "description": "Joint statement on transition to post-quantum cryptography &nbsp;&nbsp; Anthropic",
-      "image": "",
-      "source": "Anthropic / Claude",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Claude",
-        "Anthropic"
-      ]
-    },
-    {
       "title": "Claude Managed Agents for Amazon Bedrock is now available in public preview",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcFdXcExLVFNvVEhDcU9EYXpVc25mTUxvR21IbS1HYmF4Z0J4ZDlKUnhsQi00dHJBNzlHX2IzajUzNURxOGN2TlFqdThSdEFRT2JDRGlCM3RGbTZ2QzQwaDVHakpOalRHWUxIX0NBcWF5V1NWZ19RYi1BRVBTeXhMNS1JNjA?oc=5",
       "date": "2026-12-02T08:00:00+00:00",
@@ -3378,6 +3364,20 @@
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaUVyb0xMdXdxQTY4cm9tVGFsR3N6QjlZTTM5WTV4ZmVjNmtnYmNqQ3VWT0FGTmRFVzVwcnUzSFFXS2N0bmxSUnFUVUdnc2dsRWRXay1mS0pfWXhKRUxiTU1xc2VBRXBPTlJEbXBQSkt6Zjg4eVpmdDZCSGM4OXcyUi1WMXpQS3pO?oc=5",
       "date": "2026-12-02T08:00:00+00:00",
       "description": "Run Claude on premises via AWS AI Factories &nbsp;&nbsp; claude.com",
+      "image": "",
+      "source": "Anthropic / Claude",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Claude",
+        "Anthropic"
+      ]
+    },
+    {
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBpVDM3YUpPdzNMNnQxZEFFZUh6TDN4X254UGZuQUYwLWFiZk9SRUgwTHkxczJKeTh6ZnpKRkhNNmNvWk9xTWdsb0UxTjFNNTVjVVNMcVZnempLR1JiN1JLRzY1M3JtR3VIOUVMZE1ScngwLUpJWEpFOHZuNEY?oc=5",
+      "date": "2026-12-02T08:00:00+00:00",
+      "description": "Joint statement on transition to post-quantum cryptography &nbsp;&nbsp; Anthropic",
       "image": "",
       "source": "Anthropic / Claude",
       "category": "AI",
