@@ -1,6 +1,186 @@
 {
-  "updatedAt": "2026-12-31T12:14:53.815394+00:00",
+  "updatedAt": "2026-12-31T19:50:34.302821+00:00",
   "items": [
+    {
+      "title": "AI is coming up with math that even experts find strange",
+      "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "date": "2026-12-31T19:27:58+00:00",
+      "description": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+      "image": "https://techcrunch.com/wp-content/uploads/2021/10/GettyImages-1194975129.jpg?resize=1200,900",
+      "source": "TechCrunch AI",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Industry",
+        "News"
+      ]
+    },
+    {
+      "title": "Google New Year's Day 2027 Doodle",
+      "link": "https://www.seroundtable.com/new-years-day-2027-google-logo-42881.html",
+      "date": "2026-12-31T19:02:00+00:00",
+      "description": "Here is the New Year's Day 2027 Google Doodle that will go live on Google.com when the calendar flips over from 2026 to 2027. We already covered the Google New Year's Eve 2026 Doodle and here is the New Year's Day 2027 Google Doodle.",
+      "image": "https://images.seroundtable.com/new-years-day-2027-western-a-6753651837111390-2xa-rRwIAoud.gif",
+      "source": "Search Engine Roundtable",
+      "category": "SEO",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "date": "2026-12-31T18:30:00+00:00",
+      "description": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+      "image": "https://techcrunch.com/wp-content/uploads/2019/12/GettyImages-95927766-1.jpg?resize=1200,797",
+      "source": "TechCrunch AI",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Industry",
+        "News"
+      ]
+    },
+    {
+      "title": "Reduce block storage costs with Amazon EBS Adaptive Volumes and AWS Transform",
+      "link": "https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform/",
+      "date": "2026-12-31T17:56:15+00:00",
+      "description": "Amazon EBS Adaptive Volumes (gp3a and io2a) bill storage on the data you store, not the capacity you provision, so migrated volumes can keep their on-premises sizes without paying for empty space. AWS Transform recommends the right EBS volume type for each workload during a migration assessment and migrates it onto adaptive volumes.",
+      "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/24/ML-22375-1.png",
+      "source": "AWS Machine Learning",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Machine Learning",
+        "AWS"
+      ]
+    },
+    {
+      "title": "Top Google Ads Updates Of 2026 You Need To Revisit For 2027 via @sejournal, @brookeosmundson",
+      "link": "https://www.searchenginejournal.com/top-google-ads-updates-of-2026-you-need-to-revisit-for-2027/602039/",
+      "date": "2026-12-31T15:00:01+00:00",
+      "description": "Google Ads changed how live campaigns bid, spend, and match in 2026. Revisit the updates that matter most, and new controls to review before 2027. The post Top Google Ads Updates Of 2026 You Need To Revisit For 2027 appeared first on Search Engine Journal .",
+      "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-ads-update.webp",
+      "source": "Search Engine Journal",
+      "category": "SEO",
+      "tags": [
+        "SEO",
+        "AI Search"
+      ]
+    },
+    {
+      "title": "Daily Search Forum Recap: December 31, 2026",
+      "link": "https://www.seroundtable.com/recap-12-31-2026-42880.html",
+      "date": "2026-12-31T15:00:00+00:00",
+      "description": "Here is a recap of what happened in the search forums today...",
+      "image": "https://www.seroundtable.com/images/ser-feature-graphic-recap.png",
+      "source": "Search Engine Roundtable",
+      "category": "SEO",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "21 SEO Articles From 2026 Worth Reading Again – My Picks As Managing Editor via @sejournal, @theshelleywalsh",
+      "link": "https://www.searchenginejournal.com/top-reads-of-2026-you-should-read-again/601842/",
+      "date": "2026-12-31T13:00:57+00:00",
+      "description": "Shelley Walsh explains why she picked these 21 articles from 2026 and what you can take from each one into 2027. The post 21 SEO Articles From 2026 Worth Reading Again – My Picks As Managing Editor appeared first on Search Engine Journal .",
+      "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/seo-articles.webp",
+      "source": "Search Engine Journal",
+      "category": "SEO",
+      "tags": [
+        "SEO",
+        "AI Search"
+      ]
+    },
+    {
+      "title": "Google's John Mueller On Removing AI Content From Your Web Site",
+      "link": "https://www.seroundtable.com/google-ai-content-removal-42875.html",
+      "date": "2026-12-31T12:51:00+00:00",
+      "description": "John Mueller from Google provided advice on removing AI-generated content from your website. This was in response to a site that posted over 100,000 AI-generated pages and then began removing the content.",
+      "image": "https://images.seroundtable.com/google-content-falling-ABeYxGNi.jpg",
+      "source": "Search Engine Roundtable",
+      "category": "SEO",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "OpenAI Now Prohibits Instagram URLs For ChatGPT Ads",
+      "link": "https://www.seroundtable.com/openai-prohibits-instagram-urls-chatgpt-ads-42876.html",
+      "date": "2026-12-31T12:41:00+00:00",
+      "description": "OpenAI updated its ChatGPT Ads policies and best practices to say it prohibits Instagram URLs for the destination URL of the ads. It now says, \"Advertiser URLs and ad landing pages may not link to Instagram or directly to messaging chats or groups, including through redirects.\"",
+      "image": "https://images.seroundtable.com/chatgpt-ads-instagram-links-disallow2-TwJQtBsD.png",
+      "source": "Search Engine Roundtable",
+      "category": "SEO",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "ChatGPT Showing Google's AI Referrer URLs In Search Results",
+      "link": "https://www.seroundtable.com/chatgpt-google-ai-url-42877.html",
+      "date": "2026-12-31T12:35:00+00:00",
+      "description": "OpenAI seems to be copying Google's new AI referrer URL, which is only shown in the Google UK search results. These are shown in the ChatGPT search results, which may imply OpenAI is still copying Google's Search results.",
+      "image": "https://images.seroundtable.com/chatgpt-google-ai-url-3qZFZvGZ.jpg",
+      "source": "Search Engine Roundtable",
+      "category": "SEO",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "What We're Watching & Reading At The Search Engine Roundtable - 2026 Edition",
+      "link": "https://www.seroundtable.com/what-were-watching-reading-42853.html",
+      "date": "2026-12-31T12:31:00+00:00",
+      "description": "I've already shared who in the search community we are citing the most often, but beyond that, I wanted to share the websites and sources we are reading and sharing the most across the Search Engine Roundtable in 2026. Most of this content goes not just into stories I cover here but also the daily recaps I put together, which are the most comprehensive daily search marketing newsletter out there - so subscribe.",
+      "image": "https://images.seroundtable.com/magnifying-scan-news-wUUx8iAx.jpg",
+      "source": "Search Engine Roundtable",
+      "category": "SEO",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "Top Contributors To The Search Engine Roundtable In 2026",
+      "link": "https://www.seroundtable.com/2026-top-contributors-to-ser-42852.html",
+      "date": "2026-12-31T12:21:00+00:00",
+      "description": "The Search Engine Roundtable is made up of what you, the search community, are talking about. What are you, the search community, noticing in the search results, whether it be ranking changes, user interface changes, or beyond...",
+      "image": "https://images.seroundtable.com/search-enguine-roundtable-trophy-WagKSqDT.jpg",
+      "source": "Search Engine Roundtable",
+      "category": "SEO",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "Most Commented Search Engine Roundtable Articles - 2026 Edition",
+      "link": "https://www.seroundtable.com/most-commented-articles-2026-42851.html",
+      "date": "2026-12-31T12:11:00+00:00",
+      "description": "Here are the most popular articles on the Search Engine Roundtable by number of comments. In other words, these are the articles with the most comments posted in 2026.",
+      "image": "https://images.seroundtable.com/top-comments-ser-P8gtE4zB.jpg",
+      "source": "Search Engine Roundtable",
+      "category": "SEO",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
     {
       "title": "Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters",
       "link": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/",
@@ -235,34 +415,6 @@
       ]
     },
     {
-      "title": "Google Ads Gains Automated Bidding At Ad Group Level",
-      "link": "https://www.seroundtable.com/google-ads-automated-bidding-ad-group-level-42874.html",
-      "date": "2026-12-30T12:12:00+00:00",
-      "description": "Google Ads now allows for automated bidding options at the ad group level. The option says \"Automated\" and \"Let Google optimize your bid based on real-time auction dynamics.\"",
-      "image": "https://images.seroundtable.com/google-ads-automated-bidding-ad-group-level-uV4Wmuzd.jpg",
-      "source": "Search Engine Roundtable",
-      "category": "SEO",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
-      "title": "LaBonne's Markets: How About Them Apples",
-      "link": "https://www.seroundtable.com/apples-labonnes-markets-google-seo-42859.html",
-      "date": "2026-12-30T12:11:00+00:00",
-      "description": "Almost two months ago, the President of LaBonne's Markets, Rob LaBonne, posted on X that he hired an SEO and that SEO got his supermarket's website to rank in the top of the Google search results for the search term [apples]. Well, two months later, it is still in the top of the Google search results.",
-      "image": "https://images.seroundtable.com/labonnes-apple-google-ranking-Xn5ylvtN.png",
-      "source": "Search Engine Roundtable",
-      "category": "SEO",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
       "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
       "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
       "date": "2026-12-30T00:02:26+00:00",
@@ -277,17 +429,16 @@
       ]
     },
     {
-      "title": "The 10 most-read SEO and AI search stories of 2026",
-      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b364733ddf645c69df7161c3a81c99a&url=https%3a%2f%2fsearchengineland.com%2fmost-read-seo-ai-search-stories-2026-504659&c=13069901641244917251&mkt=en-us",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "link": "https://huggingface.co/blog/agentic-resource-discovery",
       "date": "2026-12-30T00:00:00+00:00",
-      "description": "Declining organic clicks, new AI search features, unreliable SEO data, and more. Look back at a year of major changes in search.",
-      "image": "",
-      "source": "Search Engine Land",
-      "category": "SEO",
+      "description": "",
+      "image": "https://huggingface.co/blog/assets/agentic-resource-discovery/thumbnail.gif",
+      "source": "Hugging Face",
+      "category": "AI",
       "tags": [
-        "SEO",
-        "Google",
-        "AI Search"
+        "AI",
+        "Open Source"
       ]
     },
     {
@@ -329,20 +480,6 @@
         "AI",
         "Industry",
         "News"
-      ]
-    },
-    {
-      "title": "Google: A Lot Of Weird / Questionable Stuff Is Hosted On Github Domain",
-      "link": "https://www.seroundtable.com/google-weird-questionable-github-42871.html",
-      "date": "2026-12-29T18:03:00+00:00",
-      "description": "Google's John Mueller wrote on a Reddit thread that it probably isn't best to host your content on a Github domain because, as he wrote, \"there's a lot of weird / questionable stuff hosted on a Github domain.\" John explained that this \"means that Google will end up being a bit more cautious about what it finds there (and your sitemap file might not be used or even read).\"",
-      "image": "https://images.seroundtable.com/reddit-google-fire-Enj6ZuSE.jpg",
-      "source": "Search Engine Roundtable",
-      "category": "SEO",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
       ]
     },
     {
@@ -415,20 +552,6 @@
       ]
     },
     {
-      "title": "Daily Search Forum Recap: December 29, 2026",
-      "link": "https://www.seroundtable.com/recap-12-29-2026-42869.html",
-      "date": "2026-12-29T15:00:00+00:00",
-      "description": "Here is a recap of what happened in the search forums today...",
-      "image": "https://www.seroundtable.com/images/ser-feature-graphic-recap.png",
-      "source": "Search Engine Roundtable",
-      "category": "SEO",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
       "title": "60 of our biggest announcements in 2026",
       "link": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
       "date": "2026-12-29T15:00:00+00:00",
@@ -467,62 +590,6 @@
       "tags": [
         "SEO",
         "AI Search"
-      ]
-    },
-    {
-      "title": "Google Publisher Center Updates To Pricing & Access, Paywall & Contributions & CTAs",
-      "link": "https://www.seroundtable.com/google-publisher-center-updates-42847.html",
-      "date": "2026-12-29T12:51:00+00:00",
-      "description": "Google made a number of updates to the Google Publisher Center help documentation right before Christmas that cover changes and more details on pricing and access limitation, paywall and contribution monetization features and changes to CTAs.",
-      "image": "https://images.seroundtable.com/google-publisher-hero-E0ZrdZan.jpg",
-      "source": "Search Engine Roundtable",
-      "category": "SEO",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
-      "title": "Google AI Mode Tests Location Tags On Product Images",
-      "link": "https://www.seroundtable.com/google-ai-mode-location-tags-on-product-images-42799.html",
-      "date": "2026-12-29T12:41:00+00:00",
-      "description": "Google is testing adding location tags or labels to product images on the AI Mode sponsored results. We have this in the normal search results, and Google even says how many miles away the store is to your location.",
-      "image": "https://images.seroundtable.com/google-ai-mode-ads-location-label-xuATEZQM.png",
-      "source": "Search Engine Roundtable",
-      "category": "SEO",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
-      "title": "Google Ads Lead Form Assets Adds Minimum Spend Requirements & More",
-      "link": "https://www.seroundtable.com/google-ads-lead-form-assets-doc-42802.html",
-      "date": "2026-12-29T12:31:00+00:00",
-      "description": "Google Ads added a boatload of information to its lead form assets help documentation that explained the eligibility requirements, including spend minimums, how to handle campaigns with multiple goals, customizing the questions and much more.",
-      "image": "https://images.seroundtable.com/google-ads-leads-SuCNUFAf.jpg",
-      "source": "Search Engine Roundtable",
-      "category": "SEO",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
-      "title": "Google Shopping Ads Carousel In EU With Participating Sites",
-      "link": "https://www.seroundtable.com/google-shopping-participating-sites-42850.html",
-      "date": "2026-12-29T12:21:00+00:00",
-      "description": "In the European Union, Google rolled out a new Google Shopping Ads carousel where comparison shopping services (CSSs) will now compete to own that carousel. I posted numerous examples of what that looked like back then but now we see an example where Google owned that position and it shows the Google logo and says \"Google with participating sites.\"",
-      "image": "https://images.seroundtable.com/google-with-participating-sites-ads-MSLeFgK1.png",
-      "source": "Search Engine Roundtable",
-      "category": "SEO",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
       ]
     },
     {
@@ -758,6 +825,20 @@
       ]
     },
     {
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "date": "2026-12-27T14:50:31+00:00",
+      "description": "",
+      "image": "https://lh3.googleusercontent.com/_nRi1Tr2FTHrOZxsCUoUH1NBvNd4-6ph8apqgWi0tMMhOOdam5LFB5M3mCwf_mcaZg_iLcKGE79BsKkPjDstGhu0rYjLgY9AWw3sTykZ1sRMLczYPFA=w528-h297-n-nu-rw-lo",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Research",
+        "Google"
+      ]
+    },
+    {
       "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
       "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
       "date": "2026-12-26T21:30:32+00:00",
@@ -866,19 +947,6 @@
       ]
     },
     {
-      "title": "Track Santa On Christmas Eve 2026 With NORAD And Google via @sejournal, @theshelleywalsh",
-      "link": "https://www.searchenginejournal.com/track-santa-on-christmas-eve-2026-via-norad-google/602634/",
-      "date": "2026-12-24T18:00:50+00:00",
-      "description": "Santa is on his way, and you can watch him travel across the globe on a live map. The post Track Santa On Christmas Eve 2026 With NORAD And Google appeared first on Search Engine Journal .",
-      "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/santa-clause-817.jpeg",
-      "source": "Search Engine Journal",
-      "category": "SEO",
-      "tags": [
-        "SEO",
-        "AI Search"
-      ]
-    },
-    {
       "title": "Why tech made us feel insane this year",
       "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
       "date": "2026-12-24T16:01:28+00:00",
@@ -890,19 +958,6 @@
         "AI",
         "Industry",
         "News"
-      ]
-    },
-    {
-      "title": "An Agent Tried To Book A Call On My Website And Found 5 Problems No Human Would See via @sejournal, @DuaneForrester",
-      "link": "https://www.searchenginejournal.com/an-agent-tried-to-book-a-call-on-my-website-and-found-5-problems-no-human-would-see/602355/",
-      "date": "2026-12-24T15:00:25+00:00",
-      "description": "Agent readiness checklists measure what a site publishes. A task test shows whether a customer's agent can actually do business with you. The post An Agent Tried To Book A Call On My Website And Found 5 Problems No Human Would See appeared first on Search Engine Journal .",
-      "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/duane-forrester-decodes-1-724.png",
-      "source": "Search Engine Journal",
-      "category": "SEO",
-      "tags": [
-        "SEO",
-        "AI Search"
       ]
     },
     {
@@ -962,20 +1017,6 @@
       ]
     },
     {
-      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-      "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-      "date": "2026-12-23T22:19:38+00:00",
-      "description": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2305723022.jpg?w=594",
-      "source": "TechCrunch AI",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Industry",
-        "News"
-      ]
-    },
-    {
       "title": "Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI",
       "link": "https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/",
       "date": "2026-12-23T21:52:19+00:00",
@@ -987,20 +1028,6 @@
         "AI",
         "Machine Learning",
         "AWS"
-      ]
-    },
-    {
-      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-      "date": "2026-12-23T18:51:10+00:00",
-      "description": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
-      "image": "https://techcrunch.com/wp-content/uploads/2023/09/53202070940_ea57312b1a_k.jpg?resize=1200,800",
-      "source": "TechCrunch AI",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Industry",
-        "News"
       ]
     },
     {
@@ -1169,17 +1196,17 @@
       ]
     },
     {
-      "title": "Introducing migrating-evaluators-to-agentcore skill: Automated migration of custom evaluators to Amazon Bedrock AgentCore",
-      "link": "https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore/",
-      "date": "2026-12-22T16:48:34+00:00",
-      "description": "The migrating-evaluators-to-agentcore skill in Agent Toolkit for AWS migrates your existing custom evaluators to Amazon Bedrock AgentCore Evaluations. It maps each evaluator to a deployment path, generates handlers, packages with AWS CDK, and validates every migration against your original scores.",
-      "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/17/ML-22039-1.png",
-      "source": "AWS Machine Learning",
+      "title": "Bringing real-time security oversight to AI agents",
+      "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "date": "2026-12-22T14:02:46+00:00",
+      "description": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+      "image": "https://lh3.googleusercontent.com/ZhM8IQLqznSEvNgPz5cIS2Y8XdnM8v8VvXVpNyuyVQPm0uEnw4t1nJL6CN2Z2lkL4lRbnvCu7PaHQ789CKLIU87IINwXApI9c25vTQCgracm9nPIrw=w528-h297-n-nu-rw-lo",
+      "source": "Google DeepMind",
       "category": "AI",
       "tags": [
         "AI",
-        "Machine Learning",
-        "AWS"
+        "Research",
+        "Google"
       ]
     },
     {
@@ -1759,6 +1786,34 @@
       ]
     },
     {
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "date": "2026-12-16T20:03:38+00:00",
+      "description": "",
+      "image": "",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Research",
+        "Google"
+      ]
+    },
+    {
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "date": "2026-12-16T16:00:35+00:00",
+      "description": "",
+      "image": "",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Research",
+        "Google"
+      ]
+    },
+    {
       "title": "Advancing frontier cyber defense with Gemini Titanium",
       "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
       "date": "2026-12-16T16:00:00+00:00",
@@ -1909,6 +1964,20 @@
       ]
     },
     {
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "date": "2026-12-15T18:01:30+00:00",
+      "description": "",
+      "image": "",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Research",
+        "Google"
+      ]
+    },
+    {
       "title": "The judgement bubble",
       "link": "https://openai.com/index/the-judgement-bubble",
       "date": "2026-12-15T18:00:00+00:00",
@@ -1945,6 +2014,20 @@
       "tags": [
         "AI",
         "Gemini",
+        "Google"
+      ]
+    },
+    {
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+      "date": "2026-12-15T17:53:30+00:00",
+      "description": "",
+      "image": "",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Research",
         "Google"
       ]
     },
@@ -2013,6 +2096,20 @@
       "tags": [
         "AI",
         "Gemini",
+        "Google"
+      ]
+    },
+    {
+      "title": "Gemini Decision 2: A frontier decision model",
+      "link": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+      "date": "2026-12-15T09:55:26+00:00",
+      "description": "",
+      "image": "",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Research",
         "Google"
       ]
     },
@@ -2298,6 +2395,20 @@
       ]
     },
     {
+      "title": "Easing power grid congestion",
+      "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "date": "2026-12-11T14:59:34+00:00",
+      "description": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+      "image": "https://lh3.googleusercontent.com/l4xAyNdFqTvf7Gq0-vFFb9rOxZsT83EKtwMwrEHPJZ6lWW6tN64FrGiY75EouIScIGGzc34TLs6oUc65zE5BBb4uKSbocqsRCK16hE8mypUIeQlK2w=w528-h297-n-nu-rw-lo",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Research",
+        "Google"
+      ]
+    },
+    {
       "title": "Giving defenders the advantage in the AI transition",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVmxCaXd5NzRZMnRpZnk4UUxub3cxakMwUWtsVzBoYTlURlpYWTJ0X0FiWEV4UkJMckh6blQ5R1BuRnMxWlNhYkREWmlfSHlyU2J2OVU2d0FEUUMxNjBWUVhsbHFLZHlVYjhnTnZPbjFoNngtYWxEcjRyM24wUVFvdVN4dDNIRDNuZDRUZm0tV1VhSUU?oc=5",
       "date": "2026-12-11T08:00:00+00:00",
@@ -2362,6 +2473,20 @@
       "tags": [
         "AI",
         "Open Source"
+      ]
+    },
+    {
+      "title": "Accurate, robust transcription for real-world audio",
+      "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+      "date": "2026-12-10T17:06:40+00:00",
+      "description": "",
+      "image": "",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Research",
+        "Google"
       ]
     },
     {
@@ -2444,6 +2569,20 @@
       "tags": [
         "AI",
         "OpenAI"
+      ]
+    },
+    {
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "date": "2026-12-10T13:59:25+00:00",
+      "description": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+      "image": "https://lh3.googleusercontent.com/LRLxiEEuPLUDi2M9RN3Q4FlHLiiT5Fkopb62MESMICuaWPtGDEUdUjohML21wO36hzHdNdfTA8vxArYGFdCyhapMLVnrc-hiOB4Eu9Xzs0WsHeIdOaE=w528-h297-n-nu-rw-lo",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Research",
+        "Google"
       ]
     },
     {
@@ -2752,6 +2891,34 @@
       "tags": [
         "AI",
         "Technology"
+      ]
+    },
+    {
+      "title": "Introducing Gemini Helium",
+      "link": "https://deepmind.google/blog/introducing-gemini-helium/",
+      "date": "2026-12-08T14:20:38+00:00",
+      "description": "",
+      "image": "",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Research",
+        "Google"
+      ]
+    },
+    {
+      "title": "Nano Banana 3 brings precise creative control to your images",
+      "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+      "date": "2026-12-08T14:20:38+00:00",
+      "description": "",
+      "image": "",
+      "source": "Google DeepMind",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Research",
+        "Google"
       ]
     },
     {
@@ -3218,162 +3385,6 @@
         "Claude",
         "Anthropic"
       ]
-    },
-    {
-      "title": "GLM-5.4 is now available on Mistral Cloud, on day zero.",
-      "link": "https://mistral.ai/news/glm-5-4/",
-      "date": "2026-12-02T05:19:19+00:00",
-      "description": "Mistral Cloud now offers GLM-5.4 featuring advanced reasoning, image input support, and a 1M-token context window.",
-      "image": "",
-      "source": "Mistral AI",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Models"
-      ]
-    },
-    {
-      "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
-      "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
-      "date": "2026-12-02T01:19:00+00:00",
-      "description": "The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C., where he announced new open models for humanoid robots and navigation, a safety-certified robot chip and a research humanoid built with Agile Robots. “We have to actually [&#8230;]",
-      "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/GTC-DC-Lebaredian-1-1-scaled.jpg",
-      "source": "NVIDIA",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Technology"
-      ]
-    },
-    {
-      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-      "link": "https://openai.com/index/expanding-our-salesforce-partnership",
-      "date": "2026-12-02T01:05:00+00:00",
-      "description": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
-      "image": "",
-      "source": "OpenAI",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "OpenAI"
-      ]
-    },
-    {
-      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
-      "link": "https://openai.com/business/customer-stories/godaddy",
-      "date": "2026-12-02T00:00:00+00:00",
-      "description": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
-      "image": "",
-      "source": "OpenAI",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "OpenAI"
-      ]
-    },
-    {
-      "title": "Momentic builds software tests that adapt as products change",
-      "link": "https://openai.com/business/customer-stories/momentic",
-      "date": "2026-12-02T00:00:00+00:00",
-      "description": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
-      "image": "",
-      "source": "OpenAI",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "OpenAI"
-      ]
-    },
-    {
-      "title": "Bringing dots to more people in ChatGPT",
-      "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-      "date": "2026-12-02T00:00:00+00:00",
-      "description": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
-      "image": "",
-      "source": "OpenAI",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "OpenAI"
-      ]
-    },
-    {
-      "title": "Voice Code Bench joins the Open ASR Leaderboard",
-      "link": "https://huggingface.co/blog/voice-code-bench",
-      "date": "2026-12-02T00:00:00+00:00",
-      "description": "",
-      "image": "",
-      "source": "Hugging Face",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Open Source"
-      ]
-    },
-    {
-      "title": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
-      "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
-      "date": "2026-12-01T23:13:57+00:00",
-      "description": "“We’re going through a fundamental shift in developing and building software,” said Kari Briski, vice president of open models and software at NVIDIA, opening her spotlight session today at GTC Washington, D.C. For almost 30 years now, “developers were programming logic and instructions into computers,” she said, “and now we have software that reasons and [&#8230;]",
-      "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/kari-briski-spotlight-1920x1080-1.jpg",
-      "source": "NVIDIA",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Technology"
-      ]
-    },
-    {
-      "title": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
-      "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
-      "date": "2026-12-01T22:23:50+00:00",
-      "description": "Putting agents to work requires secure, trusted infrastructure — and NVIDIA and its partners are collaborating to build these systems for every industry, shared Justin Boitano, the company’s vice president of enterprise, Tuesday at NVIDIA GTC Washington, D.C. “Agents are the new applications putting tokens to work. Trust requires infrastructure controls built specifically for agents,” [&#8230;]",
-      "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtc-dc-dc61123-rrb-Building-Trust-in-the-Age-of-Agents-DEB36404-scaled.jpg",
-      "source": "NVIDIA",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Technology"
-      ]
-    },
-    {
-      "title": "NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit",
-      "link": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
-      "date": "2026-12-01T22:12:59+00:00",
-      "description": "NVIDIA will send its Vera Rubin supercomputer into orbit next year, NVIDIA’s Ian Buck said Tuesday at GTC Washington, D.C. Buck unveiled NVIDIA Kyber Galaxy, a full Vera Rubin NVL72 system redesigned with SpaceX for orbital computing, launching in 2027. Buck, vice president of hyperscale and high-performance computing, spoke at a livestreamed spotlight session in [&#8230;]",
-      "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtc-dc-dc61119-rrb-nvidias-full-stack-platform-accelerating-us-DEB36307-scaled.jpg",
-      "source": "NVIDIA",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Technology"
-      ]
-    },
-    {
-      "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
-      "link": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
-      "date": "2026-12-01T18:00:22+00:00",
-      "description": "Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers’ access to accelerated computing for model training, inference and agentic AI. The new EC2 P7 UltraServers and instances give customers access to NVIDIA’s latest infrastructure through the AWS services and [&#8230;]",
-      "image": "https://blogs.nvidia.com/wp-content/uploads/2026/11/logo-lockup-press-aws-1920x1080-1.jpg",
-      "source": "NVIDIA",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Technology"
-      ]
-    },
-    {
-      "title": "OpenAI and AWS expand partnership at re:Invent",
-      "link": "https://openai.com/index/openai-aws-reinvent-2026",
-      "date": "2026-12-01T16:30:00+00:00",
-      "description": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
-      "image": "",
-      "source": "OpenAI",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "OpenAI"
-      ]
     }
   ],
   "sources": [
@@ -3401,10 +3412,10 @@
     {
       "name": "Search Engine Land",
       "category": "SEO",
-      "ok": true,
-      "count": 12,
-      "method": "Bing News",
-      "fallback": true,
+      "ok": false,
+      "count": 0,
+      "method": "RSS/fallback",
+      "error": "RSS: HTTP Error 403: Forbidden | Legacy RSS: <urlopen error [Errno -2] Name or service not known> | Google News: no articles parsed | Bing News: not well-formed (invalid token): line 1, column 41",
       "limited_to": 20
     },
     {
@@ -3432,10 +3443,9 @@
     {
       "name": "Google DeepMind",
       "category": "AI",
-      "ok": false,
-      "count": 0,
-      "method": "RSS/fallback",
-      "error": "RSS: not well-formed (invalid token): line 1, column 0"
+      "ok": true,
+      "count": 100,
+      "method": "RSS"
     },
     {
       "name": "Hugging Face",
@@ -3496,7 +3506,7 @@
     }
   ],
   "summary": {
-    "SEO": 38,
-    "AI": 212
+    "SEO": 37,
+    "AI": 213
   }
 }
