@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2027-01-01T17:20:03.836297+00:00",
+  "updatedAt": "2027-01-01T22:53:22.476440+00:00",
   "items": [
+    {
+      "title": "How to regain control of your feed if you’re sticking with social media",
+      "link": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "date": "2027-01-01T18:00:00+00:00",
+      "description": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+      "image": "https://techcrunch.com/wp-content/uploads/2024/06/social-media-icons.jpg?resize=1200,798",
+      "source": "TechCrunch AI",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Industry",
+        "News"
+      ]
+    },
     {
       "title": "Search News Buzz Video Recap: New Year Edition: Tools For SEO, AI Content Removal, LinkedIn Hit, SEO, PPC, Google, ChatGPT & More",
       "link": "https://www.seroundtable.com/video-01-01-2027-42882.html",
@@ -220,6 +234,19 @@
         "Google",
         "SEO",
         "Technical"
+      ]
+    },
+    {
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "link": "https://huggingface.co/blog/agentic-resource-discovery",
+      "date": "2026-12-31T00:00:00+00:00",
+      "description": "",
+      "image": "https://huggingface.co/blog/assets/agentic-resource-discovery/thumbnail.gif",
+      "source": "Hugging Face",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Open Source"
       ]
     },
     {
@@ -443,7 +470,7 @@
     },
     {
       "title": "The 10 most-read SEO and AI search stories of 2026",
-      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b37e034bce347298818c56e00b77d22&url=https%3a%2f%2fsearchengineland.com%2fmost-read-seo-ai-search-stories-2026-504659&c=13069901641244917251&mkt=en-us",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b382e50cbc043419c6f80733309dcd9&url=https%3a%2f%2fsearchengineland.com%2fmost-read-seo-ai-search-stories-2026-504659&c=13069901641244917251&mkt=en-us",
       "date": "2026-12-30T00:00:00+00:00",
       "description": "Declining organic clicks, new AI search features, unreliable SEO data, and more. Look back at a year of major changes in search.",
       "image": "",
@@ -453,19 +480,6 @@
         "SEO",
         "Google",
         "AI Search"
-      ]
-    },
-    {
-      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
-      "link": "https://huggingface.co/blog/agentic-resource-discovery",
-      "date": "2026-12-30T00:00:00+00:00",
-      "description": "",
-      "image": "https://huggingface.co/blog/assets/agentic-resource-discovery/thumbnail.gif",
-      "source": "Hugging Face",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Open Source"
       ]
     },
     {
@@ -952,20 +966,6 @@
       "date": "2026-12-24T16:01:28+00:00",
       "description": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
       "image": "https://techcrunch.com/wp-content/uploads/2025/12/dumpster-fire-1480869940.jpg?resize=1200,788",
-      "source": "TechCrunch AI",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Industry",
-        "News"
-      ]
-    },
-    {
-      "title": "Popular to-do app Things now works with ChatGPT and Claude",
-      "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "date": "2026-12-24T15:00:00+00:00",
-      "description": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/mcp-hero-io80.jpg?resize=1200,749",
       "source": "TechCrunch AI",
       "category": "AI",
       "tags": [
@@ -3400,7 +3400,7 @@
       "name": "Search Engine Land",
       "category": "SEO",
       "ok": true,
-      "count": 11,
+      "count": 12,
       "method": "Bing News",
       "fallback": true,
       "limited_to": 20
